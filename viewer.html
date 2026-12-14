@@ -2,7 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
 <title>安曇野の家 — 3D</title>
@@ -12,8 +12,13 @@
 <style>
   /* cotomos VI: 月白 #F7F9F8 / 藍墨 #262D35 / 藍鼠 #93A3AC（罫 #D6DDDF）/ 秋桜 #A4587F（選んでいる表示の下線だけ） */
   :root { --bg: #F7F9F8; --ink: #262D35; --sub: #5C6873; --mute: #93A3AC; --rule: #D6DDDF; --acc: #A4587F; color-scheme: light; }
-  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: "IBM Plex Sans JP", sans-serif; font-weight: 300; overflow: hidden; }
-  #c { position: fixed; inset: 0; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: "IBM Plex Sans JP", sans-serif; font-weight: 300; overflow: hidden;
+               touch-action: none; overscroll-behavior: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }   /* ページ自体は拡大・移動させない（3D だけを動かす） */
+  #c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  .lensbar { position: fixed; right: 28px; bottom: 12px; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--sub); letter-spacing: .06em;
+             background: rgba(247, 249, 248, .82); padding: 6px 2px 6px 10px; touch-action: auto; }
+  .lensbar input { width: 180px; accent-color: var(--ink); touch-action: auto; }
+  .lensbar .mono { font-family: "IBM Plex Mono", monospace; min-width: 3.6em; text-align: right; color: var(--ink); }
   .bar { position: fixed; left: 0; right: 0; top: 0; display: flex; align-items: baseline; gap: 28px; flex-wrap: wrap; padding: 18px 28px 12px; background: linear-gradient(var(--bg) 70%, rgba(247, 249, 248, 0)); }
   .bar a.back { font-size: 12px; color: var(--sub); text-decoration: none; letter-spacing: .08em; }
   .bar h1 { margin: 0; font-size: 18px; font-weight: 500; letter-spacing: .1em; }
@@ -26,7 +31,8 @@
   .hint { position: fixed; left: 28px; bottom: 16px; font-size: 11px; color: var(--mute); letter-spacing: .06em; }
   .hint .mono { font-family: "IBM Plex Mono", monospace; }
   #load { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--mute); }
-  @media (max-width: 640px) { .bar { padding: 14px 16px 10px; gap: 10px 18px; } .hint { left: 16px; } }
+  @media (max-width: 640px), (max-height: 500px) { .bar { padding: 14px 16px 10px; gap: 10px 18px; } .hint { display: none; }
+                              .lensbar { left: 16px; right: 16px; bottom: calc(10px + env(safe-area-inset-bottom)); } .lensbar input { flex: 1; width: auto; } }
 </style>
 </head>
 <body>
@@ -41,7 +47,8 @@
   <button class="tog on" id="site">地面</button>
   <select id="views" class="sel" aria-label="視点"><option value="">視点（パースの画角）</option><option value="home">建物を外から回す</option></select>
 </div>
-<p class="hint">1 本指で回転・2 本指で拡大と平行移動・「視点」でパースの画角へ　<span class="mono" id="ver"></span></p>
+<div class="lensbar"><span>レンズ</span><input id="lens" type="range" min="12" max="85" step="1" value="30" aria-label="レンズ長"><span class="mono" id="lensv">30mm</span></div>
+<p class="hint">1 本指で回転・2 本指で拡大と平行移動・「視点」でパースの画角へ・下のスライダーでレンズ長　<span class="mono" id="ver"></span></p>
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
@@ -88,24 +95,31 @@ fetch('assets/house.json?' + Date.now()).then(r => r.ok ? r.json() : null).then(
 
 // ---- 視点: 建物を外から回す（回転の中心＝建物の中心）／パースの画角（位置・向き・レンズ・シフト）
 const HOME_C = new THREE.Vector3(5.46, 2.4, -5.4), HOME_DIR = new THREE.Vector3(-0.62, 0.55, 0.56).normalize(), HOME_R = 9.0;
-function homePos() {             // 建物（半径 約 9m の球）が縦長・横長どちらの画面にも収まる距離
-  const tv = Math.tan(THREE.MathUtils.degToRad(38) / 2), th = tv * camera.aspect;
-  const t = Math.min(tv * 0.86, th);                       // 上の帯のぶん縦は少し控えめに
+function homePos() {             // 建物（半径 約 9m の球）が縦長・横長どちらの画面にも収まる距離（上下の帯で隠れる分を引く）
+  const tv = tanV(), th = tv * camera.aspect, [, H] = size(), [top, bot] = uiCover();
+  const t = Math.min(tv * (1 - (top + bot) / H), th) * 0.95;
   return HOME_C.clone().add(HOME_DIR.clone().multiplyScalar(HOME_R / Math.sin(Math.atan(t))));
 }
-let VIEW = null, ANIM = null;
-function lensFov() {             // レンズ（36×24mm）→ 縦の画角。パースの 3:2 の枠が画面に丸ごと入るように（縦長のスマホでは上下に余白）
-  const a = camera.aspect;
-  if (!VIEW) return 38;
-  return THREE.MathUtils.radToDeg(2 * Math.atan(Math.max(12, 18 / a) / VIEW.lens));
+let VIEW = null, ANIM = null, LENS = 30;
+const LENS_IN = document.getElementById('lens'), LENS_V = document.getElementById('lensv');
+function setLens(mm) { LENS = mm; LENS_IN.value = Math.round(mm); LENS_V.textContent = Math.round(mm) + 'mm'; applyLens(); }
+LENS_IN.addEventListener('input', () => setLens(+LENS_IN.value));
+function size() { return [canvas.clientWidth || innerWidth, canvas.clientHeight || innerHeight]; }
+function tanV() {                // レンズ長 → 縦の画角の tan(半角)。画面の長い辺を 36mm 判の長辺（36mm）に当てる
+  const a = camera.aspect, t = 18 / LENS;
+  return a >= 1 ? t / a : t;
+}
+function uiCover() {             // 上の帯・下のレンズ帯が隠す高さ（見えている所の真ん中に中心を置くため）
+  const [, H] = size(), b = document.querySelector('.bar').getBoundingClientRect(), l = document.querySelector('.lensbar').getBoundingClientRect();
+  return [Math.min(b.bottom, H * 0.35), Math.min(Math.max(0, H - l.top), H * 0.2)];
 }
 function applyLens() {
-  camera.fov = lensFov();
-  const W = innerWidth, H = innerHeight;
-  if (VIEW && VIEW.shift) {      // Blender のシフト（枠の横幅に対する割合）→ 画面をずらす
-    const tv = Math.tan(THREE.MathUtils.degToRad(camera.fov) / 2), fh = H * (12 / VIEW.lens) / tv;
-    camera.setViewOffset(W, H, 0, -VIEW.shift * fh * 1.5, W, H);
-  } else camera.clearViewOffset();
+  const tv = tanV();
+  camera.fov = THREE.MathUtils.radToDeg(2 * Math.atan(tv));
+  const [W, H] = size(), [top, bot] = uiCover();
+  let dy = -(top - bot) / 2;                                   // 見えている所の真ん中へ
+  if (VIEW && VIEW.shift) dy -= (VIEW.shift * 36 / VIEW.lens) * (H / 2) / tv;   // Blender のシフト（36mm に対する割合）＝角度で固定
+  if (Math.abs(dy) > 0.5) camera.setViewOffset(W, H, 0, dy, W, H); else camera.clearViewOffset();
   camera.updateProjectionMatrix();
 }
 function fly(toPos, toTgt, ms = 900) {
@@ -118,12 +132,12 @@ function fly(toPos, toTgt, ms = 900) {
   };
 }
 function goHome(now) {
-  VIEW = null; ATHOME = true; applyLens();
+  VIEW = null; ATHOME = true; setLens(30);
   controls.minDistance = 4; controls.maxDistance = 120; controls.maxPolarAngle = Math.PI * 0.495;
   if (now) { camera.position.copy(homePos()); controls.target.copy(HOME_C); controls.update(); } else fly(homePos(), HOME_C.clone());
 }
 function goView(v) {
-  VIEW = v; ATHOME = false; applyLens(); setMode('ALL');
+  VIEW = v; ATHOME = false; setLens(v.lens); setMode('ALL');
   const p = new THREE.Vector3(...v.pos), t = new THREE.Vector3(...v.target);
   const ahead = p.clone().add(t.sub(p).normalize().multiplyScalar(0.6));   // 見回せるよう、回転の中心は目の前 0.6m
   controls.minDistance = 0.05; controls.maxDistance = 30; controls.maxPolarAngle = Math.PI * 0.98;
@@ -152,11 +166,13 @@ document.querySelectorAll('.modes button').forEach(b => b.onclick = () => setMod
 document.getElementById('site').onclick = e => { const on = !e.target.classList.contains('on'); e.target.classList.toggle('on', on); if (G.G_SITE) G.G_SITE.visible = on; };
 
 let ATHOME = true;
-function resize() {
-  const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; applyLens();
+function resize() {               // 描く大きさは canvas の見た目の大きさから（ページの拡大や上下のバーに左右されない）
+  const [w, h] = size(); renderer.setSize(w, h, false); camera.aspect = w / h; applyLens();
   if (ATHOME && !ANIM && G.G_1F) { camera.position.copy(homePos()); controls.target.copy(HOME_C); }   // 向きを変えたら収め直す（まだ触っていないとき）
 }
-addEventListener('resize', resize); resize();
+addEventListener('resize', resize); new ResizeObserver(resize).observe(canvas); resize();
+['gesturestart', 'gesturechange'].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));   // iPhone のページ拡大を止める
+document.addEventListener('touchmove', e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
 renderer.setAnimationLoop(now => { if (ANIM) ANIM(now); controls.update(); renderer.render(scene, camera); });
 </script>
 </body>
