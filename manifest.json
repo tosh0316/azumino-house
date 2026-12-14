@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-14T23:03",
+ "updated": "2026-12-14T23:33",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1551,6 +1551,16 @@
      "file": "img/elec_light/2026-12-14_v6.png",
      "thumb": "img/elec_light/2026-12-14_v6_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 7,
+     "date": "2026-12-14",
+     "note": "天井扇 φ1200（ODELIC）",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明器具配置図.png",
+     "file": "img/elec_light/2026-12-14_v7.png",
+     "thumb": "img/elec_light/2026-12-14_v7_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1626,6 +1636,16 @@
      "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
      "file": "img/elec_wiring/2026-12-14_v6.png",
      "thumb": "img/elec_wiring/2026-12-14_v6_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 7,
+     "date": "2026-12-14",
+     "note": "AC③ の専用コンセントを下がり壁の凹みの中へ、天井扇 φ1200（ODELIC）",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
+     "file": "img/elec_wiring/2026-12-14_v7.png",
+     "thumb": "img/elec_wiring/2026-12-14_v7_t.jpg",
      "type": "image"
     }
    ],
@@ -2147,6 +2167,16 @@
      "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
      "file": "img/mech_hvac/2026-12-14_v2.png",
      "thumb": "img/mech_hvac/2026-12-14_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "給気を廊下・フリースペースへ（寝室・個室は小さな排気）、AC③ を下がり壁の凹み＋目隠しパネル、地中給気は小さがりの段（夏）＋階段下、棟の暖気を寝室へ φ150、南の妻の三角で夏の排気",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
+     "file": "img/mech_hvac/2026-12-14_v3.png",
+     "thumb": "img/mech_hvac/2026-12-14_v3_t.jpg",
      "type": "image"
     }
    ],
