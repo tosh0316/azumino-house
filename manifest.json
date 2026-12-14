@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-14T23:41",
+ "updated": "2026-12-15T00:46",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1238,9 +1238,9 @@
   },
   {
    "id": "plan_sheet",
-   "title": "平面図（1・2階）",
+   "title": "平面図（スタディ 1・2階）",
    "cat": "図面",
-   "order": 50,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -1295,14 +1295,14 @@
    ],
    "tab": "図面",
    "group": "平面図",
-   "view": "1・2階",
+   "view": "平面図（スタディ 1・2階）",
    "variant": ""
   },
   {
    "id": "plan_1F",
-   "title": "平面図 1階（拡大）",
+   "title": "1階（拡大）",
    "cat": "図面",
-   "order": 51,
+   "order": 3,
    "versions": [
     {
      "v": 1,
@@ -1332,9 +1332,9 @@
   },
   {
    "id": "plan_2F",
-   "title": "平面図 2階（拡大）",
+   "title": "2階（拡大）",
    "cat": "図面",
-   "order": 52,
+   "order": 4,
    "versions": [
     {
      "v": 1,
@@ -1364,9 +1364,9 @@
   },
   {
    "id": "drawings_pdf",
-   "title": "平面・立面・展開図（PDF）",
+   "title": "平面・立面・展開図（v13m・前の版）",
    "cat": "図面",
-   "order": 53,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -1377,19 +1377,39 @@
      "file": "img/drawings_pdf/2026-12-13_v1_p.png",
      "pdf": "img/drawings_pdf/2026-12-13_v1.pdf",
      "thumb": "img/drawings_pdf/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "pages": [
+      "img/drawings_pdf/2026-12-13_v1_p.png",
+      "img/drawings_pdf/2026-12-13_v1_p2.png",
+      "img/drawings_pdf/2026-12-13_v1_p3.png",
+      "img/drawings_pdf/2026-12-13_v1_p4.png",
+      "img/drawings_pdf/2026-12-13_v1_p5.png",
+      "img/drawings_pdf/2026-12-13_v1_p6.png",
+      "img/drawings_pdf/2026-12-13_v1_p7.png",
+      "img/drawings_pdf/2026-12-13_v1_p8.png",
+      "img/drawings_pdf/2026-12-13_v1_p9.png",
+      "img/drawings_pdf/2026-12-13_v1_p10.png",
+      "img/drawings_pdf/2026-12-13_v1_p11.png",
+      "img/drawings_pdf/2026-12-13_v1_p12.png",
+      "img/drawings_pdf/2026-12-13_v1_p13.png",
+      "img/drawings_pdf/2026-12-13_v1_p14.png",
+      "img/drawings_pdf/2026-12-13_v1_p15.png",
+      "img/drawings_pdf/2026-12-13_v1_p16.png",
+      "img/drawings_pdf/2026-12-13_v1_p17.png",
+      "img/drawings_pdf/2026-12-13_v1_p18.png"
+     ]
     }
    ],
    "tab": "図面",
-   "group": "立面・展開図",
-   "view": "平面・立面・展開図（PDF）",
+   "group": "その他",
+   "view": "平面・立面・展開図（v13m・前の版）",
    "variant": ""
   },
   {
    "id": "fittings",
-   "title": "建具リスト",
+   "title": "建具リスト（前の版）",
    "cat": "図面",
-   "order": 56,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -1403,15 +1423,15 @@
     }
    ],
    "tab": "図面",
-   "group": "建具・矩計",
-   "view": "建具リスト",
+   "group": "建具表",
+   "view": "建具リスト（前の版）",
    "variant": ""
   },
   {
    "id": "kanabakari_wall",
    "title": "矩計 面構成（壁）",
    "cat": "図面",
-   "order": 57,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -1425,7 +1445,7 @@
     }
    ],
    "tab": "図面",
-   "group": "建具・矩計",
+   "group": "断面図",
    "view": "矩計 面構成（壁）",
    "variant": ""
   },
@@ -1433,7 +1453,7 @@
    "id": "kanabakari_roof",
    "title": "矩計 面構成（屋根・床）",
    "cat": "図面",
-   "order": 58,
+   "order": 3,
    "versions": [
     {
      "v": 1,
@@ -1447,15 +1467,15 @@
     }
    ],
    "tab": "図面",
-   "group": "建具・矩計",
+   "group": "断面図",
    "view": "矩計 面構成（屋根・床）",
    "variant": ""
   },
   {
    "id": "site",
-   "title": "敷地（北を上に統合）",
+   "title": "敷地（北を上に）",
    "cat": "図面",
-   "order": 59,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -1479,15 +1499,15 @@
     }
    ],
    "tab": "図面",
-   "group": "敷地",
+   "group": "配置図",
    "view": "敷地（北を上に）",
    "variant": ""
   },
   {
    "id": "elec_light",
-   "title": "照明器具配置図（E-01）",
+   "title": "照明器具配置図",
    "cat": "照明・電気",
-   "order": 54,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -1564,15 +1584,15 @@
     }
    ],
    "tab": "図面",
-   "group": "照明・電気",
+   "group": "電気設備",
    "view": "照明器具配置図",
    "variant": ""
   },
   {
    "id": "elec_wiring",
-   "title": "照明・スイッチ・コンセント配線図（E-02）",
+   "title": "照明・スイッチ・コンセント配線図",
    "cat": "照明・電気",
-   "order": 55,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -1650,7 +1670,7 @@
     }
    ],
    "tab": "図面",
-   "group": "照明・電気",
+   "group": "電気設備",
    "view": "照明・スイッチ・コンセント配線図",
    "variant": ""
   },
@@ -1722,9 +1742,9 @@
   },
   {
    "id": "app_site",
-   "title": "申請 配置図",
+   "title": "配置図",
    "cat": "申請",
-   "order": 60,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -1736,18 +1756,32 @@
      "pdf": "img/app_site/2026-12-13_v1.pdf",
      "thumb": "img/app_site/2026-12-13_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "建物を西へ2.1m・北へ5m、ガレージを西へ0.1m。グレースケール",
+     "source": "",
+     "orig": "申請_配置図.pdf",
+     "file": "img/app_site/2026-12-15_v2_p.png",
+     "pages": [
+      "img/app_site/2026-12-15_v2_p.png"
+     ],
+     "pdf": "img/app_site/2026-12-15_v2.pdf",
+     "thumb": "img/app_site/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
-   "group": "申請",
+   "group": "配置図",
    "view": "配置図",
    "variant": ""
   },
   {
    "id": "app_section",
-   "title": "申請 断面図",
+   "title": "断面図",
    "cat": "申請",
-   "order": 61,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -1759,18 +1793,32 @@
      "pdf": "img/app_section/2026-12-13_v1.pdf",
      "thumb": "img/app_section/2026-12-13_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "高さの基準線",
+     "source": "",
+     "orig": "申請_断面図.pdf",
+     "file": "img/app_section/2026-12-15_v2_p.png",
+     "pages": [
+      "img/app_section/2026-12-15_v2_p.png"
+     ],
+     "pdf": "img/app_section/2026-12-15_v2.pdf",
+     "thumb": "img/app_section/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
-   "group": "申請",
+   "group": "断面図",
    "view": "断面図",
    "variant": ""
   },
   {
    "id": "app_light",
-   "title": "採光・換気チェック",
+   "title": "採光・換気計算書",
    "cat": "申請",
-   "order": 62,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -1781,11 +1829,25 @@
      "file": "img/app_light/2026-12-13_v1.png",
      "thumb": "img/app_light/2026-12-13_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "採光補正係数・換気・平均天井高・24時間換気。2階は個室とフリースペースを一室に",
+     "source": "",
+     "orig": "申請_採光・換気計算書.pdf",
+     "file": "img/app_light/2026-12-15_v2_p.png",
+     "pages": [
+      "img/app_light/2026-12-15_v2_p.png"
+     ],
+     "pdf": "img/app_light/2026-12-15_v2.pdf",
+     "thumb": "img/app_light/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
-   "group": "申請",
-   "view": "採光・換気チェック",
+   "group": "各種計算・表",
+   "view": "採光・換気計算書",
    "variant": ""
   },
   {
@@ -2012,7 +2074,7 @@
    "id": "kobo_section",
    "title": "工房 短手断面スタディ",
    "cat": "工房",
-   "order": 63,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -2086,8 +2148,8 @@
     }
    ],
    "tab": "図面",
-   "group": "工房",
-   "view": "短手断面スタディ",
+   "group": "その他",
+   "view": "工房 短手断面スタディ",
    "variant": ""
   },
   {
@@ -2181,14 +2243,15 @@
     }
    ],
    "tab": "図面",
-   "group": "設備",
-   "view": "空調・換気設備図"
+   "group": "空調・換気設備",
+   "view": "空調・換気設備図",
+   "variant": ""
   },
   {
    "id": "plumb",
    "title": "給排水衛生・ガス設備図",
    "cat": "設備",
-   "order": 2,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -2212,14 +2275,15 @@
     }
    ],
    "tab": "図面",
-   "group": "設備",
-   "view": "給排水衛生・ガス設備図"
+   "group": "給排水・ガス設備",
+   "view": "給排水衛生・ガス設備図",
+   "variant": ""
   },
   {
    "id": "equip_1",
-   "title": "照明 1",
+   "title": "設備器具リスト 照明 1",
    "cat": "設備器具リスト",
-   "order": 1,
+   "order": 3,
    "versions": [
     {
      "v": 1,
@@ -2233,14 +2297,15 @@
     }
    ],
    "tab": "図面",
-   "group": "設備器具リスト",
-   "view": "照明 1"
+   "group": "電気設備",
+   "view": "設備器具リスト 照明 1",
+   "variant": ""
   },
   {
    "id": "equip_2",
-   "title": "照明 2",
+   "title": "設備器具リスト 照明 2",
    "cat": "設備器具リスト",
-   "order": 2,
+   "order": 4,
    "versions": [
     {
      "v": 1,
@@ -2254,14 +2319,15 @@
     }
    ],
    "tab": "図面",
-   "group": "設備器具リスト",
-   "view": "照明 2"
+   "group": "電気設備",
+   "view": "設備器具リスト 照明 2",
+   "variant": ""
   },
   {
    "id": "equip_3",
-   "title": "スイッチ・コンセント 1",
+   "title": "設備器具リスト スイッチ・コンセント 1",
    "cat": "設備器具リスト",
-   "order": 3,
+   "order": 5,
    "versions": [
     {
      "v": 1,
@@ -2275,14 +2341,15 @@
     }
    ],
    "tab": "図面",
-   "group": "設備器具リスト",
-   "view": "スイッチ・コンセント 1"
+   "group": "電気設備",
+   "view": "設備器具リスト スイッチ・コンセント 1",
+   "variant": ""
   },
   {
    "id": "equip_4",
-   "title": "スイッチ・コンセント 2",
+   "title": "設備器具リスト スイッチ・コンセント 2",
    "cat": "設備器具リスト",
-   "order": 4,
+   "order": 6,
    "versions": [
     {
      "v": 1,
@@ -2296,14 +2363,15 @@
     }
    ],
    "tab": "図面",
-   "group": "設備器具リスト",
-   "view": "スイッチ・コンセント 2"
+   "group": "電気設備",
+   "view": "設備器具リスト スイッチ・コンセント 2",
+   "variant": ""
   },
   {
    "id": "equip_5",
-   "title": "換気・空調・その他",
+   "title": "設備器具リスト 換気・空調・その他",
    "cat": "設備器具リスト",
-   "order": 5,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -2317,8 +2385,232 @@
     }
    ],
    "tab": "図面",
-   "group": "設備器具リスト",
-   "view": "換気・空調・その他"
+   "group": "空調・換気設備",
+   "view": "設備器具リスト 換気・空調・その他",
+   "variant": ""
+  },
+  {
+   "id": "app_cover",
+   "title": "表紙・図面リスト",
+   "cat": "表紙・概要",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "申請図一式（A-00〜A-13）",
+     "source": "",
+     "orig": "申請_表紙.pdf",
+     "file": "img/app_cover/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_cover/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/app_cover/2026-12-15_v1.pdf",
+     "thumb": "img/app_cover/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "表紙・概要",
+   "view": "表紙・図面リスト",
+   "variant": ""
+  },
+  {
+   "id": "app_overview",
+   "title": "計画概要・案内図",
+   "cat": "表紙・概要",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "公開ページでは建築場所と案内図を省略",
+     "source": "",
+     "orig": "申請_計画概要・案内図_公開用.pdf",
+     "file": "img/app_overview/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_overview/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/app_overview/2026-12-15_v1.pdf",
+     "thumb": "img/app_overview/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "表紙・概要",
+   "view": "計画概要・案内図",
+   "variant": ""
+  },
+  {
+   "id": "app_area",
+   "title": "求積図",
+   "cat": "各種計算・表",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "建築面積・床面積（小数点以下2桁で切り捨て）",
+     "source": "",
+     "orig": "申請_求積図.pdf",
+     "file": "img/app_area/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_area/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/app_area/2026-12-15_v1.pdf",
+     "thumb": "img/app_area/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "各種計算・表",
+   "view": "求積図",
+   "variant": ""
+  },
+  {
+   "id": "app_finish",
+   "title": "仕上表",
+   "cat": "各種計算・表",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "室ごとの床・壁・天井と天井高",
+     "source": "",
+     "orig": "申請_仕上表.pdf",
+     "file": "img/app_finish/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_finish/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/app_finish/2026-12-15_v1.pdf",
+     "thumb": "img/app_finish/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "各種計算・表",
+   "view": "仕上表",
+   "variant": ""
+  },
+  {
+   "id": "app_plan",
+   "title": "平面図",
+   "cat": "平面図",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "通り芯 Y1〜Y7、片引戸の向き（仮）、2階を一室に、土間収納 FL−100",
+     "source": "",
+     "orig": "申請_平面図.pdf",
+     "file": "img/app_plan/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_plan/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/app_plan/2026-12-15_v1.pdf",
+     "thumb": "img/app_plan/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "平面図",
+   "view": "平面図",
+   "variant": ""
+  },
+  {
+   "id": "app_elev",
+   "title": "立面図",
+   "cat": "立面図",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "通り芯の寸法、窓を規格寸法に",
+     "source": "",
+     "orig": "申請_立面図.pdf",
+     "file": "img/app_elev/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_elev/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/app_elev/2026-12-15_v1.pdf",
+     "thumb": "img/app_elev/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "立面図",
+   "view": "立面図",
+   "variant": ""
+  },
+  {
+   "id": "tenkai",
+   "title": "展開図",
+   "cat": "展開図",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "2階を一室にした形で作り直し（14室）",
+     "source": "",
+     "orig": "展開図.pdf",
+     "file": "img/tenkai/2026-12-15_v1_p.png",
+     "pages": [
+      "img/tenkai/2026-12-15_v1_p.png",
+      "img/tenkai/2026-12-15_v1_p2.png",
+      "img/tenkai/2026-12-15_v1_p3.png",
+      "img/tenkai/2026-12-15_v1_p4.png",
+      "img/tenkai/2026-12-15_v1_p5.png",
+      "img/tenkai/2026-12-15_v1_p6.png",
+      "img/tenkai/2026-12-15_v1_p7.png",
+      "img/tenkai/2026-12-15_v1_p8.png",
+      "img/tenkai/2026-12-15_v1_p9.png",
+      "img/tenkai/2026-12-15_v1_p10.png",
+      "img/tenkai/2026-12-15_v1_p11.png",
+      "img/tenkai/2026-12-15_v1_p12.png",
+      "img/tenkai/2026-12-15_v1_p13.png",
+      "img/tenkai/2026-12-15_v1_p14.png"
+     ],
+     "pdf": "img/tenkai/2026-12-15_v1.pdf",
+     "thumb": "img/tenkai/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "展開図",
+   "view": "展開図",
+   "variant": ""
+  },
+  {
+   "id": "app_fittings",
+   "title": "建具表",
+   "cat": "建具表",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "姿図 1/50。既製は LIXIL TW・EW の姿図、南の木製・室内建具は製作",
+     "source": "",
+     "orig": "申請_建具表.pdf",
+     "file": "img/app_fittings/2026-12-15_v1_p.png",
+     "pages": [
+      "img/app_fittings/2026-12-15_v1_p.png",
+      "img/app_fittings/2026-12-15_v1_p2.png",
+      "img/app_fittings/2026-12-15_v1_p3.png"
+     ],
+     "pdf": "img/app_fittings/2026-12-15_v1.pdf",
+     "thumb": "img/app_fittings/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "建具表",
+   "view": "建具表",
+   "variant": ""
   }
  ],
  "tabs": [
@@ -2339,15 +2631,18 @@
    "動画"
   ],
   "図面": [
+   "表紙・概要",
+   "各種計算・表",
+   "配置図",
    "平面図",
-   "立面・展開図",
-   "照明・電気",
-   "建具・矩計",
-   "敷地",
-   "申請",
-   "工房",
-   "設備",
-   "設備器具リスト"
+   "立面図",
+   "断面図",
+   "展開図",
+   "建具表",
+   "電気設備",
+   "空調・換気設備",
+   "給排水・ガス設備",
+   "その他"
   ],
   "解析": [
    "体感温度（CFD）"
@@ -2365,5 +2660,8 @@
   "冬 18時",
   "夏",
   "中間期"
+ ],
+ "docTabs": [
+  "図面"
  ]
 }

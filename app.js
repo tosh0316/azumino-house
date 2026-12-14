@@ -22,7 +22,7 @@ async function main() {
   const tabs = M.tabs.filter(t => M.slots.some(s => s.tab === t));
   $('#tabs').innerHTML = tabs.map(t => `<button data-tab="${esc(t)}">${esc(t)}<span class="n">${Object.values(VIEWS).filter(v => v.tab === t).length}</span></button>`).join('');
   $$('#tabs button').forEach(b => b.onclick = () => { show(b.dataset.tab); history.replaceState(null, '', '#' + encodeURIComponent(b.dataset.tab)); window.scrollTo({ top: 0 }); });
-  $$('.cform').forEach(f => f.addEventListener('submit', send));
+  $$('.general .cform').forEach(f => f.addEventListener('submit', send));   // 全体へのひとこと（各図の欄は wire / wireDoc で付ける）
   const h = decodeURIComponent(location.hash.slice(1));
   const slot = M.slots.find(s => s.id === h);
   show(slot ? slot.tab : (tabs.includes(h) ? h : tabs[0]), slot);
@@ -44,9 +44,12 @@ function show(tab, focusSlot) {
       news.map(x => `<li><span class="d mono">${md(x.v.date)}</span><a href="#${esc(x.s.id)}" data-slot="${esc(x.s.id)}">${esc(x.s.view)}${x.s.variant ? '（' + esc(x.s.variant) + '）' : ''}</a> ${x.v.v > 1 ? '<span class="mono">v' + x.v.v + '</span>' : '新規'} ${esc(x.v.note)}</li>`).join('') + '</ul></details>' : '') +
     groups.map((g, i) => {
       const vs = Object.values(VIEWS).filter(v => v.tab === tab && v.group === g).sort((a, b) => a.order - b.order);
+      if (isDoc(tab))   // 図面: 1 冊の PDF のように、ファイルごとの全ページを下へ続けて並べる
+        return `<section class="grp doc" id="g${i}"><h2>${esc(g)}<span class="n">${vs.length}</span></h2>${vs.flatMap(v => v.slots).map(docHtml).join('')}</section>`;
       return `<section class="grp" id="g${i}"><h2>${esc(g)}<span class="n">${vs.length}</span></h2><div class="views">${vs.map(viewHtml).join('')}</div></section>`;
     }).join('');
   $$('.view').forEach(el => wire(el));
+  $$('.file').forEach(el => wireDoc(el));
   $$('.recent a').forEach(a => a.onclick = e => { e.preventDefault(); focus(a.dataset.slot); });
   if (focusSlot) setTimeout(() => focus(focusSlot.id), 50);
   paintComments();
@@ -54,8 +57,48 @@ function show(tab, focusSlot) {
 
 function focus(slotId) {
   const s = M.slots.find(x => x.id === slotId); if (!s) return;
+  const fe = $(`.file[data-slot="${CSS.escape(s.id)}"]`);
+  if (fe) { fe.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
   const el = $(`.view[data-key="${CSS.escape(`${s.tab}|${s.group}|${s.view}`)}"]`); if (!el) return;
   el._pick(s.id); el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// ---- 図面タブ: ファイル（slot）ごとに、見出し 1 行＋全ページの画像を下へ続ける ----
+const isDoc = tab => (M.docTabs || ['図面']).includes(tab);
+const pagesOf = v => v.pages || [v.file];
+
+function docHtml(s) {
+  return `<article class="file" data-slot="${esc(s.id)}">
+    <div class="fhead"><h3>${esc(s.view)}${s.variant ? '（' + esc(s.variant) + '）' : ''}</h3><span class="meta mono"></span><span class="links"></span>
+      <details class="talk"><summary>ひとこと<span class="n"></span></summary><div class="thread"></div>
+        <form class="cform"><input name="name" placeholder="名前" required><textarea name="text" rows="1" placeholder="この図へのひとこと" required></textarea><input name="website" class="hp" tabindex="-1" autocomplete="off"><button>送る</button></form>
+      </details></div>
+    <p class="note"></p><div class="hist"></div><div class="pages"></div></article>`;
+}
+
+function wireDoc(el) {
+  const s = M.slots.find(x => x.id === el.dataset.slot);
+  const latest = s.versions[s.versions.length - 1];
+  const setVer = v => {
+    const ps = pagesOf(v);
+    $('.pages', el).innerHTML = ps.map((p, i) => `<img class="page" loading="lazy" src="${esc(p)}" data-full="${esc(p)}" alt="${esc(s.view)} ${i + 1}">`).join('');
+    $('.meta', el).innerHTML = `v${v.v} · ${v.date}${ps.length > 1 ? ' · ' + ps.length + 'ページ' : ''}${v === latest ? '' : ' · 以前の版'}`;
+    $('.note', el).textContent = v.note || '';
+    $('.links', el).innerHTML = v.pdf ? `<a class="mono" href="${esc(v.pdf)}" target="_blank" rel="noopener">PDF ↗</a>` : '';
+    $$('.hist figure', el).forEach(f => f.classList.toggle('on', +f.dataset.v === v.v));
+    const f = $('.cform', el); f.dataset.slot = s.id; f.dataset.v = v.v;
+    $('.thread', el).dataset.slot = s.id;
+    paintComments();
+  };
+  $('.hist', el).innerHTML = s.versions.length > 1 ? s.versions.slice().reverse().map(x => `<figure data-v="${x.v}"><img src="${esc(x.thumb || x.file)}" alt=""><figcaption>v${x.v} ${md(x.date)}</figcaption></figure>`).join('') : '';
+  $$('.hist figure', el).forEach(f => f.onclick = () => setVer(s.versions.find(x => x.v === +f.dataset.v)));
+  el.addEventListener('click', e => {
+    const im = e.target.closest('img.page'); if (!im) return;
+    $('#lbimg').src = im.dataset.full; $('#lbopen').href = im.dataset.full;
+    $('#lbcap').textContent = s.view; $('#lb').hidden = false;
+  });
+  $('.cform', el).addEventListener('submit', send);
+  setVer(latest);
 }
 
 function media(s, v) {

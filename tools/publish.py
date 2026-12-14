@@ -60,6 +60,31 @@ def big(src, dst, w=3600):
         shutil.copy2(src, dst)
 
 
+def pdf_pages(pdf, d, base, slot, dpi=150):
+    """PDF の全ページを画像に（図面タブはページを続けて見せる）。1 ページ目は _p.png、2 ページ目から _p2.png…"""
+    import fitz
+    doc = fitz.open(pdf); out = []
+    for i, pg in enumerate(doc):
+        name = f'{base}_p.png' if i == 0 else f'{base}_p{i + 1}.png'
+        pg.get_pixmap(dpi=dpi).save(os.path.join(d, name))
+        out.append(f'img/{slot}/{name}')
+    doc.close()
+    return out
+
+
+def migrate_pages():
+    """PDF のある最新の版に pages（全ページの画像）がなければ作る"""
+    m = load(); n = 0
+    for s in m['slots']:
+        v = s['versions'][-1]
+        if v.get('pdf') and not v.get('pages') and os.path.exists(os.path.join(ROOT, v['pdf'])):
+            d = os.path.join(ROOT, 'img', s['id']); base = os.path.basename(v['pdf'])[:-4]
+            v['pages'] = pdf_pages(os.path.join(ROOT, v['pdf']), d, base, s['id']); v['file'] = v['pages'][0]; n += 1
+            print(s['id'], len(v['pages']), 'pages')
+    save(m)
+    print('migrated', n)
+
+
 def add(a):
     m = load()
     s = next((x for x in m['slots'] if x['id'] == a.slot), None)
@@ -89,11 +114,10 @@ def add(a):
         big(a.file, os.path.join(d, base + ext)); thumb(a.file, os.path.join(d, base + '_t.jpg'))
         ver.update(file=f'img/{a.slot}/{base}{ext}', thumb=f'img/{a.slot}/{base}_t.jpg', type='image')
     elif ext == '.pdf':
-        import fitz
         shutil.copy2(a.file, os.path.join(d, base + '.pdf'))
-        doc = fitz.open(a.file); pv = os.path.join(d, base + '_p.png'); doc[0].get_pixmap(dpi=200).save(pv); doc.close()
-        thumb(pv, os.path.join(d, base + '_t.jpg'))
-        ver.update(file=f'img/{a.slot}/{base}_p.png', pdf=f'img/{a.slot}/{base}.pdf', thumb=f'img/{a.slot}/{base}_t.jpg', type='image')
+        pages = pdf_pages(a.file, d, base, a.slot)
+        thumb(os.path.join(ROOT, pages[0]), os.path.join(d, base + '_t.jpg'))
+        ver.update(file=pages[0], pages=pages, pdf=f'img/{a.slot}/{base}.pdf', thumb=f'img/{a.slot}/{base}_t.jpg', type='image')
     elif ext in ('.mp4', '.webm'):
         shutil.copy2(a.file, os.path.join(d, base + ext))
         ver.update(file=f'img/{a.slot}/{base}{ext}', type='video')
@@ -143,6 +167,7 @@ def main():
     p.add_argument('--tab'); p.add_argument('--group'); p.add_argument('--view'); p.add_argument('--variant')
     p = sp.add_parser('push'); p.add_argument('msg', nargs='?', default='検討ボードを更新')
     sp.add_parser('list')
+    sp.add_parser('pages')
     p = sp.add_parser('comments'); p.add_argument('--all', action='store_true')
     p = sp.add_parser('reply'); p.add_argument('id'); p.add_argument('text'); p.add_argument('--name', default='Claude')
     p = sp.add_parser('resolve'); p.add_argument('id'); p.add_argument('--status', default='対応済')
@@ -154,6 +179,8 @@ def main():
     elif a.cmd == 'list':
         for s in sorted(load()['slots'], key=lambda s: (s.get('tab', ''), s.get('group', ''), s.get('order', 999))):
             v = s['versions'][-1]; print(f"{s.get('tab')}/{s.get('group')}/{s.get('view')} [{s.get('variant') or '-'}]  {s['id']}  v{v['v']} {v['date']}")
+    elif a.cmd == 'pages':
+        migrate_pages()
     elif a.cmd == 'comments':
         comments(a.all)
     elif a.cmd == 'reply':

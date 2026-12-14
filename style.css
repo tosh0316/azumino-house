@@ -100,3 +100,17 @@ main { max-width: 1320px; margin: 0 auto; padding: 8px 40px 40px; }
   .cform { grid-template-columns: 1fr; }
   .cform button { justify-self: end; }
 }
+
+/* 図面タブ: 1 冊の PDF のように、ファイルごとの全ページを下へ続ける（ファイルの境は見出し 1 行だけ） */
+.grp.doc { padding-top: 40px; }
+.grp.doc > h2 { margin-bottom: 18px; }
+.file { scroll-margin-top: 110px; margin: 0 auto 34px; max-width: 1180px; }
+.fhead { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 18px; padding: 0 2px 8px; }
+.fhead h3 { font-size: 14.5px; font-weight: 400; margin: 0; letter-spacing: .06em; }
+.fhead .meta { margin: 0; }
+.fhead .talk { margin: 0 0 0 auto; }
+.fhead .talk[open] { flex-basis: 100%; margin-left: 0; }
+.file .note { margin: -4px 2px 8px; font-size: 12.5px; }
+.file .hist { margin: 0 2px 10px; }
+.pages { display: flex; flex-direction: column; gap: 14px; }
+.pages .page { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--rule); box-shadow: 0 1px 6px rgba(38, 45, 53, .06); cursor: zoom-in; }
