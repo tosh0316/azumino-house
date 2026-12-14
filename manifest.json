@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-14T20:04",
+ "updated": "2026-12-14T21:30",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1489,6 +1489,17 @@
      "pdf": "img/elec_light/2026-12-14_v3.pdf",
      "thumb": "img/elec_light/2026-12-14_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-14",
+     "note": "土間収納・ロフト収納の DL、文字の重なりを整理",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明器具配置図.pdf",
+     "file": "img/elec_light/2026-12-14_v4_p.png",
+     "pdf": "img/elec_light/2026-12-14_v4.pdf",
+     "thumb": "img/elec_light/2026-12-14_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1511,6 +1522,17 @@
      "file": "img/elec_wiring/2026-12-14_v1_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v1.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "玄関入ってすぐ左にスイッチを集約・キッチン 3 路・人感センサー・重なり整理",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-14_v2_p.png",
+     "pdf": "img/elec_wiring/2026-12-14_v2.pdf",
+     "thumb": "img/elec_wiring/2026-12-14_v2_t.jpg",
      "type": "image"
     }
    ],
