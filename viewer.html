@@ -38,7 +38,7 @@
   </div>
   <button class="tog on" id="site">地面</button>
 </div>
-<p class="hint">ドラッグで回転・ホイール／ピンチで拡大・右ドラッグ／2 本指で移動　<span class="mono" id="ver"></span></p>
+<p class="hint">ドラッグで回転（建物の中心まわり）・ホイール／ピンチで拡大　<span class="mono" id="ver"></span></p>
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
@@ -57,12 +57,13 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure
 const scene = new THREE.Scene(); scene.background = new THREE.Color('#F7F9F8');
 const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 400);
 const controls = new OrbitControls(camera, canvas); controls.enableDamping = true;
+controls.enablePan = false;                        // 回転の中心は常に建物の中心（ずらさない）
+controls.minDistance = 4; controls.maxDistance = 70; controls.maxPolarAngle = Math.PI * 0.495;
 scene.add(new THREE.HemisphereLight('#ffffff', '#b9b2a6', 1.4));
 const sun = new THREE.DirectionalLight('#fff6e8', 2.2); sun.position.set(-12, 18, 10); scene.add(sun);
 
 // 家ローカル（x, y, 高さ）→ glTF（x, 高さ, -y）。家の範囲 x 0〜10.9・y 0〜10.0
-const C = new THREE.Vector3(5.5, 2.2, -5.0);
-camera.position.set(-15, 15, 15); controls.target.copy(C); controls.update();
+
 const CLIP = new THREE.Plane(new THREE.Vector3(0, -1, 0), 2.5);    // 1 階表示: 下がり天井（GL+2.6）の下で切る
 
 const draco = new DRACOLoader(); draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
@@ -74,6 +75,9 @@ loader.load('assets/house.glb?' + Date.now(), g => {
     if (/^G_/.test(o.name)) G[o.name] = o;
   });
   scene.add(g.scene);
+  // 回転の中心＝建物の中心（家ローカル x 0〜10.92・y 0〜10.01（玄関ポーチ〜11.9）・高さ 0〜6.0 → glTF は (x, 高さ, -y)）
+  const c = new THREE.Vector3(5.46, 2.6, -5.6);
+  controls.target.copy(c); camera.position.copy(c).add(new THREE.Vector3(-0.62, 0.55, 0.56).multiplyScalar(22)); controls.update();
   document.getElementById('load').remove();
   setMode('ALL');
 }, undefined, e => { document.getElementById('load').textContent = '読み込めませんでした'; console.error(e); });
