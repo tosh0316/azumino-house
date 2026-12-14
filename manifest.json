@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-14T21:30",
+ "updated": "2026-12-14T21:45",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1500,6 +1500,17 @@
      "pdf": "img/elec_light/2026-12-14_v4.pdf",
      "thumb": "img/elec_light/2026-12-14_v4_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-14",
+     "note": "WIC の DL を通路の真ん中に 3 灯",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明器具配置図.pdf",
+     "file": "img/elec_light/2026-12-14_v5_p.png",
+     "pdf": "img/elec_light/2026-12-14_v5.pdf",
+     "thumb": "img/elec_light/2026-12-14_v5_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1533,6 +1544,17 @@
      "file": "img/elec_wiring/2026-12-14_v2_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v2.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "LDK 入口にキッチン・ダイニング・小さがりを集約、配線は最短で二重なし、トイレ人感、換気扇",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-14_v3_p.png",
+     "pdf": "img/elec_wiring/2026-12-14_v3.pdf",
+     "thumb": "img/elec_wiring/2026-12-14_v3_t.jpg",
      "type": "image"
     }
    ],
