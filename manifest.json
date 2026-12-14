@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T01:31",
+ "updated": "2026-12-15T01:42",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1652,6 +1652,20 @@
      "pdf": "img/app_light/2026-12-15_v2.pdf",
      "thumb": "img/app_light/2026-12-15_v2_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "W7 を広げて寝室の換気も適合（0.67㎡）。全居室 適合",
+     "source": "",
+     "orig": "申請_採光・換気計算書.pdf",
+     "file": "img/app_light/2026-12-15_v3_p.png",
+     "pages": [
+      "img/app_light/2026-12-15_v3_p.png"
+     ],
+     "pdf": "img/app_light/2026-12-15_v3.pdf",
+     "thumb": "img/app_light/2026-12-15_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2095,6 +2109,20 @@
      "pdf": "img/plumb/2026-12-15_v3.pdf",
      "thumb": "img/plumb/2026-12-15_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "給水を上水道に（南西の量水器から）",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_給排水衛生ガス設備図.pdf",
+     "file": "img/plumb/2026-12-15_v4_p.png",
+     "pages": [
+      "img/plumb/2026-12-15_v4_p.png"
+     ],
+     "pdf": "img/plumb/2026-12-15_v4.pdf",
+     "thumb": "img/plumb/2026-12-15_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2442,6 +2470,20 @@
      "pdf": "img/app_plan/2026-12-15_v8.pdf",
      "thumb": "img/app_plan/2026-12-15_v8_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 9,
+     "date": "2026-12-15",
+     "note": "寝室の東の窓 W7 を 730×970 に（換気）",
+     "source": "",
+     "orig": "申請_平面図.pdf",
+     "file": "img/app_plan/2026-12-15_v9_p.png",
+     "pages": [
+      "img/app_plan/2026-12-15_v9_p.png"
+     ],
+     "pdf": "img/app_plan/2026-12-15_v9.pdf",
+     "thumb": "img/app_plan/2026-12-15_v9_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2480,6 +2522,20 @@
      ],
      "pdf": "img/app_elev/2026-12-15_v1.pdf",
      "thumb": "img/app_elev/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "W7 を 730×970 に",
+     "source": "",
+     "orig": "申請_立面図.pdf",
+     "file": "img/app_elev/2026-12-15_v3_p.png",
+     "pages": [
+      "img/app_elev/2026-12-15_v3_p.png"
+     ],
+     "pdf": "img/app_elev/2026-12-15_v3.pdf",
+     "thumb": "img/app_elev/2026-12-15_v3_t.jpg",
      "type": "image"
     }
    ],
@@ -2575,6 +2631,33 @@
      "pdf": "img/tenkai/2026-12-15_v3.pdf",
      "thumb": "img/tenkai/2026-12-15_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "W7 を 730×970 に",
+     "source": "",
+     "orig": "展開図.pdf",
+     "file": "img/tenkai/2026-12-15_v4_p.png",
+     "pages": [
+      "img/tenkai/2026-12-15_v4_p.png",
+      "img/tenkai/2026-12-15_v4_p2.png",
+      "img/tenkai/2026-12-15_v4_p3.png",
+      "img/tenkai/2026-12-15_v4_p4.png",
+      "img/tenkai/2026-12-15_v4_p5.png",
+      "img/tenkai/2026-12-15_v4_p6.png",
+      "img/tenkai/2026-12-15_v4_p7.png",
+      "img/tenkai/2026-12-15_v4_p8.png",
+      "img/tenkai/2026-12-15_v4_p9.png",
+      "img/tenkai/2026-12-15_v4_p10.png",
+      "img/tenkai/2026-12-15_v4_p11.png",
+      "img/tenkai/2026-12-15_v4_p12.png",
+      "img/tenkai/2026-12-15_v4_p13.png",
+      "img/tenkai/2026-12-15_v4_p14.png"
+     ],
+     "pdf": "img/tenkai/2026-12-15_v4.pdf",
+     "thumb": "img/tenkai/2026-12-15_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2613,6 +2696,22 @@
      "pdf": "img/app_fittings/2026-12-15_v1.pdf",
      "thumb": "img/app_fittings/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "W7 を TW 横すべり出し 06909（730×970）、D3 を製作に",
+     "source": "",
+     "orig": "申請_建具表.pdf",
+     "file": "img/app_fittings/2026-12-15_v3_p.png",
+     "pages": [
+      "img/app_fittings/2026-12-15_v3_p.png",
+      "img/app_fittings/2026-12-15_v3_p2.png",
+      "img/app_fittings/2026-12-15_v3_p3.png"
+     ],
+     "pdf": "img/app_fittings/2026-12-15_v3.pdf",
+     "thumb": "img/app_fittings/2026-12-15_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2638,6 +2737,20 @@
      ],
      "pdf": "img/plumb_site/2026-12-15_v1.pdf",
      "thumb": "img/plumb_site/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "給水を上水道に（市が敷地の南西の角まで・量水器）。ガレージに小型電気温水器。清掃車のホースの道のり（約 26m）",
+     "source": "",
+     "orig": "給排水ガス_敷地全体図_v2.pdf",
+     "file": "img/plumb_site/2026-12-15_v2_p.png",
+     "pages": [
+      "img/plumb_site/2026-12-15_v2_p.png"
+     ],
+     "pdf": "img/plumb_site/2026-12-15_v2.pdf",
+     "thumb": "img/plumb_site/2026-12-15_v2_t.jpg",
      "type": "image"
     }
    ],
