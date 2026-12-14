@@ -15,6 +15,8 @@ h1 { margin: 6px 0 0; font-size: 28px; font-weight: 500; letter-spacing: .08em; 
 h1 .sub { font-size: 14px; font-weight: 300; color: var(--sub); letter-spacing: .12em; margin-left: 1em; }
 .voice { margin: 10px 0 0; font-family: "Zen Old Mincho", serif; font-size: 15px; color: var(--sub); letter-spacing: .08em; }
 .upd { margin: 0; font-size: 11px; color: var(--mute); }
+.side { text-align: right; }
+.v3d { display: inline-block; font-size: 14px; color: var(--ink); text-decoration: none; letter-spacing: .1em; border-bottom: 1px solid var(--ink); padding-bottom: 2px; margin-bottom: 10px; }
 
 .tabs, .groups { max-width: 1320px; margin: 0 auto; padding: 0 40px; display: flex; flex-wrap: wrap; gap: 4px 34px; }
 .tabs { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--rule); padding-top: 10px; }

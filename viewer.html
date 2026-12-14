@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>安曇野の家 — 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+  /* cotomos VI: 月白 #F7F9F8 / 藍墨 #262D35 / 藍鼠 #93A3AC（罫 #D6DDDF）/ 秋桜 #A4587F（選んでいる表示の下線だけ） */
+  :root { --bg: #F7F9F8; --ink: #262D35; --sub: #5C6873; --mute: #93A3AC; --rule: #D6DDDF; --acc: #A4587F; color-scheme: light; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: "IBM Plex Sans JP", sans-serif; font-weight: 300; overflow: hidden; }
+  #c { position: fixed; inset: 0; }
+  .bar { position: fixed; left: 0; right: 0; top: 0; display: flex; align-items: baseline; gap: 28px; flex-wrap: wrap; padding: 18px 28px 12px; background: linear-gradient(var(--bg) 70%, rgba(247, 249, 248, 0)); }
+  .bar a.back { font-size: 12px; color: var(--sub); text-decoration: none; letter-spacing: .08em; }
+  .bar h1 { margin: 0; font-size: 18px; font-weight: 500; letter-spacing: .1em; }
+  .modes { display: flex; gap: 22px; }
+  .modes button, .tog { background: none; border: 0; padding: 4px 0 6px; font: inherit; font-size: 14px; color: var(--mute); cursor: pointer; letter-spacing: .08em; border-bottom: 2px solid transparent; }
+  .modes button.on { color: var(--ink); border-bottom-color: var(--acc); }
+  .tog.on { color: var(--ink); }
+  .hint { position: fixed; left: 28px; bottom: 16px; font-size: 11px; color: var(--mute); letter-spacing: .06em; }
+  .hint .mono { font-family: "IBM Plex Mono", monospace; }
+  #load { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--mute); }
+  @media (max-width: 640px) { .bar { padding: 14px 16px 10px; gap: 10px 18px; } .hint { left: 16px; } }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="load">loading…</div>
+<div class="bar">
+  <a class="back" href="./">← 検討ボード</a>
+  <h1>安曇野の家 3D</h1>
+  <div class="modes">
+    <button data-m="1F">1階</button><button data-m="12F">1・2階</button><button data-m="ALL" class="on">全体</button>
+  </div>
+  <button class="tog on" id="site">地面</button>
+</div>
+<p class="hint">ドラッグで回転・ホイール／ピンチで拡大・右ドラッグ／2 本指で移動　<span class="mono" id="ver"></span></p>
+<script type="importmap">
+{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+               "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+
+const canvas = document.getElementById('c');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05;
+const scene = new THREE.Scene(); scene.background = new THREE.Color('#F7F9F8');
+const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 400);
+const controls = new OrbitControls(camera, canvas); controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight('#ffffff', '#b9b2a6', 1.4));
+const sun = new THREE.DirectionalLight('#fff6e8', 2.2); sun.position.set(-12, 18, 10); scene.add(sun);
+
+// 家ローカル（x, y, 高さ）→ glTF（x, 高さ, -y）。家の範囲 x 0〜10.9・y 0〜10.0
+const C = new THREE.Vector3(5.5, 2.2, -5.0);
+camera.position.set(-15, 15, 15); controls.target.copy(C); controls.update();
+const CLIP = new THREE.Plane(new THREE.Vector3(0, -1, 0), 2.5);    // 1 階表示: 下がり天井（GL+2.6）の下で切る
+
+const draco = new DRACOLoader(); draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+const loader = new GLTFLoader(); loader.setDRACOLoader(draco);
+const G = {};
+loader.load('assets/house.glb?' + Date.now(), g => {
+  g.scene.traverse(o => {
+    if (o.isMesh) { const ms = Array.isArray(o.material) ? o.material : [o.material]; ms.forEach(m => { m.side = THREE.DoubleSide; m.clippingPlanes = null; }); }
+    if (/^G_/.test(o.name)) G[o.name] = o;
+  });
+  scene.add(g.scene);
+  document.getElementById('load').remove();
+  setMode('ALL');
+}, undefined, e => { document.getElementById('load').textContent = '読み込めませんでした'; console.error(e); });
+fetch('assets/house.json?' + Date.now()).then(r => r.ok ? r.json() : null).then(j => { if (j) document.getElementById('ver').textContent = 'model ' + j.date; }).catch(() => {});
+
+function setMode(m) {
+  document.querySelectorAll('.modes button').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+  if (G.G_ROOF) G.G_ROOF.visible = m === 'ALL';
+  if (G.G_2F) G.G_2F.visible = m !== '1F';
+  renderer.clippingPlanes = m === '1F' ? [CLIP] : [];
+}
+document.querySelectorAll('.modes button').forEach(b => b.onclick = () => setMode(b.dataset.m));
+document.getElementById('site').onclick = e => { const on = !e.target.classList.contains('on'); e.target.classList.toggle('on', on); if (G.G_SITE) G.G_SITE.visible = on; };
+
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+addEventListener('resize', resize); resize();
+renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+</script>
+</body>
+</html>

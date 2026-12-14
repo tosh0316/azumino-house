@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-14T21:45",
+ "updated": "2026-12-14T21:55",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1555,6 +1555,17 @@
      "file": "img/elec_wiring/2026-12-14_v3_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v3.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-14",
+     "note": "コンセントの傍記を記号のすぐ横に",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-14_v4_p.png",
+     "pdf": "img/elec_wiring/2026-12-14_v4.pdf",
+     "thumb": "img/elec_wiring/2026-12-14_v4_t.jpg",
      "type": "image"
     }
    ],
