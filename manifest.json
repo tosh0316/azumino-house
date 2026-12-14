@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T00:46",
+ "updated": "2026-12-15T01:14",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1237,197 +1237,6 @@
    "variant": "夜"
   },
   {
-   "id": "plan_sheet",
-   "title": "平面図（スタディ 1・2階）",
-   "cat": "図面",
-   "order": 2,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v13 ダイニングを南西へ",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v13スタディ_ダイニング南西_平面図.png",
-     "file": "img/plan_sheet/2026-12-12_v1.png",
-     "thumb": "img/plan_sheet/2026-12-12_v1_t.jpg",
-     "type": "image"
-    },
-    {
-     "v": 2,
-     "date": "2026-12-12",
-     "note": "v13b D2 を東へ",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v13bスタディ_ダイニング南西_平面図.png",
-     "file": "img/plan_sheet/2026-12-12_v2.png",
-     "thumb": "img/plan_sheet/2026-12-12_v2_t.jpg",
-     "type": "image"
-    },
-    {
-     "v": 3,
-     "date": "2026-12-12",
-     "note": "v13c 西の窓・下がり壁",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v13cスタディ_ダイニング南西_平面図.png",
-     "file": "img/plan_sheet/2026-12-12_v3.png",
-     "thumb": "img/plan_sheet/2026-12-12_v3_t.jpg",
-     "type": "image"
-    },
-    {
-     "v": 4,
-     "date": "2026-12-13",
-     "note": "v13m",
-     "source": "seed",
-     "orig": "v13m_平面図_高解像度.png",
-     "file": "img/plan_sheet/2026-12-13_v4.png",
-     "thumb": "img/plan_sheet/2026-12-13_v4_t.jpg",
-     "type": "image"
-    },
-    {
-     "v": 5,
-     "date": "2026-12-14",
-     "note": "軒先を点線、1 階にウッドデッキ・玄関ポーチ・踏み石、2 階に草屋根と玄関の庇の見え掛かり",
-     "source": "",
-     "orig": "v13n_平面図_高解像度.png",
-     "file": "img/plan_sheet/2026-12-14_v5.png",
-     "thumb": "img/plan_sheet/2026-12-14_v5_t.jpg",
-     "type": "image"
-    }
-   ],
-   "tab": "図面",
-   "group": "平面図",
-   "view": "平面図（スタディ 1・2階）",
-   "variant": ""
-  },
-  {
-   "id": "plan_1F",
-   "title": "1階（拡大）",
-   "cat": "図面",
-   "order": 3,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-13",
-     "note": "v13m",
-     "source": "seed",
-     "orig": "v13m_平面図_1階_拡大.png",
-     "file": "img/plan_1F/2026-12-13_v1.png",
-     "thumb": "img/plan_1F/2026-12-13_v1_t.jpg",
-     "type": "image"
-    },
-    {
-     "v": 2,
-     "date": "2026-12-14",
-     "note": "軒先（点線）・ウッドデッキ・玄関ポーチ・踏み石",
-     "source": "",
-     "orig": "v13n_平面図_1階_拡大.png",
-     "file": "img/plan_1F/2026-12-14_v2.png",
-     "thumb": "img/plan_1F/2026-12-14_v2_t.jpg",
-     "type": "image"
-    }
-   ],
-   "tab": "図面",
-   "group": "平面図",
-   "view": "1階（拡大）",
-   "variant": ""
-  },
-  {
-   "id": "plan_2F",
-   "title": "2階（拡大）",
-   "cat": "図面",
-   "order": 4,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-13",
-     "note": "v13m",
-     "source": "seed",
-     "orig": "v13m_平面図_2階_拡大.png",
-     "file": "img/plan_2F/2026-12-13_v1.png",
-     "thumb": "img/plan_2F/2026-12-13_v1_t.jpg",
-     "type": "image"
-    },
-    {
-     "v": 2,
-     "date": "2026-12-14",
-     "note": "大屋根の軒先（点線）・草屋根と玄関の庇の見え掛かり",
-     "source": "",
-     "orig": "v13n_平面図_2階_拡大.png",
-     "file": "img/plan_2F/2026-12-14_v2.png",
-     "thumb": "img/plan_2F/2026-12-14_v2_t.jpg",
-     "type": "image"
-    }
-   ],
-   "tab": "図面",
-   "group": "平面図",
-   "view": "2階（拡大）",
-   "variant": ""
-  },
-  {
-   "id": "drawings_pdf",
-   "title": "平面・立面・展開図（v13m・前の版）",
-   "cat": "図面",
-   "order": 1,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-13",
-     "note": "v13m",
-     "source": "seed",
-     "orig": "安曇野の家_v13m_平面・立面・展開図.pdf",
-     "file": "img/drawings_pdf/2026-12-13_v1_p.png",
-     "pdf": "img/drawings_pdf/2026-12-13_v1.pdf",
-     "thumb": "img/drawings_pdf/2026-12-13_v1_t.jpg",
-     "type": "image",
-     "pages": [
-      "img/drawings_pdf/2026-12-13_v1_p.png",
-      "img/drawings_pdf/2026-12-13_v1_p2.png",
-      "img/drawings_pdf/2026-12-13_v1_p3.png",
-      "img/drawings_pdf/2026-12-13_v1_p4.png",
-      "img/drawings_pdf/2026-12-13_v1_p5.png",
-      "img/drawings_pdf/2026-12-13_v1_p6.png",
-      "img/drawings_pdf/2026-12-13_v1_p7.png",
-      "img/drawings_pdf/2026-12-13_v1_p8.png",
-      "img/drawings_pdf/2026-12-13_v1_p9.png",
-      "img/drawings_pdf/2026-12-13_v1_p10.png",
-      "img/drawings_pdf/2026-12-13_v1_p11.png",
-      "img/drawings_pdf/2026-12-13_v1_p12.png",
-      "img/drawings_pdf/2026-12-13_v1_p13.png",
-      "img/drawings_pdf/2026-12-13_v1_p14.png",
-      "img/drawings_pdf/2026-12-13_v1_p15.png",
-      "img/drawings_pdf/2026-12-13_v1_p16.png",
-      "img/drawings_pdf/2026-12-13_v1_p17.png",
-      "img/drawings_pdf/2026-12-13_v1_p18.png"
-     ]
-    }
-   ],
-   "tab": "図面",
-   "group": "その他",
-   "view": "平面・立面・展開図（v13m・前の版）",
-   "variant": ""
-  },
-  {
-   "id": "fittings",
-   "title": "建具リスト（前の版）",
-   "cat": "図面",
-   "order": 2,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-13",
-     "note": "v13m",
-     "source": "seed",
-     "orig": "v13m_建具リスト.png",
-     "file": "img/fittings/2026-12-13_v1.png",
-     "thumb": "img/fittings/2026-12-13_v1_t.jpg",
-     "type": "image"
-    }
-   ],
-   "tab": "図面",
-   "group": "建具表",
-   "view": "建具リスト（前の版）",
-   "variant": ""
-  },
-  {
    "id": "kanabakari_wall",
    "title": "矩計 面構成（壁）",
    "cat": "図面",
@@ -2074,7 +1883,7 @@
    "id": "kobo_section",
    "title": "工房 短手断面スタディ",
    "cat": "工房",
-   "order": 2,
+   "order": 4,
    "versions": [
     {
      "v": 1,
@@ -2148,7 +1957,7 @@
     }
    ],
    "tab": "図面",
-   "group": "その他",
+   "group": "断面図",
    "view": "工房 短手断面スタディ",
    "variant": ""
   },
@@ -2249,9 +2058,9 @@
   },
   {
    "id": "plumb",
-   "title": "給排水衛生・ガス設備図",
+   "title": "給排水衛生・ガス設備図（母屋 P-01）",
    "cat": "設備",
-   "order": 1,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -2272,11 +2081,25 @@
      "file": "img/plumb/2026-12-14_v2.png",
      "thumb": "img/plumb/2026-12-14_v2_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "浄化槽を 7 人槽（延べ面積 130㎡超）に",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_給排水衛生ガス設備図.pdf",
+     "file": "img/plumb/2026-12-15_v3_p.png",
+     "pages": [
+      "img/plumb/2026-12-15_v3_p.png"
+     ],
+     "pdf": "img/plumb/2026-12-15_v3.pdf",
+     "thumb": "img/plumb/2026-12-15_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
    "group": "給排水・ガス設備",
-   "view": "給排水衛生・ガス設備図",
+   "view": "給排水衛生・ガス設備図（母屋 P-01）",
    "variant": ""
   },
   {
@@ -2486,6 +2309,20 @@
      "pdf": "img/app_finish/2026-12-15_v1.pdf",
      "thumb": "img/app_finish/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "外部仕上表（屋根・外壁・軒天・足元・外構）を追加",
+     "source": "",
+     "orig": "申請_仕上表.pdf",
+     "file": "img/app_finish/2026-12-15_v2_p.png",
+     "pages": [
+      "img/app_finish/2026-12-15_v2_p.png"
+     ],
+     "pdf": "img/app_finish/2026-12-15_v2.pdf",
+     "thumb": "img/app_finish/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2501,6 +2338,85 @@
    "versions": [
     {
      "v": 1,
+     "date": "2026-12-12",
+     "note": "v13 ダイニングを南西へ",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13スタディ_ダイニング南西_平面図.png",
+     "file": "img/plan_sheet/2026-12-12_v1.png",
+     "thumb": "img/plan_sheet/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "pages": [
+      "img/plan_sheet/2026-12-12_v1.png"
+     ]
+    },
+    {
+     "v": 2,
+     "date": "2026-12-12",
+     "note": "v13b D2 を東へ",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13bスタディ_ダイニング南西_平面図.png",
+     "file": "img/plan_sheet/2026-12-12_v2.png",
+     "thumb": "img/plan_sheet/2026-12-12_v2_t.jpg",
+     "type": "image",
+     "pages": [
+      "img/plan_sheet/2026-12-12_v2.png"
+     ]
+    },
+    {
+     "v": 3,
+     "date": "2026-12-12",
+     "note": "v13c 西の窓・下がり壁",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13cスタディ_ダイニング南西_平面図.png",
+     "file": "img/plan_sheet/2026-12-12_v3.png",
+     "thumb": "img/plan_sheet/2026-12-12_v3_t.jpg",
+     "type": "image",
+     "pages": [
+      "img/plan_sheet/2026-12-12_v3.png"
+     ]
+    },
+    {
+     "v": 4,
+     "date": "2026-12-13",
+     "note": "v13m",
+     "source": "seed",
+     "orig": "v13m_平面図_高解像度.png",
+     "file": "img/plan_sheet/2026-12-13_v4.png",
+     "thumb": "img/plan_sheet/2026-12-13_v4_t.jpg",
+     "type": "image",
+     "pages": [
+      "img/plan_sheet/2026-12-13_v4.png"
+     ]
+    },
+    {
+     "date": "2026-12-13",
+     "source": "drawings_pdf",
+     "orig": "安曇野の家_v13m_平面・立面・展開図.pdf",
+     "pdf": "img/drawings_pdf/2026-12-13_v1.pdf",
+     "type": "image",
+     "note": "v13m（平面・立面・展開図の PDF の平面図）",
+     "file": "img/drawings_pdf/2026-12-13_v1_p.png",
+     "thumb": "img/drawings_pdf/2026-12-13_v1_t.jpg",
+     "pages": [
+      "img/drawings_pdf/2026-12-13_v1_p.png"
+     ],
+     "v": 5
+    },
+    {
+     "v": 6,
+     "date": "2026-12-14",
+     "note": "軒先を点線、1 階にウッドデッキ・玄関ポーチ・踏み石、2 階に草屋根と玄関の庇の見え掛かり",
+     "source": "",
+     "orig": "v13n_平面図_高解像度.png",
+     "file": "img/plan_sheet/2026-12-14_v5.png",
+     "thumb": "img/plan_sheet/2026-12-14_v5_t.jpg",
+     "type": "image",
+     "pages": [
+      "img/plan_sheet/2026-12-14_v5.png"
+     ]
+    },
+    {
+     "v": 7,
      "date": "2026-12-15",
      "note": "通り芯 Y1〜Y7、片引戸の向き（仮）、2階を一室に、土間収納 FL−100",
      "source": "",
@@ -2511,6 +2427,20 @@
      ],
      "pdf": "img/app_plan/2026-12-15_v1.pdf",
      "thumb": "img/app_plan/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 8,
+     "date": "2026-12-15",
+     "note": "ウッドデッキ・玄関ポーチと庇・軒先・草屋根を追加。スタディ・拡大の平面図はこの枠の前の版に",
+     "source": "",
+     "orig": "申請_平面図.pdf",
+     "file": "img/app_plan/2026-12-15_v8_p.png",
+     "pages": [
+      "img/app_plan/2026-12-15_v8_p.png"
+     ],
+     "pdf": "img/app_plan/2026-12-15_v8.pdf",
+     "thumb": "img/app_plan/2026-12-15_v8_t.jpg",
      "type": "image"
     }
    ],
@@ -2526,7 +2456,20 @@
    "order": 1,
    "versions": [
     {
-     "v": 1,
+     "date": "2026-12-13",
+     "source": "drawings_pdf",
+     "orig": "安曇野の家_v13m_平面・立面・展開図.pdf",
+     "pdf": "img/drawings_pdf/2026-12-13_v1.pdf",
+     "type": "image",
+     "note": "v13m（平面・立面・展開図の PDF の立面図）",
+     "file": "img/drawings_pdf/2026-12-13_v1_p2.png",
+     "pages": [
+      "img/drawings_pdf/2026-12-13_v1_p2.png"
+     ],
+     "v": 1
+    },
+    {
+     "v": 2,
      "date": "2026-12-15",
      "note": "通り芯の寸法、窓を規格寸法に",
      "source": "",
@@ -2552,7 +2495,35 @@
    "order": 1,
    "versions": [
     {
-     "v": 1,
+     "date": "2026-12-13",
+     "source": "drawings_pdf",
+     "orig": "安曇野の家_v13m_平面・立面・展開図.pdf",
+     "pdf": "img/drawings_pdf/2026-12-13_v1.pdf",
+     "type": "image",
+     "note": "v13m（2 階を一室にする前）",
+     "file": "img/drawings_pdf/2026-12-13_v1_p3.png",
+     "pages": [
+      "img/drawings_pdf/2026-12-13_v1_p3.png",
+      "img/drawings_pdf/2026-12-13_v1_p4.png",
+      "img/drawings_pdf/2026-12-13_v1_p5.png",
+      "img/drawings_pdf/2026-12-13_v1_p6.png",
+      "img/drawings_pdf/2026-12-13_v1_p7.png",
+      "img/drawings_pdf/2026-12-13_v1_p8.png",
+      "img/drawings_pdf/2026-12-13_v1_p9.png",
+      "img/drawings_pdf/2026-12-13_v1_p10.png",
+      "img/drawings_pdf/2026-12-13_v1_p11.png",
+      "img/drawings_pdf/2026-12-13_v1_p12.png",
+      "img/drawings_pdf/2026-12-13_v1_p13.png",
+      "img/drawings_pdf/2026-12-13_v1_p14.png",
+      "img/drawings_pdf/2026-12-13_v1_p15.png",
+      "img/drawings_pdf/2026-12-13_v1_p16.png",
+      "img/drawings_pdf/2026-12-13_v1_p17.png",
+      "img/drawings_pdf/2026-12-13_v1_p18.png"
+     ],
+     "v": 1
+    },
+    {
+     "v": 2,
      "date": "2026-12-15",
      "note": "2階を一室にした形で作り直し（14室）",
      "source": "",
@@ -2577,6 +2548,33 @@
      "pdf": "img/tenkai/2026-12-15_v1.pdf",
      "thumb": "img/tenkai/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "FL・CL と通り芯、室名とキープラン、輪郭の角を直す、見えがかりは見る壁から 1,200 まで",
+     "source": "",
+     "orig": "展開図.pdf",
+     "file": "img/tenkai/2026-12-15_v3_p.png",
+     "pages": [
+      "img/tenkai/2026-12-15_v3_p.png",
+      "img/tenkai/2026-12-15_v3_p2.png",
+      "img/tenkai/2026-12-15_v3_p3.png",
+      "img/tenkai/2026-12-15_v3_p4.png",
+      "img/tenkai/2026-12-15_v3_p5.png",
+      "img/tenkai/2026-12-15_v3_p6.png",
+      "img/tenkai/2026-12-15_v3_p7.png",
+      "img/tenkai/2026-12-15_v3_p8.png",
+      "img/tenkai/2026-12-15_v3_p9.png",
+      "img/tenkai/2026-12-15_v3_p10.png",
+      "img/tenkai/2026-12-15_v3_p11.png",
+      "img/tenkai/2026-12-15_v3_p12.png",
+      "img/tenkai/2026-12-15_v3_p13.png",
+      "img/tenkai/2026-12-15_v3_p14.png"
+     ],
+     "pdf": "img/tenkai/2026-12-15_v3.pdf",
+     "thumb": "img/tenkai/2026-12-15_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2592,6 +2590,16 @@
    "versions": [
     {
      "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m（文字の建具リスト）",
+     "source": "seed",
+     "orig": "v13m_建具リスト.png",
+     "file": "img/fittings/2026-12-13_v1.png",
+     "thumb": "img/fittings/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
      "date": "2026-12-15",
      "note": "姿図 1/50。既製は LIXIL TW・EW の姿図、南の木製・室内建具は製作",
      "source": "",
@@ -2610,6 +2618,32 @@
    "tab": "図面",
    "group": "建具表",
    "view": "建具表",
+   "variant": ""
+  },
+  {
+   "id": "plumb_site",
+   "title": "給排水・ガス 敷地全体図（P-00）",
+   "cat": "給排水・ガス設備",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "井戸（南西）→ 母屋・ガレージ、排水 → 東の桝 → 合併浄化槽 7 人槽 → 浸透（南東）。ガレージ（工房）の拡大 1/100",
+     "source": "",
+     "orig": "給排水ガス_敷地全体図.pdf",
+     "file": "img/plumb_site/2026-12-15_v1_p.png",
+     "pages": [
+      "img/plumb_site/2026-12-15_v1_p.png"
+     ],
+     "pdf": "img/plumb_site/2026-12-15_v1.pdf",
+     "thumb": "img/plumb_site/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "給排水・ガス設備",
+   "view": "給排水・ガス 敷地全体図（P-00）",
    "variant": ""
   }
  ],
@@ -2641,8 +2675,7 @@
    "建具表",
    "電気設備",
    "空調・換気設備",
-   "給排水・ガス設備",
-   "その他"
+   "給排水・ガス設備"
   ],
   "解析": [
    "体感温度（CFD）"
