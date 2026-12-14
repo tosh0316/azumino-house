@@ -1,12 +1,14 @@
 """安曇野の家 検討ボード（GitHub Pages）への公開とコメントの読み書き。
 使い方（どのチャットからでも同じ）:
-  uv run --no-project --with pillow --with pymupdf python publish.py add <slot> <file> [--title T] [--cat C] [--note N] [--date YYYY-MM-DD] [--source S] [--order K]
+  uv run --no-project --with pillow --with pymupdf python publish.py add <slot> <file> [--tab パース|図面|解析|資料 --group 部屋など --view 画角 --variant 昼|夜|季節] [--title T] [--note N] [--date YYYY-MM-DD]
   uv run --no-project --with pillow --with pymupdf python publish.py push "<コミットメッセージ>"
   uv run --no-project python publish.py list                  # 枠（slot）と最新の版
   uv run --no-project python publish.py comments [--all]      # 奥さんのコメント（未対応のみ／全部）
   uv run --no-project python publish.py reply <comment_id> "<返信>"   # Claude からの返信（ページに出る）
   uv run --no-project python publish.py resolve <comment_id> [--status 対応済]
-slot は「同じ画角・同じ図面」の枠。新しい版を add すると、その枠の最新になり、古い版は履歴に残る。
+slot は「同じ画角・同じ時間帯／季節・同じ図面」の枠。新しい版を add すると、その枠の最新になり、古い版は履歴に残る。
+ページの並び: タブ（--tab）→ まとまり（--group: 外観・LDK・吹抜・小さがり…／平面図・照明・電気…）→ 画角（--view）→ 切り替え（--variant: 昼・夜・季節）。
+同じ画角の昼と夜は view を同じにして variant を変える（別の slot）。既存の並びは tools/organize.py と manifest.json の groups を参照。
 カテゴリ（--cat）: 外観 / 内観（昼） / 内観（夜） / 図面 / 照明・電気 / 申請 / 温熱 / 工房 / 動画 / その他
 """
 import sys, os, json, shutil, datetime, argparse, subprocess, urllib.request, urllib.parse
@@ -62,16 +64,21 @@ def add(a):
     m = load()
     s = next((x for x in m['slots'] if x['id'] == a.slot), None)
     if s is None:
-        if not a.title or not a.cat:
-            sys.exit(f'新しい枠 {a.slot}: --title と --cat が要る')
-        s = dict(id=a.slot, title=a.title, cat=a.cat, order=a.order if a.order is not None else 100, versions=[])
+        if not (a.tab and a.group and a.view):
+            sys.exit(f'新しい枠 {a.slot}: --tab --group --view（と必要なら --variant）が要る')
+        s = dict(id=a.slot, title=a.title or a.view, cat=a.cat or a.group, order=a.order if a.order is not None else 999, versions=[])
         m['slots'].append(s)
     else:
         if a.title: s['title'] = a.title
         if a.cat: s['cat'] = a.cat
+    for k in ('tab', 'group', 'view', 'variant'):
+        if getattr(a, k, None) is not None:
+            s[k] = getattr(a, k)
+    if s.get('tab') and s.get('group'):
+        g = m.setdefault('groups', {}).setdefault(s['tab'], [])
+        if s['group'] not in g:
+            g.append(s['group'])
         if a.order is not None: s['order'] = a.order
-    if a.cat and a.cat not in m['cats']:
-        m['cats'].append(a.cat)
     v = len(s['versions']) + 1
     date = a.date or datetime.date.today().isoformat()
     ext = os.path.splitext(a.file)[1].lower()
@@ -108,7 +115,7 @@ def push(msg):
 def comments(all_=False):
     with urllib.request.urlopen(endpoint() + '?t=' + str(datetime.datetime.now().timestamp())) as r:
         rows = json.loads(r.read().decode('utf-8'))
-    m = load(); title = {s['id']: s['title'] for s in m['slots']}; title['general'] = '全体'
+    m = load(); title = {s['id']: f"{s.get('group')} {s.get('view')} {s.get('variant') or ''}" for s in m['slots']}; title['general'] = '全体'
     replied = {r['reply_to'] for r in rows if r.get('kind') == 'reply'}
     for r in rows:
         if r.get('kind') != 'comment':
@@ -133,6 +140,7 @@ def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd')
     p = sp.add_parser('add'); p.add_argument('slot'); p.add_argument('file'); p.add_argument('--title'); p.add_argument('--cat'); p.add_argument('--note')
     p.add_argument('--date'); p.add_argument('--source'); p.add_argument('--order', type=int); p.add_argument('--poster')
+    p.add_argument('--tab'); p.add_argument('--group'); p.add_argument('--view'); p.add_argument('--variant')
     p = sp.add_parser('push'); p.add_argument('msg', nargs='?', default='検討ボードを更新')
     sp.add_parser('list')
     p = sp.add_parser('comments'); p.add_argument('--all', action='store_true')
@@ -144,8 +152,8 @@ def main():
     elif a.cmd == 'push':
         push(a.msg)
     elif a.cmd == 'list':
-        for s in sorted(load()['slots'], key=lambda s: (s['cat'], s.get('order', 100))):
-            v = s['versions'][-1]; print(f"{s['cat']:<8} {s['id']:<28} v{v['v']} {v['date']}  {s['title']}")
+        for s in sorted(load()['slots'], key=lambda s: (s.get('tab', ''), s.get('group', ''), s.get('order', 999))):
+            v = s['versions'][-1]; print(f"{s.get('tab')}/{s.get('group')}/{s.get('view')} [{s.get('variant') or '-'}]  {s['id']}  v{v['v']} {v['date']}")
     elif a.cmd == 'comments':
         comments(a.all)
     elif a.cmd == 'reply':

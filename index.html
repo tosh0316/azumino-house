@@ -4,31 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>安曇野の家 検討ボード</title>
+<meta name="color-scheme" content="light">
+<title>安曇野の家 — 検討ボード</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;500&family=IBM+Plex+Mono&family=Zen+Old+Mincho&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header>
-  <h1>安曇野の家 <span>検討ボード</span></h1>
-  <p class="lead">いま検討中のパースと図面の最新です。画像をタップすると大きく見られます。気になったことは各画像の下に書き込んでください。</p>
-  <p class="upd" id="upd"></p>
-  <nav id="nav"></nav>
+<header class="hd">
+  <div class="brand"><span class="mark">cotomos</span></div>
+  <div class="ttl">
+    <h1>安曇野の家<span class="sub">検討ボード</span></h1>
+    <p class="voice">気になったところに、ひとことください。</p>
+  </div>
+  <p class="upd mono" id="upd"></p>
 </header>
-<main>
-  <section id="news" class="news"></section>
-  <div id="board"></div>
-  <section class="slot general" id="slot-general">
-    <h3>全体へのコメント</h3>
-    <div class="thread" data-slot="general"></div>
-    <form class="cform" data-slot="general" data-v="">
-      <input name="name" placeholder="名前" required>
-      <textarea name="text" placeholder="全体について気づいたこと" required></textarea>
-      <input name="website" class="hp" tabindex="-1" autocomplete="off">
-      <button>送る</button>
-    </form>
-  </section>
-</main>
-<div id="lb" class="lb" hidden><img id="lbimg" alt=""><a id="lbopen" target="_blank" rel="noopener">原寸で開く</a><button id="lbclose">×</button></div>
+<nav class="tabs" id="tabs"></nav>
+<nav class="groups" id="groups"></nav>
+<main id="main"></main>
+<section class="general" id="general">
+  <h2>全体へのひとこと</h2>
+  <div class="thread" data-slot="general"></div>
+  <form class="cform" data-slot="general" data-v="">
+    <input name="name" placeholder="名前" required>
+    <textarea name="text" placeholder="全体について気づいたこと" rows="2" required></textarea>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off">
+    <button>送る</button>
+  </form>
+</section>
+<footer class="ft mono">cotomos · azumino house</footer>
+<div id="lb" class="lb" hidden>
+  <img id="lbimg" alt="">
+  <div class="lbbar"><span id="lbcap"></span><a id="lbopen" class="mono" target="_blank" rel="noopener">原寸 ↗</a><button id="lbclose" aria-label="閉じる">×</button></div>
+</div>
 <script src="config.js"></script>
 <script src="app.js"></script>
 </body>

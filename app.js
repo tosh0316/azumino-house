@@ -1,87 +1,135 @@
-// 安曇野の家 検討ボード: manifest.json（枠と版）を並べ、コメントは Apps Script（Google スプレッドシート）に保存・表示
+// 安曇野の家 検討ボード（cotomos VI）: タブ → まとまり（部屋など）→ 画角 → 切り替え（昼・夜・季節）→ 版の履歴。
+// コメントは選んでいる切り替え（slot）と版に付く。保存先は Apps Script（Google スプレッドシート）
 const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-const fmt = s => { const d = new Date(s); return isNaN(d) ? s : `${d.getMonth() + 1}/${d.getDate()} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
-let COMMENTS = [];
+const md = s => { const d = new Date(s); return isNaN(d) ? s : `${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`; };
+const mdt = s => { const d = new Date(s); return isNaN(d) ? s : `${md(s)} ${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`; };
+let M, VIEWS = {}, COMMENTS = [], TAB;
 
 async function main() {
-  const m = await (await fetch('manifest.json?' + Date.now())).json();
-  $('#upd').textContent = '最終更新 ' + fmt(m.updated);
-  const cats = m.cats.filter(c => m.slots.some(s => s.cat === c));
-  $('#nav').innerHTML = cats.map(c => `<a href="#cat-${esc(c)}">${esc(c)}</a>`).join('') + '<a href="#slot-general">全体へのコメント</a>';
-  // 新着（直近 3 日の版）
-  const all = m.slots.flatMap(s => s.versions.map(v => ({ s, v })));
-  const last = all.map(x => x.v.date).sort().pop();
-  const since = new Date(new Date(last) - 2 * 864e5).toISOString().slice(0, 10);
-  const news = all.filter(x => x.v.date >= since).sort((a, b) => (b.v.date + b.v.v).localeCompare(a.v.date + a.v.v)).slice(0, 12);
-  $('#news').innerHTML = '<h2>最近の更新</h2><ul>' + news.map(x => `<li><span class="d">${x.v.date.slice(5)}</span><a href="#slot-${esc(x.s.id)}">${esc(x.s.title)}</a>${x.v.v > 1 ? `（第${x.v.v}版）` : '（新規）'} ${esc(x.v.note)}</li>`).join('') + '</ul>';
-  $('#board').innerHTML = cats.map(c => `<section class="cat" id="cat-${esc(c)}"><h2>${esc(c)}</h2><div class="grid">` +
-    m.slots.filter(s => s.cat === c).sort((a, b) => (a.order ?? 100) - (b.order ?? 100)).map(card).join('') + '</div></section>').join('');
-  document.querySelectorAll('.slot[data-id]').forEach(el => wire(el, m.slots.find(s => s.id === el.dataset.id)));
-  document.querySelectorAll('.cform').forEach(f => f.addEventListener('submit', send));
-  if (location.hash) setTimeout(() => document.getElementById(location.hash.slice(1))?.scrollIntoView(), 300);
+  M = await (await fetch('manifest.json?' + Date.now())).json();
+  $('#upd').textContent = 'updated ' + mdt(M.updated);
+  const vorder = M.variants || [];
+  // 画角ごとにまとめる（同じ tab/group/view の slot が切り替え）
+  for (const s of M.slots) {
+    const k = `${s.tab}|${s.group}|${s.view}`;
+    (VIEWS[k] ||= { key: k, tab: s.tab, group: s.group, view: s.view, order: s.order ?? 999, slots: [] }).slots.push(s);
+    VIEWS[k].order = Math.min(VIEWS[k].order, s.order ?? 999);
+  }
+  for (const v of Object.values(VIEWS)) v.slots.sort((a, b) => vi(a) - vi(b));
+  function vi(s) { const i = vorder.indexOf(s.variant); return i < 0 ? 50 : i; }
+  const tabs = M.tabs.filter(t => M.slots.some(s => s.tab === t));
+  $('#tabs').innerHTML = tabs.map(t => `<button data-tab="${esc(t)}">${esc(t)}<span class="n">${Object.values(VIEWS).filter(v => v.tab === t).length}</span></button>`).join('');
+  $$('#tabs button').forEach(b => b.onclick = () => { show(b.dataset.tab); history.replaceState(null, '', '#' + encodeURIComponent(b.dataset.tab)); window.scrollTo({ top: 0 }); });
+  $$('.cform').forEach(f => f.addEventListener('submit', send));
+  const h = decodeURIComponent(location.hash.slice(1));
+  const slot = M.slots.find(s => s.id === h);
+  show(slot ? slot.tab : (tabs.includes(h) ? h : tabs[0]), slot);
   loadComments();
 }
 
-function media(v) {
+function show(tab, focusSlot) {
+  TAB = tab;
+  $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
+  const groups = (M.groups?.[tab] || []).filter(g => Object.values(VIEWS).some(v => v.tab === tab && v.group === g));
+  $('#groups').innerHTML = groups.map((g, i) => `<a href="#g${i}" data-g="${i}">${esc(g)}</a>`).join('');
+  $$('#groups a').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById('g' + a.dataset.g).scrollIntoView({ behavior: 'smooth' }); });
+  // 最近の更新（このタブ・直近 3 日）
+  const vers = M.slots.filter(s => s.tab === tab).flatMap(s => s.versions.map(v => ({ s, v })));
+  const last = vers.map(x => x.v.date).sort().pop() || '';
+  const since = last ? new Date(new Date(last) - 2 * 864e5).toISOString().slice(0, 10) : '';
+  const news = vers.filter(x => x.v.date >= since).sort((a, b) => (b.v.date + String(b.v.v).padStart(3, '0')).localeCompare(a.v.date + String(a.v.v).padStart(3, '0'))).slice(0, 14);
+  $('#main').innerHTML = (news.length ? `<details class="recent"><summary>最近の更新 <span class="mono">${news.length}</span></summary><ul>` +
+      news.map(x => `<li><span class="d mono">${md(x.v.date)}</span><a href="#${esc(x.s.id)}" data-slot="${esc(x.s.id)}">${esc(x.s.view)}${x.s.variant ? '（' + esc(x.s.variant) + '）' : ''}</a> ${x.v.v > 1 ? '<span class="mono">v' + x.v.v + '</span>' : '新規'} ${esc(x.v.note)}</li>`).join('') + '</ul></details>' : '') +
+    groups.map((g, i) => {
+      const vs = Object.values(VIEWS).filter(v => v.tab === tab && v.group === g).sort((a, b) => a.order - b.order);
+      return `<section class="grp" id="g${i}"><h2>${esc(g)}<span class="n">${vs.length}</span></h2><div class="views">${vs.map(viewHtml).join('')}</div></section>`;
+    }).join('');
+  $$('.view').forEach(el => wire(el));
+  $$('.recent a').forEach(a => a.onclick = e => { e.preventDefault(); focus(a.dataset.slot); });
+  if (focusSlot) setTimeout(() => focus(focusSlot.id), 50);
+  paintComments();
+}
+
+function focus(slotId) {
+  const s = M.slots.find(x => x.id === slotId); if (!s) return;
+  const el = $(`.view[data-key="${CSS.escape(`${s.tab}|${s.group}|${s.view}`)}"]`); if (!el) return;
+  el._pick(s.id); el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function media(s, v) {
   return v.type === 'video'
-    ? `<video class="main" src="${esc(v.file)}" controls playsinline preload="metadata" ${v.thumb ? `poster="${esc(v.thumb)}"` : ''}></video>`
-    : `<img class="main" loading="lazy" src="${esc(v.thumb || v.file)}" data-full="${esc(v.file)}" alt="">`;
+    ? `<video class="pic" src="${esc(v.file)}" controls playsinline preload="metadata" ${v.thumb ? `poster="${esc(v.thumb)}"` : ''}></video>`
+    : `<img class="pic" loading="lazy" src="${esc(v.thumb || v.file)}" data-full="${esc(v.file)}" alt="${esc(s.view)}">`;
 }
 
-function card(s) {
-  const v = s.versions[s.versions.length - 1];
-  return `<article class="slot" id="slot-${esc(s.id)}" data-id="${esc(s.id)}">
-    <div class="m">${media(v)}</div>
-    <div class="body">
-      <h3>${esc(s.title)}</h3>
-      <div class="meta"><span class="badge">最新</span><span class="vinfo">第${v.v}版 ${esc(v.date)}</span></div>
-      <p class="note">${esc(v.note)}</p>
-      <div class="links">${v.pdf ? `<a href="${esc(v.pdf)}" target="_blank">PDF</a>` : ''}</div>
-      ${s.versions.length > 1 ? `<div class="hist">${s.versions.slice().reverse().map(x => `<img src="${esc(x.thumb || x.file)}" data-v="${x.v}" title="第${x.v}版 ${esc(x.date)}" class="${x === v ? 'on' : ''}">`).join('')}</div>` : ''}
-      <div class="thread" data-slot="${esc(s.id)}"></div>
-      <form class="cform" data-slot="${esc(s.id)}" data-v="${v.v}">
-        <input name="name" placeholder="名前" required>
-        <textarea name="text" placeholder="この${s.cat === '図面' || s.cat === '照明・電気' || s.cat === '申請' ? '図面' : '画像'}へのコメント" required></textarea>
-        <input name="website" class="hp" tabindex="-1" autocomplete="off">
-        <button>送る</button>
-      </form>
-    </div></article>`;
+function viewHtml(V) {
+  const s = V.slots[V.slots.length > 1 && V.slots.some(x => x.variant === '夜') && TAB === 'パース' ? 0 : 0];
+  return `<article class="view" data-key="${esc(V.key)}">
+    <div class="m"></div>
+    <div class="row1"><h3>${esc(V.view)}</h3>${V.slots.length > 1 ? `<div class="vars">${V.slots.map(x => `<button data-slot="${esc(x.id)}">${esc(x.variant || x.title)}</button>`).join('')}</div>` : ''}</div>
+    <div class="meta mono"></div><p class="note"></p><div class="links"></div><div class="hist"></div>
+    <details class="talk"><summary>ひとこと<span class="n"></span></summary><div class="thread"></div>
+      <form class="cform"><input name="name" placeholder="名前" required><textarea name="text" rows="1" placeholder="この${TAB === 'パース' ? '画角' : TAB === '解析' ? '結果' : '図'}へのひとこと" required></textarea><input name="website" class="hp" tabindex="-1" autocomplete="off"><button>送る</button></form>
+    </details></article>`;
 }
 
-function wire(el, s) {
-  const show = x => {
-    $('.m', el).innerHTML = media(x);
-    $('.vinfo', el).textContent = `第${x.v}版 ${x.date}`;
-    $('.badge', el).style.display = x === s.versions[s.versions.length - 1] ? '' : 'none';
-    $('.note', el).textContent = x.note || '';
-    $('.links', el).innerHTML = x.pdf ? `<a href="${x.pdf}" target="_blank">PDF</a>` : '';
-    $('.cform', el).dataset.v = x.v;
-    el.querySelectorAll('.hist img').forEach(i => i.classList.toggle('on', +i.dataset.v === x.v));
+function wire(el) {
+  const V = VIEWS[el.dataset.key];
+  let cur = V.slots[0];
+  const setVer = (s, v) => {
+    const latest = s.versions[s.versions.length - 1];
+    $('.m', el).innerHTML = media(s, v);
+    $('.meta', el).innerHTML = `v${v.v} · ${v.date}${v === latest ? (s.versions.length > 1 ? ' · <span class="latest">最新</span>' : '') : ' · 以前の版'}`;
+    $('.note', el).textContent = v.note || '';
+    $('.links', el).innerHTML = v.pdf ? `<a class="mono" href="${esc(v.pdf)}" target="_blank" rel="noopener">PDF ↗</a>` : '';
+    $$('.hist figure', el).forEach(f => f.classList.toggle('on', +f.dataset.v === v.v));
+    const f = $('.cform', el); f.dataset.slot = s.id; f.dataset.v = v.v;
+    $('.thread', el).dataset.slot = s.id;
+    paintComments();
   };
-  el.querySelectorAll('.hist img').forEach(i => i.addEventListener('click', () => show(s.versions.find(x => x.v === +i.dataset.v))));
+  const pick = id => {
+    cur = V.slots.find(x => x.id === id) || V.slots[0];
+    $$('.vars button', el).forEach(b => b.classList.toggle('on', b.dataset.slot === cur.id));
+    $('.hist', el).innerHTML = cur.versions.length > 1 ? cur.versions.slice().reverse().map(x => `<figure data-v="${x.v}"><img src="${esc(x.thumb || x.file)}" alt=""><figcaption>v${x.v} ${md(x.date)}</figcaption></figure>`).join('') : '';
+    $$('.hist figure', el).forEach(f => f.onclick = () => setVer(cur, cur.versions.find(x => x.v === +f.dataset.v)));
+    setVer(cur, cur.versions[cur.versions.length - 1]);
+  };
+  el._pick = pick;
+  $$('.vars button', el).forEach(b => b.onclick = () => pick(b.dataset.slot));
   el.addEventListener('click', e => {
-    const im = e.target.closest('img.main'); if (!im) return;
-    $('#lbimg').src = im.dataset.full; $('#lbopen').href = im.dataset.full; $('#lb').hidden = false;
+    const im = e.target.closest('img.pic'); if (!im) return;
+    $('#lbimg').src = im.dataset.full; $('#lbopen').href = im.dataset.full;
+    $('#lbcap').textContent = `${V.view}${cur.variant ? '（' + cur.variant + '）' : ''}`; $('#lb').hidden = false;
   });
+  $('.cform', el).addEventListener('submit', send);
+  pick(cur.id);
 }
 $('#lbclose').onclick = () => ($('#lb').hidden = true);
 $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') $('#lb').hidden = true; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#lb').hidden = true; });
 
 async function loadComments() {
   if (!ENDPOINT) {
-    document.querySelectorAll('.cform').forEach(f => { f.classList.add('off'); f.querySelector('textarea').placeholder = 'コメント欄は準備中です'; });
+    $$('.cform').forEach(f => { f.classList.add('off'); const t = $('textarea', f); if (t) t.placeholder = 'ひとこと欄は準備中です'; });
     return;
   }
-  try { COMMENTS = await (await fetch(ENDPOINT + '?t=' + Date.now())).json(); } catch (e) { return; }
-  document.querySelectorAll('.thread').forEach(t => {
-    const sid = t.dataset.slot;
-    const cs = COMMENTS.filter(c => c.slot === sid && c.kind === 'comment');
-    t.innerHTML = cs.map(c => `<div class="c"><span class="who">${esc(c.name)}</span><span class="when">${fmt(c.ts)}${c.version ? ' ・第' + esc(c.version) + '版へ' : ''}</span>${c.status ? `<span class="st">✓ ${esc(c.status)}</span>` : ''}<div>${esc(c.text)}</div></div>` +
-      COMMENTS.filter(r => r.kind === 'reply' && r.reply_to === c.id).map(r => `<div class="c reply"><span class="who">↳ ${esc(r.name)}</span><span class="when">${fmt(r.ts)}</span><div>${esc(r.text)}</div></div>`).join('')).join('');
-  });
+  try { COMMENTS = await (await fetch(ENDPOINT + '?t=' + Date.now())).json(); } catch (e) { COMMENTS = []; }
+  paintComments();
+}
+
+function paintComments() {
   const saved = localStorage.getItem('azumino_name');
-  if (saved) document.querySelectorAll('.cform input[name=name]').forEach(i => (i.value = saved));
+  $$('.thread').forEach(t => {
+    const sid = t.dataset.slot; if (!sid) return;
+    const cs = COMMENTS.filter(c => c.slot === sid && c.kind === 'comment');
+    t.innerHTML = cs.map(c => `<div class="c"><span class="who">${esc(c.name)}</span><span class="when mono">${mdt(c.ts)}${c.version ? ' · v' + esc(c.version) : ''}</span>${c.status ? `<span class="st">${esc(c.status)}</span>` : ''}<div>${esc(c.text)}</div></div>` +
+      COMMENTS.filter(r => r.kind === 'reply' && r.reply_to === c.id).map(r => `<div class="c reply"><span class="who">${esc(r.name)}</span><span class="when mono">${mdt(r.ts)}</span><div>${esc(r.text)}</div></div>`).join('')).join('');
+    const n = t.closest('.talk')?.querySelector('summary .n'); if (n) n.textContent = cs.length ? ' ' + cs.length : '';
+  });
+  if (saved) $$('.cform input[name=name]').forEach(i => { if (!i.value) i.value = saved; });
+  if (!ENDPOINT) $$('.cform').forEach(f => f.classList.add('off'));
 }
 
 async function send(e) {

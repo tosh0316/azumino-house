@@ -18,7 +18,7 @@
    "id": "ext_sw_day",
    "title": "外観 昼 南西から",
    "cat": "外観",
-   "order": 10,
+   "order": 0,
    "versions": [
     {
      "v": 1,
@@ -40,13 +40,17 @@
      "thumb": "img/ext_sw_day/2026-12-12_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "南西から",
+   "variant": "昼"
   },
   {
    "id": "ext_sw_deck_day",
    "title": "外観 昼 南西の足元とデッキ",
    "cat": "外観",
-   "order": 11,
+   "order": 2,
    "versions": [
     {
      "v": 1,
@@ -58,13 +62,17 @@
      "thumb": "img/ext_sw_deck_day/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "南西の足元とデッキ",
+   "variant": "昼"
   },
   {
    "id": "ext_nw_day",
    "title": "外観 昼 北西から北面",
    "cat": "外観",
-   "order": 12,
+   "order": 3,
    "versions": [
     {
      "v": 1,
@@ -76,13 +84,17 @@
      "thumb": "img/ext_nw_day/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "北西から北面",
+   "variant": "昼"
   },
   {
    "id": "ext_n_porch_day",
    "title": "外観 昼 北から玄関ポーチ",
    "cat": "外観",
-   "order": 13,
+   "order": 4,
    "versions": [
     {
      "v": 1,
@@ -94,13 +106,17 @@
      "thumb": "img/ext_n_porch_day/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "玄関ポーチ（北・北西から）",
+   "variant": "昼"
   },
   {
    "id": "ext_nw_porch_night",
    "title": "外観 夜 北西から玄関ポーチ",
    "cat": "外観",
-   "order": 20,
+   "order": 5,
    "versions": [
     {
      "v": 1,
@@ -132,13 +148,17 @@
      "thumb": "img/ext_nw_porch_night/2026-12-13_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "玄関ポーチ（北・北西から）",
+   "variant": "夜"
   },
   {
    "id": "ext_sw_night",
    "title": "外観 夜 南西から",
    "cat": "外観",
-   "order": 21,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -170,13 +190,17 @@
      "thumb": "img/ext_sw_night/2026-12-13_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "南西から",
+   "variant": "夜"
   },
   {
    "id": "day_D1",
    "title": "昼 玄関を入ってすぐ",
    "cat": "内観（昼）",
-   "order": 10,
+   "order": 44,
    "versions": [
     {
      "v": 1,
@@ -188,13 +212,17 @@
      "thumb": "img/day_D1/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "玄関・寝室",
+   "view": "玄関を入ってすぐ",
+   "variant": "昼"
   },
   {
    "id": "day_D2",
    "title": "昼 玄関からLDKに入って南南東",
    "cat": "内観（昼）",
-   "order": 11,
+   "order": 6,
    "versions": [
     {
      "v": 1,
@@ -206,13 +234,17 @@
      "thumb": "img/day_D2/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "玄関からLDKに入ったところ",
+   "variant": "昼"
   },
   {
    "id": "day_D3",
    "title": "昼 ダイニングの東から北の棚とキャットウォーク",
    "cat": "内観（昼）",
-   "order": 12,
+   "order": 14,
    "versions": [
     {
      "v": 1,
@@ -224,13 +256,17 @@
      "thumb": "img/day_D3/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "北の棚とキャットウォーク",
+   "variant": "昼"
   },
   {
    "id": "day_D4",
    "title": "昼 1F西側から吹抜の上を見上げる",
    "cat": "内観（昼）",
-   "order": 13,
+   "order": 12,
    "versions": [
     {
      "v": 1,
@@ -242,13 +278,17 @@
      "thumb": "img/day_D4/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "吹抜を見上げる（ファン・北の棚）",
+   "variant": "昼"
   },
   {
    "id": "day_D5",
    "title": "昼 暖炉の前から北西（キッチン・キャットウォーク）",
    "cat": "内観（昼）",
-   "order": 14,
+   "order": 16,
    "versions": [
     {
      "v": 1,
@@ -260,13 +300,17 @@
      "thumb": "img/day_D5/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "暖炉の前から北西",
+   "variant": "昼"
   },
   {
    "id": "day_D6",
    "title": "昼 小さがりに座って北を見る",
    "cat": "内観（昼）",
-   "order": 15,
+   "order": 34,
    "versions": [
     {
      "v": 1,
@@ -278,13 +322,17 @@
      "thumb": "img/day_D6/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "小さがりに座って北",
+   "variant": "昼"
   },
   {
    "id": "day_D7",
    "title": "昼 2Fフリースペースから南西（ブレースと棟の丸太）",
    "cat": "内観（昼）",
-   "order": 16,
+   "order": 42,
    "versions": [
     {
      "v": 1,
@@ -296,13 +344,17 @@
      "thumb": "img/day_D7/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "フリースペースから南西",
+   "variant": "昼"
   },
   {
    "id": "day_D8",
    "title": "昼 2Fに上がって左前（東の壁と北の壁）",
    "cat": "内観（昼）",
-   "order": 17,
+   "order": 40,
    "versions": [
     {
      "v": 1,
@@ -314,13 +366,17 @@
      "thumb": "img/day_D8/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "階段を上がった正面の角",
+   "variant": "昼"
   },
   {
    "id": "day_D9",
    "title": "昼 キャットウォーク東端から西を見る",
    "cat": "内観（昼）",
-   "order": 18,
+   "order": 43,
    "versions": [
     {
      "v": 1,
@@ -332,13 +388,17 @@
      "thumb": "img/day_D9/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "キャットウォーク東端から西",
+   "variant": "昼"
   },
   {
    "id": "day1_E1",
    "title": "昼 キッチンの北西からダイニング・小上がり越しに南東",
    "cat": "内観（昼）",
-   "order": 30,
+   "order": 26,
    "versions": [
     {
      "v": 1,
@@ -350,13 +410,17 @@
      "thumb": "img/day1_E1/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "キッチンの北西から南東",
+   "variant": "昼"
   },
   {
    "id": "day1_E2",
    "title": "昼 ダイニング南西の隅から北東（キッチン・暖炉・キャットウォーク）",
    "cat": "内観（昼）",
-   "order": 31,
+   "order": 27,
    "versions": [
     {
      "v": 1,
@@ -368,13 +432,17 @@
      "thumb": "img/day1_E2/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "ダイニングの隅から北東",
+   "variant": "昼"
   },
   {
    "id": "day1_E3",
    "title": "昼 小上がりに立って北西（LDK・ダイニング・キッチン）",
    "cat": "内観（昼）",
-   "order": 32,
+   "order": 35,
    "versions": [
     {
      "v": 1,
@@ -386,13 +454,17 @@
      "thumb": "img/day1_E3/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "小さがりに立って北西",
+   "variant": "昼"
   },
   {
    "id": "day1_E4",
    "title": "昼 ダイニングから暖炉と階段（東北東）",
    "cat": "内観（昼）",
-   "order": 33,
+   "order": 10,
    "versions": [
     {
      "v": 1,
@@ -404,13 +476,17 @@
      "thumb": "img/day1_E4/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "ダイニングから暖炉側",
+   "variant": "昼"
   },
   {
    "id": "day1_E5",
    "title": "昼 リビングから小上がりと南の窓（南東）",
    "cat": "内観（昼）",
-   "order": 34,
+   "order": 28,
    "versions": [
     {
      "v": 1,
@@ -422,13 +498,17 @@
      "thumb": "img/day1_E5/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "リビングから小さがり",
+   "variant": "昼"
   },
   {
    "id": "day1_E6",
    "title": "昼 ダイニングからキッチン（北西）",
    "cat": "内観（昼）",
-   "order": 35,
+   "order": 23,
    "versions": [
     {
      "v": 1,
@@ -440,13 +520,17 @@
      "thumb": "img/day1_E6/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "ダイニングからキッチン",
+   "variant": "昼"
   },
   {
    "id": "day1_F1",
    "title": "昼 ダイニングから東の廊下の奥の窓と緑",
    "cat": "内観（昼）",
-   "order": 36,
+   "order": 20,
    "versions": [
     {
      "v": 1,
@@ -458,13 +542,17 @@
      "thumb": "img/day1_F1/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "ダイニングから廊下の奥の窓",
+   "variant": "昼"
   },
   {
    "id": "day1_F2",
    "title": "昼 リビングの東から廊下の奥の窓と緑",
    "cat": "内観（昼）",
-   "order": 37,
+   "order": 18,
    "versions": [
     {
      "v": 1,
@@ -476,13 +564,17 @@
      "thumb": "img/day1_F2/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "廊下の奥の窓と緑",
+   "variant": "昼"
   },
   {
    "id": "day1_F3",
    "title": "昼 ダイニングから東の廊下の奥の窓と緑（望遠ぎみ）",
    "cat": "内観（昼）",
-   "order": 38,
+   "order": 21,
    "versions": [
     {
      "v": 1,
@@ -494,13 +586,17 @@
      "thumb": "img/day1_F3/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "ダイニングから廊下の奥の窓",
+   "variant": "昼（望遠）"
   },
   {
    "id": "day_I1",
    "title": "昼 暖炉側からキッチンダイニング（林）",
    "cat": "内観（昼）",
-   "order": 50,
+   "order": 8,
    "versions": [
     {
      "v": 1,
@@ -512,13 +608,17 @@
      "thumb": "img/day_I1/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "暖炉側からキッチン・ダイニング",
+   "variant": "昼"
   },
   {
    "id": "day_I2",
    "title": "昼 ダイニングから南のデッキと林（林）",
    "cat": "内観（昼）",
-   "order": 51,
+   "order": 24,
    "versions": [
     {
      "v": 1,
@@ -530,13 +630,17 @@
      "thumb": "img/day_I2/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "ダイニングから南のデッキ",
+   "variant": "昼"
   },
   {
    "id": "day_I3",
    "title": "昼 小さがりに座って南西の林（林）",
    "cat": "内観（昼）",
-   "order": 52,
+   "order": 32,
    "versions": [
     {
      "v": 1,
@@ -548,13 +652,17 @@
      "thumb": "img/day_I3/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "小さがりに座って南西",
+   "variant": "昼"
   },
   {
    "id": "day_I4",
    "title": "昼 2Fから吹抜と南の窓越しの林（林）",
    "cat": "内観（昼）",
-   "order": 53,
+   "order": 36,
    "versions": [
     {
      "v": 1,
@@ -566,13 +674,17 @@
      "thumb": "img/day_I4/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "2階から吹抜と南の窓",
+   "variant": "昼"
   },
   {
    "id": "day_I5",
    "title": "昼 寝室から南東の林（林）",
    "cat": "内観（昼）",
-   "order": 54,
+   "order": 45,
    "versions": [
     {
      "v": 1,
@@ -584,13 +696,17 @@
      "thumb": "img/day_I5/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "玄関・寝室",
+   "view": "寝室から南東の林",
+   "variant": "昼"
   },
   {
    "id": "night_N14",
    "title": "夜 玄関からLDKに入ったところ",
    "cat": "内観（夜）",
-   "order": 1,
+   "order": 7,
    "versions": [
     {
      "v": 1,
@@ -602,13 +718,17 @@
      "thumb": "img/night_N14/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "玄関からLDKに入ったところ",
+   "variant": "夜"
   },
   {
    "id": "night_N1",
    "title": "夜 暖炉側からキッチン・ダイニング",
    "cat": "内観（夜）",
-   "order": 2,
+   "order": 9,
    "versions": [
     {
      "v": 1,
@@ -650,13 +770,17 @@
      "thumb": "img/night_N1/2026-12-14_v4_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "暖炉側からキッチン・ダイニング",
+   "variant": "夜"
   },
   {
    "id": "night_N6",
    "title": "夜 ダイニングから暖炉側",
    "cat": "内観（夜）",
-   "order": 3,
+   "order": 11,
    "versions": [
     {
      "v": 1,
@@ -688,13 +812,17 @@
      "thumb": "img/night_N6/2026-12-14_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "ダイニングから暖炉側",
+   "variant": "夜"
   },
   {
    "id": "night_N7",
    "title": "夜 キッチン（横長窓と吊戸棚）",
    "cat": "内観（夜）",
-   "order": 4,
+   "order": 22,
    "versions": [
     {
      "v": 1,
@@ -726,13 +854,17 @@
      "thumb": "img/night_N7/2026-12-14_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "キッチン（横長窓と吊戸棚）",
+   "variant": "夜"
   },
   {
    "id": "night_N2",
    "title": "夜 ダイニングから南のデッキ",
    "cat": "内観（夜）",
-   "order": 5,
+   "order": 25,
    "versions": [
     {
      "v": 1,
@@ -754,13 +886,17 @@
      "thumb": "img/night_N2/2026-12-13_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "ダイニングから南のデッキ",
+   "variant": "夜"
   },
   {
    "id": "night_N11",
    "title": "夜 リビングから小さがり",
    "cat": "内観（夜）",
-   "order": 6,
+   "order": 29,
    "versions": [
     {
      "v": 1,
@@ -782,13 +918,17 @@
      "thumb": "img/night_N11/2026-12-14_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "リビングから小さがり",
+   "variant": "夜"
   },
   {
    "id": "night_N16",
    "title": "夜 リビングから小さがり（引き）",
    "cat": "内観（夜）",
-   "order": 7,
+   "order": 30,
    "versions": [
     {
      "v": 1,
@@ -800,13 +940,17 @@
      "thumb": "img/night_N16/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "リビングから小さがり（引き）",
+   "variant": "夜"
   },
   {
    "id": "night_N17",
    "title": "夜 小さがりの窓台",
    "cat": "内観（夜）",
-   "order": 8,
+   "order": 31,
    "versions": [
     {
      "v": 1,
@@ -818,13 +962,17 @@
      "thumb": "img/night_N17/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "窓台",
+   "variant": "夜"
   },
   {
    "id": "night_N3",
    "title": "夜 小さがりに座って南西",
    "cat": "内観（夜）",
-   "order": 9,
+   "order": 33,
    "versions": [
     {
      "v": 1,
@@ -856,13 +1004,17 @@
      "thumb": "img/night_N3/2026-12-14_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "小さがりに座って南西",
+   "variant": "夜"
   },
   {
    "id": "night_F1",
    "title": "夜 1階から吹抜のファンと北の棚を見上げる",
    "cat": "内観（夜）",
-   "order": 10,
+   "order": 13,
    "versions": [
     {
      "v": 1,
@@ -884,13 +1036,17 @@
      "thumb": "img/night_F1/2026-12-14_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "吹抜を見上げる（ファン・北の棚）",
+   "variant": "夜"
   },
   {
    "id": "night_N12",
    "title": "夜 LDKから北壁の棚とキャットウォーク",
    "cat": "内観（夜）",
-   "order": 11,
+   "order": 15,
    "versions": [
     {
      "v": 1,
@@ -902,13 +1058,17 @@
      "thumb": "img/night_N12/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "北の棚とキャットウォーク",
+   "variant": "夜"
   },
   {
    "id": "night_N8",
    "title": "夜 LDKから廊下側",
    "cat": "内観（夜）",
-   "order": 12,
+   "order": 19,
    "versions": [
     {
      "v": 1,
@@ -920,13 +1080,17 @@
      "thumb": "img/night_N8/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "廊下の奥の窓と緑",
+   "variant": "夜"
   },
   {
    "id": "night_N10",
    "title": "夜 LDKから北の壁（玄関・WICの扉の間）",
    "cat": "内観（夜）",
-   "order": 13,
+   "order": 17,
    "versions": [
     {
      "v": 1,
@@ -938,13 +1102,17 @@
      "thumb": "img/night_N10/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "北の壁（玄関・WIC の扉の間）",
+   "variant": "夜"
   },
   {
    "id": "night_N4",
    "title": "夜 2Fから吹抜と南の窓",
    "cat": "内観（夜）",
-   "order": 20,
+   "order": 37,
    "versions": [
     {
      "v": 1,
@@ -976,13 +1144,17 @@
      "thumb": "img/night_N4/2026-12-14_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "2階から吹抜と南の窓",
+   "variant": "夜"
   },
   {
    "id": "night_N13",
    "title": "夜 2Fフリースペースからカウンターと北の棚",
    "cat": "内観（夜）",
-   "order": 21,
+   "order": 38,
    "versions": [
     {
      "v": 1,
@@ -1004,13 +1176,17 @@
      "thumb": "img/night_N13/2026-12-14_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "フリースペースからカウンターと北の棚",
+   "variant": "夜"
   },
   {
    "id": "night_F2",
    "title": "夜 2Fから吹抜のファン",
    "cat": "内観（夜）",
-   "order": 22,
+   "order": 39,
    "versions": [
     {
      "v": 1,
@@ -1022,13 +1198,17 @@
      "thumb": "img/night_F2/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "2階から吹抜のファン",
+   "variant": "夜"
   },
   {
    "id": "night_N9",
    "title": "夜 2F階段を上がった正面の角",
    "cat": "内観（夜）",
-   "order": 23,
+   "order": 41,
    "versions": [
     {
      "v": 1,
@@ -1050,13 +1230,17 @@
      "thumb": "img/night_N9/2026-12-14_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "階段を上がった正面の角",
+   "variant": "夜"
   },
   {
    "id": "plan_sheet",
    "title": "平面図（1・2階）",
    "cat": "図面",
-   "order": 1,
+   "order": 50,
    "versions": [
     {
      "v": 1,
@@ -1098,13 +1282,17 @@
      "thumb": "img/plan_sheet/2026-12-13_v4_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "平面図",
+   "view": "1・2階",
+   "variant": ""
   },
   {
    "id": "plan_1F",
    "title": "平面図 1階（拡大）",
    "cat": "図面",
-   "order": 2,
+   "order": 51,
    "versions": [
     {
      "v": 1,
@@ -1116,13 +1304,17 @@
      "thumb": "img/plan_1F/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "平面図",
+   "view": "1階（拡大）",
+   "variant": ""
   },
   {
    "id": "plan_2F",
    "title": "平面図 2階（拡大）",
    "cat": "図面",
-   "order": 3,
+   "order": 52,
    "versions": [
     {
      "v": 1,
@@ -1134,13 +1326,17 @@
      "thumb": "img/plan_2F/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "平面図",
+   "view": "2階（拡大）",
+   "variant": ""
   },
   {
    "id": "drawings_pdf",
    "title": "平面・立面・展開図（PDF）",
    "cat": "図面",
-   "order": 4,
+   "order": 53,
    "versions": [
     {
      "v": 1,
@@ -1153,13 +1349,17 @@
      "thumb": "img/drawings_pdf/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "立面・展開図",
+   "view": "平面・立面・展開図（PDF）",
+   "variant": ""
   },
   {
    "id": "fittings",
    "title": "建具リスト",
    "cat": "図面",
-   "order": 5,
+   "order": 56,
    "versions": [
     {
      "v": 1,
@@ -1171,13 +1371,17 @@
      "thumb": "img/fittings/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "建具・矩計",
+   "view": "建具リスト",
+   "variant": ""
   },
   {
    "id": "kanabakari_wall",
    "title": "矩計 面構成（壁）",
    "cat": "図面",
-   "order": 6,
+   "order": 57,
    "versions": [
     {
      "v": 1,
@@ -1189,13 +1393,17 @@
      "thumb": "img/kanabakari_wall/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "建具・矩計",
+   "view": "矩計 面構成（壁）",
+   "variant": ""
   },
   {
    "id": "kanabakari_roof",
    "title": "矩計 面構成（屋根・床）",
    "cat": "図面",
-   "order": 7,
+   "order": 58,
    "versions": [
     {
      "v": 1,
@@ -1207,13 +1415,17 @@
      "thumb": "img/kanabakari_roof/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "建具・矩計",
+   "view": "矩計 面構成（屋根・床）",
+   "variant": ""
   },
   {
    "id": "site",
    "title": "敷地（北を上に統合）",
    "cat": "図面",
-   "order": 8,
+   "order": 59,
    "versions": [
     {
      "v": 1,
@@ -1235,13 +1447,17 @@
      "thumb": "img/site/2026-12-12_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "敷地",
+   "view": "敷地（北を上に）",
+   "variant": ""
   },
   {
    "id": "elec_light",
    "title": "照明器具配置図（E-01）",
    "cat": "照明・電気",
-   "order": 1,
+   "order": 54,
    "versions": [
     {
      "v": 1,
@@ -1274,13 +1490,17 @@
      "thumb": "img/elec_light/2026-12-14_v3_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "照明・電気",
+   "view": "照明器具配置図",
+   "variant": ""
   },
   {
    "id": "elec_wiring",
    "title": "照明・スイッチ・コンセント配線図（E-02）",
    "cat": "照明・電気",
-   "order": 2,
+   "order": 55,
    "versions": [
     {
      "v": 1,
@@ -1293,13 +1513,17 @@
      "thumb": "img/elec_wiring/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "照明・電気",
+   "view": "照明・スイッチ・コンセント配線図",
+   "variant": ""
   },
   {
    "id": "cmp_koagari_dim",
    "title": "比較: 小さがりのライン照明 調光（通常／35%／12%）",
    "cat": "照明・電気",
-   "order": 10,
+   "order": 47,
    "versions": [
     {
      "v": 1,
@@ -1311,13 +1535,17 @@
      "thumb": "img/cmp_koagari_dim/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "照明の比較",
+   "view": "小さがりのライン照明の調光",
+   "variant": ""
   },
   {
    "id": "cmp_koagari_tilt",
    "title": "比較: 小さがりのライン照明の向き（0°／5°／10°）",
    "cat": "照明・電気",
-   "order": 11,
+   "order": 46,
    "versions": [
     {
      "v": 1,
@@ -1329,13 +1557,17 @@
      "thumb": "img/cmp_koagari_tilt/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "照明の比較",
+   "view": "小さがりのライン照明の向き",
+   "variant": ""
   },
   {
    "id": "cmp_shelf",
    "title": "比較: 北壁の棚の照明（縦ライン／スポット 2）",
    "cat": "照明・電気",
-   "order": 12,
+   "order": 48,
    "versions": [
     {
      "v": 1,
@@ -1347,13 +1579,17 @@
      "thumb": "img/cmp_shelf/2026-12-14_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "照明の比較",
+   "view": "北の棚の照明",
+   "variant": ""
   },
   {
    "id": "app_site",
    "title": "申請 配置図",
    "cat": "申請",
-   "order": 1,
+   "order": 60,
    "versions": [
     {
      "v": 1,
@@ -1366,13 +1602,17 @@
      "thumb": "img/app_site/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "申請",
+   "view": "配置図",
+   "variant": ""
   },
   {
    "id": "app_section",
    "title": "申請 断面図",
    "cat": "申請",
-   "order": 2,
+   "order": 61,
    "versions": [
     {
      "v": 1,
@@ -1385,13 +1625,17 @@
      "thumb": "img/app_section/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "申請",
+   "view": "断面図",
+   "variant": ""
   },
   {
    "id": "app_light",
    "title": "採光・換気チェック",
    "cat": "申請",
-   "order": 3,
+   "order": 62,
    "versions": [
     {
      "v": 1,
@@ -1403,13 +1647,17 @@
      "thumb": "img/app_light/2026-12-13_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "申請",
+   "view": "採光・換気チェック",
+   "variant": ""
   },
   {
    "id": "cfd_0_plan",
    "title": "体感温度 冬6時 2回焚き＋障子＋地中給気（平面）",
    "cat": "温熱",
-   "order": 0,
+   "order": 65,
    "versions": [
     {
      "v": 1,
@@ -1421,13 +1669,17 @@
      "thumb": "img/cfd_0_plan/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "平面",
+   "variant": "冬 6時"
   },
   {
    "id": "cfd_0_sec",
    "title": "体感温度 冬6時 2回焚き＋障子＋地中給気（断面）",
    "cat": "温熱",
-   "order": 1,
+   "order": 66,
    "versions": [
     {
      "v": 1,
@@ -1439,13 +1691,17 @@
      "thumb": "img/cfd_0_sec/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "断面",
+   "variant": "冬 6時"
   },
   {
    "id": "cfd_1_plan",
    "title": "体感温度 冬8時 2回焚き＋障子＋地中給気（平面）",
    "cat": "温熱",
-   "order": 2,
+   "order": 67,
    "versions": [
     {
      "v": 1,
@@ -1457,13 +1713,17 @@
      "thumb": "img/cfd_1_plan/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "平面",
+   "variant": "冬 8時"
   },
   {
    "id": "cfd_1_sec",
    "title": "体感温度 冬8時 2回焚き＋障子＋地中給気（断面）",
    "cat": "温熱",
-   "order": 3,
+   "order": 68,
    "versions": [
     {
      "v": 1,
@@ -1475,13 +1735,17 @@
      "thumb": "img/cfd_1_sec/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "断面",
+   "variant": "冬 8時"
   },
   {
    "id": "cfd_2_plan",
    "title": "体感温度 冬18時 朝晩2回焚き（平面）",
    "cat": "温熱",
-   "order": 4,
+   "order": 69,
    "versions": [
     {
      "v": 1,
@@ -1493,13 +1757,17 @@
      "thumb": "img/cfd_2_plan/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "平面",
+   "variant": "冬 18時"
   },
   {
    "id": "cfd_2_sec",
    "title": "体感温度 冬18時 朝晩2回焚き（断面）",
    "cat": "温熱",
-   "order": 5,
+   "order": 70,
    "versions": [
     {
      "v": 1,
@@ -1511,13 +1779,17 @@
      "thumb": "img/cfd_2_sec/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "断面",
+   "variant": "冬 18時"
   },
   {
    "id": "cfd_3_plan",
    "title": "体感温度 夏 冷房①③（平面）",
    "cat": "温熱",
-   "order": 6,
+   "order": 71,
    "versions": [
     {
      "v": 1,
@@ -1529,13 +1801,17 @@
      "thumb": "img/cfd_3_plan/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "平面",
+   "variant": "夏"
   },
   {
    "id": "cfd_3_sec",
    "title": "体感温度 夏 冷房①③（断面）",
    "cat": "温熱",
-   "order": 7,
+   "order": 72,
    "versions": [
     {
      "v": 1,
@@ -1547,13 +1823,17 @@
      "thumb": "img/cfd_3_sec/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "断面",
+   "variant": "夏"
   },
   {
    "id": "cfd_4_plan",
    "title": "体感温度 中間期 窓開け（平面）",
    "cat": "温熱",
-   "order": 8,
+   "order": 73,
    "versions": [
     {
      "v": 1,
@@ -1565,13 +1845,17 @@
      "thumb": "img/cfd_4_plan/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "平面",
+   "variant": "中間期"
   },
   {
    "id": "cfd_4_sec",
    "title": "体感温度 中間期 窓開け（断面）",
    "cat": "温熱",
-   "order": 9,
+   "order": 74,
    "versions": [
     {
      "v": 1,
@@ -1583,13 +1867,17 @@
      "thumb": "img/cfd_4_sec/2026-12-12_v1_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "断面",
+   "variant": "中間期"
   },
   {
    "id": "kobo_section",
    "title": "工房 短手断面スタディ",
    "cat": "工房",
-   "order": 1,
+   "order": 63,
    "versions": [
     {
      "v": 1,
@@ -1661,13 +1949,17 @@
      "thumb": "img/kobo_section/2026-12-13_v7_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "図面",
+   "group": "工房",
+   "view": "短手断面スタディ",
+   "variant": ""
   },
   {
    "id": "reel",
    "title": "検討パースのリール（動画）",
    "cat": "動画",
-   "order": 1,
+   "order": 49,
    "versions": [
     {
      "v": 1,
@@ -1678,13 +1970,17 @@
      "file": "img/reel/2026-12-14_v1.mp4",
      "type": "video"
     }
-   ]
+   ],
+   "tab": "パース",
+   "group": "動画",
+   "view": "検討パースのリール",
+   "variant": ""
   },
   {
    "id": "furn_nakashima",
    "title": "家具の候補（ジョージ・ナカシマ）",
    "cat": "その他",
-   "order": 1,
+   "order": 64,
    "versions": [
     {
      "v": 1,
@@ -1706,7 +2002,54 @@
      "thumb": "img/furn_nakashima/2026-12-13_v2_t.jpg",
      "type": "image"
     }
-   ]
+   ],
+   "tab": "資料",
+   "group": "家具の候補",
+   "view": "セティ・ロングチェア",
+   "variant": ""
   }
+ ],
+ "tabs": [
+  "パース",
+  "図面",
+  "解析",
+  "資料"
+ ],
+ "groups": {
+  "パース": [
+   "外観",
+   "LDK・吹抜",
+   "キッチン・ダイニング",
+   "小さがり",
+   "2階・キャットウォーク",
+   "玄関・寝室",
+   "照明の比較",
+   "動画"
+  ],
+  "図面": [
+   "平面図",
+   "立面・展開図",
+   "照明・電気",
+   "建具・矩計",
+   "敷地",
+   "申請",
+   "工房"
+  ],
+  "解析": [
+   "体感温度（CFD）"
+  ],
+  "資料": [
+   "家具の候補"
+  ]
+ },
+ "variants": [
+  "昼",
+  "昼（望遠）",
+  "夜",
+  "冬 6時",
+  "冬 8時",
+  "冬 18時",
+  "夏",
+  "中間期"
  ]
 }
