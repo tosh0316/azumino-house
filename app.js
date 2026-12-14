@@ -116,6 +116,8 @@ async function loadComments() {
     return;
   }
   try { COMMENTS = await (await fetch(ENDPOINT + '?t=' + Date.now())).json(); } catch (e) { COMMENTS = []; }
+  const hidden = new Set(COMMENTS.filter(c => c.status === '非表示').map(c => c.id));   // テストなどは「非表示」にすると出ない
+  COMMENTS = COMMENTS.filter(c => !hidden.has(c.id) && !hidden.has(c.reply_to));
   paintComments();
 }
 
