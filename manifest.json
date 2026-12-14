@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-14T22:48",
+ "updated": "2026-12-14T23:03",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1281,6 +1281,16 @@
      "file": "img/plan_sheet/2026-12-13_v4.png",
      "thumb": "img/plan_sheet/2026-12-13_v4_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-14",
+     "note": "軒先を点線、1 階にウッドデッキ・玄関ポーチ・踏み石、2 階に草屋根と玄関の庇の見え掛かり",
+     "source": "",
+     "orig": "v13n_平面図_高解像度.png",
+     "file": "img/plan_sheet/2026-12-14_v5.png",
+     "thumb": "img/plan_sheet/2026-12-14_v5_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1303,6 +1313,16 @@
      "file": "img/plan_1F/2026-12-13_v1.png",
      "thumb": "img/plan_1F/2026-12-13_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "軒先（点線）・ウッドデッキ・玄関ポーチ・踏み石",
+     "source": "",
+     "orig": "v13n_平面図_1階_拡大.png",
+     "file": "img/plan_1F/2026-12-14_v2.png",
+     "thumb": "img/plan_1F/2026-12-14_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1324,6 +1344,16 @@
      "orig": "v13m_平面図_2階_拡大.png",
      "file": "img/plan_2F/2026-12-13_v1.png",
      "thumb": "img/plan_2F/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "大屋根の軒先（点線）・草屋根と玄関の庇の見え掛かり",
+     "source": "",
+     "orig": "v13n_平面図_2階_拡大.png",
+     "file": "img/plan_2F/2026-12-14_v2.png",
+     "thumb": "img/plan_2F/2026-12-14_v2_t.jpg",
      "type": "image"
     }
    ],
@@ -1511,6 +1541,16 @@
      "pdf": "img/elec_light/2026-12-14_v5.pdf",
      "thumb": "img/elec_light/2026-12-14_v5_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 6,
+     "date": "2026-12-14",
+     "note": "下図に軒先・デッキ・ポーチ・草屋根・庇の線",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明器具配置図.png",
+     "file": "img/elec_light/2026-12-14_v6.png",
+     "thumb": "img/elec_light/2026-12-14_v6_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1576,6 +1616,16 @@
      "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
      "file": "img/elec_wiring/2026-12-14_v5.png",
      "thumb": "img/elec_wiring/2026-12-14_v5_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 6,
+     "date": "2026-12-14",
+     "note": "下図に軒先・デッキ・ポーチ・草屋根・庇の線",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
+     "file": "img/elec_wiring/2026-12-14_v6.png",
+     "thumb": "img/elec_wiring/2026-12-14_v6_t.jpg",
      "type": "image"
     }
    ],
@@ -2088,6 +2138,16 @@
      "file": "img/mech_hvac/2026-12-14_v1.png",
      "thumb": "img/mech_hvac/2026-12-14_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "下図に軒先・デッキ・ポーチ・草屋根・庇の線、注記を線の上に",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
+     "file": "img/mech_hvac/2026-12-14_v2.png",
+     "thumb": "img/mech_hvac/2026-12-14_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2108,6 +2168,16 @@
      "orig": "261214_安曇野の家_v13k_給排水衛生ガス設備図.png",
      "file": "img/plumb/2026-12-14_v1.png",
      "thumb": "img/plumb/2026-12-14_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "下図に軒先・デッキ・ポーチの線、注記を線の上に",
+     "source": "",
+     "orig": "261214_安曇野の家_v13k_給排水衛生ガス設備図.png",
+     "file": "img/plumb/2026-12-14_v2.png",
+     "thumb": "img/plumb/2026-12-14_v2_t.jpg",
      "type": "image"
     }
    ],
