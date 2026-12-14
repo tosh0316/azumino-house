@@ -1,0 +1,1712 @@
+{
+ "title": "安曇野の家 検討ボード",
+ "updated": "2026-12-14T20:04",
+ "cats": [
+  "外観",
+  "内観（昼）",
+  "内観（夜）",
+  "図面",
+  "照明・電気",
+  "申請",
+  "温熱",
+  "工房",
+  "動画",
+  "その他"
+ ],
+ "slots": [
+  {
+   "id": "ext_sw_day",
+   "title": "外観 昼 南西から",
+   "cat": "外観",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "林の中に",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13cスタディ_林_外観_南西から.png",
+     "file": "img/ext_sw_day/2026-12-12_v1.png",
+     "thumb": "img/ext_sw_day/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-12",
+     "note": "クヌギ・コナラの林、下草",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_E1_外観_南西から.png",
+     "file": "img/ext_sw_day/2026-12-12_v2.png",
+     "thumb": "img/ext_sw_day/2026-12-12_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "ext_sw_deck_day",
+   "title": "外観 昼 南西の足元とデッキ",
+   "cat": "外観",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "束・柱を地面まで",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_E3_外観_南西の足元とデッキ（近景）.png",
+     "file": "img/ext_sw_deck_day/2026-12-12_v1.png",
+     "thumb": "img/ext_sw_deck_day/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "ext_nw_day",
+   "title": "外観 昼 北西から北面",
+   "cat": "外観",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_E2_外観_北西から北面.png",
+     "file": "img/ext_nw_day/2026-12-12_v1.png",
+     "thumb": "img/ext_nw_day/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "ext_n_porch_day",
+   "title": "外観 昼 北から玄関ポーチ",
+   "cat": "外観",
+   "order": 13,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "玄関の庇・ポーチ・袖壁",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_E4_外観_北から玄関ポーチ.png",
+     "file": "img/ext_n_porch_day/2026-12-12_v1.png",
+     "thumb": "img/ext_n_porch_day/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "ext_nw_porch_night",
+   "title": "外観 夜 北西から玄関ポーチ",
+   "cat": "外観",
+   "order": 20,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "北から",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N5_夜_北から玄関ポーチ.png",
+     "file": "img/ext_nw_porch_night/2026-12-12_v1.png",
+     "thumb": "img/ext_nw_porch_night/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "北西から斜めに・袖壁のランプ",
+     "source": "seed",
+     "orig": "X1_夜_北西から玄関ポーチ.png",
+     "file": "img/ext_nw_porch_night/2026-12-13_v2.png",
+     "thumb": "img/ext_nw_porch_night/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-13",
+     "note": "庇の下のスポット 3（ポーチの床と踏み石）",
+     "source": "seed",
+     "orig": "X1_夜_北西から玄関ポーチ.png",
+     "file": "img/ext_nw_porch_night/2026-12-13_v3.png",
+     "thumb": "img/ext_nw_porch_night/2026-12-13_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "ext_sw_night",
+   "title": "外観 夜 南西から",
+   "cat": "外観",
+   "order": 21,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "X2_夜_南西から.png",
+     "file": "img/ext_sw_night/2026-12-13_v1.png",
+     "thumb": "img/ext_sw_night/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "月明かりを落とす",
+     "source": "seed",
+     "orig": "X2_夜_南西から.png",
+     "file": "img/ext_sw_night/2026-12-13_v2.png",
+     "thumb": "img/ext_sw_night/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-13",
+     "note": "デッキの軒裏のスポット 3",
+     "source": "seed",
+     "orig": "X2_夜_南西から.png",
+     "file": "img/ext_sw_night/2026-12-13_v3.png",
+     "thumb": "img/ext_sw_night/2026-12-13_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D1",
+   "title": "昼 玄関を入ってすぐ",
+   "cat": "内観（昼）",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D1_玄関を入ってすぐ.png",
+     "file": "img/day_D1/2026-12-13_v1.png",
+     "thumb": "img/day_D1/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D2",
+   "title": "昼 玄関からLDKに入って南南東",
+   "cat": "内観（昼）",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D2_玄関からLDKに入って南南東.png",
+     "file": "img/day_D2/2026-12-13_v1.png",
+     "thumb": "img/day_D2/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D3",
+   "title": "昼 ダイニングの東から北の棚とキャットウォーク",
+   "cat": "内観（昼）",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D3_ダイニングの東から北の棚とキャットウォーク.png",
+     "file": "img/day_D3/2026-12-13_v1.png",
+     "thumb": "img/day_D3/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D4",
+   "title": "昼 1F西側から吹抜の上を見上げる",
+   "cat": "内観（昼）",
+   "order": 13,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D4_1F西側から吹抜の上を見上げる.png",
+     "file": "img/day_D4/2026-12-13_v1.png",
+     "thumb": "img/day_D4/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D5",
+   "title": "昼 暖炉の前から北西（キッチン・キャットウォーク）",
+   "cat": "内観（昼）",
+   "order": 14,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D5_暖炉の前から北西（キッチン・キャットウォーク）.png",
+     "file": "img/day_D5/2026-12-13_v1.png",
+     "thumb": "img/day_D5/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D6",
+   "title": "昼 小さがりに座って北を見る",
+   "cat": "内観（昼）",
+   "order": 15,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D6_小さがりに座って北を見る.png",
+     "file": "img/day_D6/2026-12-13_v1.png",
+     "thumb": "img/day_D6/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D7",
+   "title": "昼 2Fフリースペースから南西（ブレースと棟の丸太）",
+   "cat": "内観（昼）",
+   "order": 16,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D7_2Fフリースペースから南西（ブレースと棟の丸太）.png",
+     "file": "img/day_D7/2026-12-13_v1.png",
+     "thumb": "img/day_D7/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D8",
+   "title": "昼 2Fに上がって左前（東の壁と北の壁）",
+   "cat": "内観（昼）",
+   "order": 17,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D8_2Fに上がって左前（東の壁と北の壁）.png",
+     "file": "img/day_D8/2026-12-13_v1.png",
+     "thumb": "img/day_D8/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_D9",
+   "title": "昼 キャットウォーク東端から西を見る",
+   "cat": "内観（昼）",
+   "order": 18,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D9_キャットウォーク東端から西を見る.png",
+     "file": "img/day_D9/2026-12-13_v1.png",
+     "thumb": "img/day_D9/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_E1",
+   "title": "昼 キッチンの北西からダイニング・小上がり越しに南東",
+   "cat": "内観（昼）",
+   "order": 30,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "E1_キッチンの北西からダイニング・小上がり越しに南東.png",
+     "file": "img/day1_E1/2026-12-13_v1.png",
+     "thumb": "img/day1_E1/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_E2",
+   "title": "昼 ダイニング南西の隅から北東（キッチン・暖炉・キャットウォーク）",
+   "cat": "内観（昼）",
+   "order": 31,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "E2_ダイニング南西の隅から北東（キッチン・暖炉・キャットウォーク）.png",
+     "file": "img/day1_E2/2026-12-13_v1.png",
+     "thumb": "img/day1_E2/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_E3",
+   "title": "昼 小上がりに立って北西（LDK・ダイニング・キッチン）",
+   "cat": "内観（昼）",
+   "order": 32,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "E3_小上がりに立って北西（LDK・ダイニング・キッチン）.png",
+     "file": "img/day1_E3/2026-12-13_v1.png",
+     "thumb": "img/day1_E3/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_E4",
+   "title": "昼 ダイニングから暖炉と階段（東北東）",
+   "cat": "内観（昼）",
+   "order": 33,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "E4_ダイニングから暖炉と階段（東北東）.png",
+     "file": "img/day1_E4/2026-12-13_v1.png",
+     "thumb": "img/day1_E4/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_E5",
+   "title": "昼 リビングから小上がりと南の窓（南東）",
+   "cat": "内観（昼）",
+   "order": 34,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "E5_リビングから小上がりと南の窓（南東）.png",
+     "file": "img/day1_E5/2026-12-13_v1.png",
+     "thumb": "img/day1_E5/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_E6",
+   "title": "昼 ダイニングからキッチン（北西）",
+   "cat": "内観（昼）",
+   "order": 35,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "E6_ダイニングからキッチン（北西）.png",
+     "file": "img/day1_E6/2026-12-13_v1.png",
+     "thumb": "img/day1_E6/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_F1",
+   "title": "昼 ダイニングから東の廊下の奥の窓と緑",
+   "cat": "内観（昼）",
+   "order": 36,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "F1_ダイニングから東の廊下の奥の窓と緑.png",
+     "file": "img/day1_F1/2026-12-13_v1.png",
+     "thumb": "img/day1_F1/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_F2",
+   "title": "昼 リビングの東から廊下の奥の窓と緑",
+   "cat": "内観（昼）",
+   "order": 37,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "F2_リビングの東から廊下の奥の窓と緑.png",
+     "file": "img/day1_F2/2026-12-13_v1.png",
+     "thumb": "img/day1_F2/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day1_F3",
+   "title": "昼 ダイニングから東の廊下の奥の窓と緑（望遠ぎみ）",
+   "cat": "内観（昼）",
+   "order": 38,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "F3_ダイニングから東の廊下の奥の窓と緑（望遠ぎみ）.png",
+     "file": "img/day1_F3/2026-12-13_v1.png",
+     "thumb": "img/day1_F3/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_I1",
+   "title": "昼 暖炉側からキッチンダイニング（林）",
+   "cat": "内観（昼）",
+   "order": 50,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I1_内観_暖炉側からキッチンダイニング.png",
+     "file": "img/day_I1/2026-12-12_v1.png",
+     "thumb": "img/day_I1/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_I2",
+   "title": "昼 ダイニングから南のデッキと林（林）",
+   "cat": "内観（昼）",
+   "order": 51,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I2_内観_ダイニングから南のデッキと林.png",
+     "file": "img/day_I2/2026-12-12_v1.png",
+     "thumb": "img/day_I2/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_I3",
+   "title": "昼 小さがりに座って南西の林（林）",
+   "cat": "内観（昼）",
+   "order": 52,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I3_内観_小さがりに座って南西の林.png",
+     "file": "img/day_I3/2026-12-12_v1.png",
+     "thumb": "img/day_I3/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_I4",
+   "title": "昼 2Fから吹抜と南の窓越しの林（林）",
+   "cat": "内観（昼）",
+   "order": 53,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I4_内観_2Fから吹抜と南の窓越しの林.png",
+     "file": "img/day_I4/2026-12-12_v1.png",
+     "thumb": "img/day_I4/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "day_I5",
+   "title": "昼 寝室から南東の林（林）",
+   "cat": "内観（昼）",
+   "order": 54,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I5_内観_寝室から南東の林.png",
+     "file": "img/day_I5/2026-12-12_v1.png",
+     "thumb": "img/day_I5/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N14",
+   "title": "夜 玄関からLDKに入ったところ",
+   "cat": "内観（夜）",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "セティ・ちゃぶ台・プロジェクター",
+     "source": "seed",
+     "orig": "N14_夜_玄関からLDKに入ったところ.png",
+     "file": "img/night_N14/2026-12-14_v1.png",
+     "thumb": "img/night_N14/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N1",
+   "title": "夜 暖炉側からキッチン・ダイニング",
+   "cat": "内観（夜）",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-12_v1.png",
+     "thumb": "img/night_N1/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13g照明_N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-13_v2.png",
+     "thumb": "img/night_N1/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-13_v3.png",
+     "thumb": "img/night_N1/2026-12-13_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-14_v4.png",
+     "thumb": "img/night_N1/2026-12-14_v4_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N6",
+   "title": "夜 ダイニングから暖炉側",
+   "cat": "内観（夜）",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N6_夜_ダイニングから暖炉側.png",
+     "file": "img/night_N6/2026-12-12_v1.png",
+     "thumb": "img/night_N6/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N6_夜_ダイニングから暖炉側.png",
+     "file": "img/night_N6/2026-12-13_v2.png",
+     "thumb": "img/night_N6/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "プロジェクターの映像",
+     "source": "seed",
+     "orig": "N6_夜_ダイニングから暖炉側.png",
+     "file": "img/night_N6/2026-12-14_v3.png",
+     "thumb": "img/night_N6/2026-12-14_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N7",
+   "title": "夜 キッチン（横長窓と吊戸棚）",
+   "cat": "内観（夜）",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13g照明_N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-13_v1.png",
+     "thumb": "img/night_N7/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-13_v2.png",
+     "thumb": "img/night_N7/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-14_v3.png",
+     "thumb": "img/night_N7/2026-12-14_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N2",
+   "title": "夜 ダイニングから南のデッキ",
+   "cat": "内観（夜）",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N2_夜_ダイニングから南のデッキ.png",
+     "file": "img/night_N2/2026-12-12_v1.png",
+     "thumb": "img/night_N2/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N2_夜_ダイニングから南のデッキ.png",
+     "file": "img/night_N2/2026-12-13_v2.png",
+     "thumb": "img/night_N2/2026-12-13_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N11",
+   "title": "夜 リビングから小さがり",
+   "cat": "内観（夜）",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N11_夜_リビングから小さがり.png",
+     "file": "img/night_N11/2026-12-13_v1.png",
+     "thumb": "img/night_N11/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "畳・窓台の板・上枠の溝のライン照明",
+     "source": "seed",
+     "orig": "N11_夜_リビングから小さがり.png",
+     "file": "img/night_N11/2026-12-14_v2.png",
+     "thumb": "img/night_N11/2026-12-14_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N16",
+   "title": "夜 リビングから小さがり（引き）",
+   "cat": "内観（夜）",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N16_夜_リビングから小さがり（引き）.png",
+     "file": "img/night_N16/2026-12-14_v1.png",
+     "thumb": "img/night_N16/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N17",
+   "title": "夜 小さがりの窓台",
+   "cat": "内観（夜）",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "窓台は壁から 400 の板・下は壁",
+     "source": "seed",
+     "orig": "N17_夜_小さがりの窓台.png",
+     "file": "img/night_N17/2026-12-14_v1.png",
+     "thumb": "img/night_N17/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N3",
+   "title": "夜 小さがりに座って南西",
+   "cat": "内観（夜）",
+   "order": 9,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N3_夜_小さがりに座って南西.png",
+     "file": "img/night_N3/2026-12-12_v1.png",
+     "thumb": "img/night_N3/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N3_夜_小さがりに座って南西.png",
+     "file": "img/night_N3/2026-12-13_v2.png",
+     "thumb": "img/night_N3/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "ライン照明 5° 内側",
+     "source": "seed",
+     "orig": "N3_夜_小さがりに座って南西.png",
+     "file": "img/night_N3/2026-12-14_v3.png",
+     "thumb": "img/night_N3/2026-12-14_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_F1",
+   "title": "夜 1階から吹抜のファンと北の棚を見上げる",
+   "cat": "内観（夜）",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "F1_夜_1階から吹抜のファンとセティ.png",
+     "file": "img/night_F1/2026-12-13_v1.png",
+     "thumb": "img/night_F1/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "棚は縦勝ち・縦ライン照明",
+     "source": "seed",
+     "orig": "F1_夜_1階から吹抜のファンとセティ.png",
+     "file": "img/night_F1/2026-12-14_v2.png",
+     "thumb": "img/night_F1/2026-12-14_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N12",
+   "title": "夜 LDKから北壁の棚とキャットウォーク",
+   "cat": "内観（夜）",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N12_夜_LDKから北壁の棚とキャットウォーク.png",
+     "file": "img/night_N12/2026-12-14_v1.png",
+     "thumb": "img/night_N12/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N8",
+   "title": "夜 LDKから廊下側",
+   "cat": "内観（夜）",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N8_夜_LDKから廊下側.png",
+     "file": "img/night_N8/2026-12-13_v1.png",
+     "thumb": "img/night_N8/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N10",
+   "title": "夜 LDKから北の壁（玄関・WICの扉の間）",
+   "cat": "内観（夜）",
+   "order": 13,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N10_夜_LDKから北の壁（玄関・WICの扉の間）.png",
+     "file": "img/night_N10/2026-12-13_v1.png",
+     "thumb": "img/night_N10/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N4",
+   "title": "夜 2Fから吹抜と南の窓",
+   "cat": "内観（夜）",
+   "order": 20,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N4_夜_2Fから吹抜と南の窓.png",
+     "file": "img/night_N4/2026-12-12_v1.png",
+     "thumb": "img/night_N4/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N4_夜_2Fから吹抜と南の窓.png",
+     "file": "img/night_N4/2026-12-13_v2.png",
+     "thumb": "img/night_N4/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N4_夜_2Fから吹抜と南の窓.png",
+     "file": "img/night_N4/2026-12-14_v3.png",
+     "thumb": "img/night_N4/2026-12-14_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N13",
+   "title": "夜 2Fフリースペースからカウンターと北の棚",
+   "cat": "内観（夜）",
+   "order": 21,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N13_夜_2Fフリースペースからカウンター.png",
+     "file": "img/night_N13/2026-12-14_v1.png",
+     "thumb": "img/night_N13/2026-12-14_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "カウンターは宿題ができる明るさ・棚に本",
+     "source": "seed",
+     "orig": "N13_夜_2Fフリースペースからカウンター.png",
+     "file": "img/night_N13/2026-12-14_v2.png",
+     "thumb": "img/night_N13/2026-12-14_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_F2",
+   "title": "夜 2Fから吹抜のファン",
+   "cat": "内観（夜）",
+   "order": 22,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "F2_夜_2階から吹抜のファン.png",
+     "file": "img/night_F2/2026-12-13_v1.png",
+     "thumb": "img/night_F2/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "night_N9",
+   "title": "夜 2F階段を上がった正面の角",
+   "cat": "内観（夜）",
+   "order": 23,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N9_夜_2F階段を上がった正面の角.png",
+     "file": "img/night_N9/2026-12-13_v1.png",
+     "thumb": "img/night_N9/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N9_夜_2F階段を上がった正面の角.png",
+     "file": "img/night_N9/2026-12-14_v2.png",
+     "thumb": "img/night_N9/2026-12-14_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "plan_sheet",
+   "title": "平面図（1・2階）",
+   "cat": "図面",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13 ダイニングを南西へ",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13スタディ_ダイニング南西_平面図.png",
+     "file": "img/plan_sheet/2026-12-12_v1.png",
+     "thumb": "img/plan_sheet/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-12",
+     "note": "v13b D2 を東へ",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13bスタディ_ダイニング南西_平面図.png",
+     "file": "img/plan_sheet/2026-12-12_v2.png",
+     "thumb": "img/plan_sheet/2026-12-12_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-12",
+     "note": "v13c 西の窓・下がり壁",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13cスタディ_ダイニング南西_平面図.png",
+     "file": "img/plan_sheet/2026-12-12_v3.png",
+     "thumb": "img/plan_sheet/2026-12-12_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-13",
+     "note": "v13m",
+     "source": "seed",
+     "orig": "v13m_平面図_高解像度.png",
+     "file": "img/plan_sheet/2026-12-13_v4.png",
+     "thumb": "img/plan_sheet/2026-12-13_v4_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "plan_1F",
+   "title": "平面図 1階（拡大）",
+   "cat": "図面",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m",
+     "source": "seed",
+     "orig": "v13m_平面図_1階_拡大.png",
+     "file": "img/plan_1F/2026-12-13_v1.png",
+     "thumb": "img/plan_1F/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "plan_2F",
+   "title": "平面図 2階（拡大）",
+   "cat": "図面",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m",
+     "source": "seed",
+     "orig": "v13m_平面図_2階_拡大.png",
+     "file": "img/plan_2F/2026-12-13_v1.png",
+     "thumb": "img/plan_2F/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "drawings_pdf",
+   "title": "平面・立面・展開図（PDF）",
+   "cat": "図面",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m",
+     "source": "seed",
+     "orig": "安曇野の家_v13m_平面・立面・展開図.pdf",
+     "file": "img/drawings_pdf/2026-12-13_v1_p.png",
+     "pdf": "img/drawings_pdf/2026-12-13_v1.pdf",
+     "thumb": "img/drawings_pdf/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "fittings",
+   "title": "建具リスト",
+   "cat": "図面",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m",
+     "source": "seed",
+     "orig": "v13m_建具リスト.png",
+     "file": "img/fittings/2026-12-13_v1.png",
+     "thumb": "img/fittings/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "kanabakari_wall",
+   "title": "矩計 面構成（壁）",
+   "cat": "図面",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "K-01_面構成（壁）.png",
+     "file": "img/kanabakari_wall/2026-12-13_v1.png",
+     "thumb": "img/kanabakari_wall/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "kanabakari_roof",
+   "title": "矩計 面構成（屋根・床）",
+   "cat": "図面",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "K-02_面構成（屋根・床）.png",
+     "file": "img/kanabakari_roof/2026-12-13_v1.png",
+     "thumb": "img/kanabakari_roof/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "site",
+   "title": "敷地（北を上に統合）",
+   "cat": "図面",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_敷地統合_北上_確認図.png",
+     "file": "img/site/2026-12-12_v1.png",
+     "thumb": "img/site/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-12",
+     "note": "隣家・道路・樹木",
+     "source": "seed",
+     "orig": "261212_安曇野の家_敷地統合_北上_v2_確認図.png",
+     "file": "img/site/2026-12-12_v2.png",
+     "thumb": "img/site/2026-12-12_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "elec_light",
+   "title": "照明器具配置図（E-01）",
+   "cat": "照明・電気",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c_照明器具配置図.png",
+     "file": "img/elec_light/2026-12-12_v1.png",
+     "thumb": "img/elec_light/2026-12-12_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "v13g",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13g_照明器具配置図.png",
+     "file": "img/elec_light/2026-12-13_v2.png",
+     "thumb": "img/elec_light/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "JIS の記号・凡例",
+     "source": "seed",
+     "orig": "261214_安曇野の家_v13k_照明器具配置図.pdf",
+     "file": "img/elec_light/2026-12-14_v3_p.png",
+     "pdf": "img/elec_light/2026-12-14_v3.pdf",
+     "thumb": "img/elec_light/2026-12-14_v3_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "elec_wiring",
+   "title": "照明・スイッチ・コンセント配線図（E-02）",
+   "cat": "照明・電気",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "コンロはガス・スイッチ FL+900",
+     "source": "seed",
+     "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-14_v1_p.png",
+     "pdf": "img/elec_wiring/2026-12-14_v1.pdf",
+     "thumb": "img/elec_wiring/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cmp_koagari_dim",
+   "title": "比較: 小さがりのライン照明 調光（通常／35%／12%）",
+   "cat": "照明・電気",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "d30_dim_compare.png",
+     "file": "img/cmp_koagari_dim/2026-12-14_v1.png",
+     "thumb": "img/cmp_koagari_dim/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cmp_koagari_tilt",
+   "title": "比較: 小さがりのライン照明の向き（0°／5°／10°）",
+   "cat": "照明・電気",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "5° に決定",
+     "source": "seed",
+     "orig": "d28_tilt_compare.png",
+     "file": "img/cmp_koagari_tilt/2026-12-14_v1.png",
+     "thumb": "img/cmp_koagari_tilt/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cmp_shelf",
+   "title": "比較: 北壁の棚の照明（縦ライン／スポット 2）",
+   "cat": "照明・電気",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "縦ラインに決定",
+     "source": "seed",
+     "orig": "d37_shelf_compare.png",
+     "file": "img/cmp_shelf/2026-12-14_v1.png",
+     "thumb": "img/cmp_shelf/2026-12-14_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "app_site",
+   "title": "申請 配置図",
+   "cat": "申請",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v7",
+     "source": "seed",
+     "orig": "申請_配置図_v7.pdf",
+     "file": "img/app_site/2026-12-13_v1_p.png",
+     "pdf": "img/app_site/2026-12-13_v1.pdf",
+     "thumb": "img/app_site/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "app_section",
+   "title": "申請 断面図",
+   "cat": "申請",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v2",
+     "source": "seed",
+     "orig": "申請_断面図_v2.pdf",
+     "file": "img/app_section/2026-12-13_v1_p.png",
+     "pdf": "img/app_section/2026-12-13_v1.pdf",
+     "thumb": "img/app_section/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "app_light",
+   "title": "採光・換気チェック",
+   "cat": "申請",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v1",
+     "source": "seed",
+     "orig": "採光換気チェック_v1.png",
+     "file": "img/app_light/2026-12-13_v1.png",
+     "thumb": "img/app_light/2026-12-13_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_0_plan",
+   "title": "体感温度 冬6時 2回焚き＋障子＋地中給気（平面）",
+   "cat": "温熱",
+   "order": 0,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_冬6時_2回焚き＋障子＋地中給気_平面.png",
+     "file": "img/cfd_0_plan/2026-12-12_v1.png",
+     "thumb": "img/cfd_0_plan/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_0_sec",
+   "title": "体感温度 冬6時 2回焚き＋障子＋地中給気（断面）",
+   "cat": "温熱",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_冬6時_2回焚き＋障子＋地中給気_断面.png",
+     "file": "img/cfd_0_sec/2026-12-12_v1.png",
+     "thumb": "img/cfd_0_sec/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_1_plan",
+   "title": "体感温度 冬8時 2回焚き＋障子＋地中給気（平面）",
+   "cat": "温熱",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_冬8時_2回焚き＋障子＋地中給気_平面.png",
+     "file": "img/cfd_1_plan/2026-12-12_v1.png",
+     "thumb": "img/cfd_1_plan/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_1_sec",
+   "title": "体感温度 冬8時 2回焚き＋障子＋地中給気（断面）",
+   "cat": "温熱",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_冬8時_2回焚き＋障子＋地中給気_断面.png",
+     "file": "img/cfd_1_sec/2026-12-12_v1.png",
+     "thumb": "img/cfd_1_sec/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_2_plan",
+   "title": "体感温度 冬18時 朝晩2回焚き（平面）",
+   "cat": "温熱",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_冬18時_朝晩2回焚き_平面.png",
+     "file": "img/cfd_2_plan/2026-12-12_v1.png",
+     "thumb": "img/cfd_2_plan/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_2_sec",
+   "title": "体感温度 冬18時 朝晩2回焚き（断面）",
+   "cat": "温熱",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_冬18時_朝晩2回焚き_断面.png",
+     "file": "img/cfd_2_sec/2026-12-12_v1.png",
+     "thumb": "img/cfd_2_sec/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_3_plan",
+   "title": "体感温度 夏 冷房①③（平面）",
+   "cat": "温熱",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_夏_冷房①③_平面.png",
+     "file": "img/cfd_3_plan/2026-12-12_v1.png",
+     "thumb": "img/cfd_3_plan/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_3_sec",
+   "title": "体感温度 夏 冷房①③（断面）",
+   "cat": "温熱",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_夏_冷房①③_断面.png",
+     "file": "img/cfd_3_sec/2026-12-12_v1.png",
+     "thumb": "img/cfd_3_sec/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_4_plan",
+   "title": "体感温度 中間期 窓開け（平面）",
+   "cat": "温熱",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_中間期_窓開け_平面.png",
+     "file": "img/cfd_4_plan/2026-12-12_v1.png",
+     "thumb": "img/cfd_4_plan/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "cfd_4_sec",
+   "title": "体感温度 中間期 窓開け（断面）",
+   "cat": "温熱",
+   "order": 9,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v24_体感温度CFD_中間期_窓開け_断面.png",
+     "file": "img/cfd_4_sec/2026-12-12_v1.png",
+     "thumb": "img/cfd_4_sec/2026-12-12_v1_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "kobo_section",
+   "title": "工房 短手断面スタディ",
+   "cat": "工房",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v1",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v1.png",
+     "file": "img/kobo_section/2026-12-13_v1.png",
+     "thumb": "img/kobo_section/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "v2",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v2.png",
+     "file": "img/kobo_section/2026-12-13_v2.png",
+     "thumb": "img/kobo_section/2026-12-13_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-13",
+     "note": "v3",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v3.png",
+     "file": "img/kobo_section/2026-12-13_v3.png",
+     "thumb": "img/kobo_section/2026-12-13_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-13",
+     "note": "v4",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v4.png",
+     "file": "img/kobo_section/2026-12-13_v4.png",
+     "thumb": "img/kobo_section/2026-12-13_v4_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-13",
+     "note": "外方杖",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v5_外方杖.png",
+     "file": "img/kobo_section/2026-12-13_v5.png",
+     "thumb": "img/kobo_section/2026-12-13_v5_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 6,
+     "date": "2026-12-13",
+     "note": "逆方杖",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v6_逆方杖.png",
+     "file": "img/kobo_section/2026-12-13_v6.png",
+     "thumb": "img/kobo_section/2026-12-13_v6_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 7,
+     "date": "2026-12-13",
+     "note": "非対称",
+     "source": "seed",
+     "orig": "工房_短手断面スタディ_v7_非対称.png",
+     "file": "img/kobo_section/2026-12-13_v7.png",
+     "thumb": "img/kobo_section/2026-12-13_v7_t.jpg",
+     "type": "image"
+    }
+   ]
+  },
+  {
+   "id": "reel",
+   "title": "検討パースのリール（動画）",
+   "cat": "動画",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "軽量版",
+     "source": "seed",
+     "orig": "安曇野の家_検討パース_reel_軽量.mp4",
+     "file": "img/reel/2026-12-14_v1.mp4",
+     "type": "video"
+    }
+   ]
+  },
+  {
+   "id": "furn_nakashima",
+   "title": "家具の候補（ジョージ・ナカシマ）",
+   "cat": "その他",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "低い座椅子系",
+     "source": "seed",
+     "orig": "_candidates_low.png",
+     "file": "img/furn_nakashima/2026-12-13_v1.png",
+     "thumb": "img/furn_nakashima/2026-12-13_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "セティ・ロングチェア → セティ 2人掛け＋1人掛けに",
+     "source": "seed",
+     "orig": "_candidates_nakashima.png",
+     "file": "img/furn_nakashima/2026-12-13_v2.png",
+     "thumb": "img/furn_nakashima/2026-12-13_v2_t.jpg",
+     "type": "image"
+    }
+   ]
+  }
+ ]
+}

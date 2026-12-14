@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>安曇野の家 検討ボード</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>安曇野の家 <span>検討ボード</span></h1>
+  <p class="lead">いま検討中のパースと図面の最新です。画像をタップすると大きく見られます。気になったことは各画像の下に書き込んでください。</p>
+  <p class="upd" id="upd"></p>
+  <nav id="nav"></nav>
+</header>
+<main>
+  <section id="news" class="news"></section>
+  <div id="board"></div>
+  <section class="slot general" id="slot-general">
+    <h3>全体へのコメント</h3>
+    <div class="thread" data-slot="general"></div>
+    <form class="cform" data-slot="general" data-v="">
+      <input name="name" placeholder="名前" required>
+      <textarea name="text" placeholder="全体について気づいたこと" required></textarea>
+      <input name="website" class="hp" tabindex="-1" autocomplete="off">
+      <button>送る</button>
+    </form>
+  </section>
+</main>
+<div id="lb" class="lb" hidden><img id="lbimg" alt=""><a id="lbopen" target="_blank" rel="noopener">原寸で開く</a><button id="lbclose">×</button></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
