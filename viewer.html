@@ -21,6 +21,8 @@
   .modes button, .tog { background: none; border: 0; padding: 4px 0 6px; font: inherit; font-size: 14px; color: var(--mute); cursor: pointer; letter-spacing: .08em; border-bottom: 2px solid transparent; }
   .modes button.on { color: var(--ink); border-bottom-color: var(--acc); }
   .tog.on { color: var(--ink); }
+  .sel { font: inherit; font-size: 13px; color: var(--ink); background: transparent; border: 0; border-bottom: 1px solid var(--rule); padding: 3px 18px 4px 0; letter-spacing: .06em; cursor: pointer; max-width: 15em; }
+  .sel:focus { outline: none; border-bottom-color: var(--ink); }
   .hint { position: fixed; left: 28px; bottom: 16px; font-size: 11px; color: var(--mute); letter-spacing: .06em; }
   .hint .mono { font-family: "IBM Plex Mono", monospace; }
   #load { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "IBM Plex Mono", monospace; font-size: 12px; color: var(--mute); }
@@ -37,8 +39,9 @@
     <button data-m="1F">1階</button><button data-m="12F">1・2階</button><button data-m="ALL" class="on">全体</button>
   </div>
   <button class="tog on" id="site">地面</button>
+  <select id="views" class="sel" aria-label="視点"><option value="">視点（パースの画角）</option><option value="home">建物を外から回す</option></select>
 </div>
-<p class="hint">ドラッグで回転（建物の中心まわり）・ホイール／ピンチで拡大　<span class="mono" id="ver"></span></p>
+<p class="hint">ドラッグで回転・ホイール／ピンチで拡大・右上の「視点」でパースの画角へ　<span class="mono" id="ver"></span></p>
 <script type="importmap">
 { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/" } }
@@ -76,12 +79,62 @@ loader.load('assets/house.glb?' + Date.now(), g => {
   });
   scene.add(g.scene);
   // 回転の中心＝建物の中心（家ローカル x 0〜10.92・y 0〜10.01（玄関ポーチ〜11.9）・高さ 0〜6.0 → glTF は (x, 高さ, -y)）
-  const c = new THREE.Vector3(5.46, 2.6, -5.6);
-  controls.target.copy(c); camera.position.copy(c).add(new THREE.Vector3(-0.62, 0.55, 0.56).multiplyScalar(22)); controls.update();
+  goHome(true);
   document.getElementById('load').remove();
   setMode('ALL');
 }, undefined, e => { document.getElementById('load').textContent = '読み込めませんでした'; console.error(e); });
 fetch('assets/house.json?' + Date.now()).then(r => r.ok ? r.json() : null).then(j => { if (j) document.getElementById('ver').textContent = 'model ' + j.date; }).catch(() => {});
+
+// ---- 視点: 建物を外から回す（回転の中心＝建物の中心）／パースの画角（位置・向き・レンズ・シフト）
+const HOME_C = new THREE.Vector3(5.46, 2.6, -5.6), HOME_P = HOME_C.clone().add(new THREE.Vector3(-0.62, 0.55, 0.56).multiplyScalar(22));
+let VIEW = null, ANIM = null;
+function lensFov() {             // レンズ（36mm 判の横幅）→ three.js の縦の画角。横長は横の写る範囲を、縦長は 3:2 の縦の範囲を合わせる
+  const a = camera.aspect;
+  if (!VIEW) return 38;
+  return THREE.MathUtils.radToDeg(2 * Math.atan(a >= 1.5 ? 18 / VIEW.lens / a : 12 / VIEW.lens));
+}
+function applyLens() {
+  camera.fov = lensFov();
+  const W = innerWidth, H = innerHeight;
+  if (VIEW && VIEW.shift) {      // Blender のシフト（長い辺に対する割合）→ 画面をずらす
+    const px = VIEW.shift * (camera.aspect >= 1.5 ? W : H * 1.5);
+    camera.setViewOffset(W, H, 0, -px, W, H);
+  } else camera.clearViewOffset();
+  camera.updateProjectionMatrix();
+}
+function fly(toPos, toTgt, ms = 900) {
+  const p0 = camera.position.clone(), t0 = controls.target.clone(), st = performance.now();
+  controls.enabled = false;
+  ANIM = now => {
+    const k = Math.min(1, (now - st) / ms), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+    camera.position.lerpVectors(p0, toPos, e); controls.target.lerpVectors(t0, toTgt, e);
+    if (k >= 1) { ANIM = null; controls.enabled = true; }
+  };
+}
+function goHome(now) {
+  VIEW = null; applyLens();
+  controls.minDistance = 4; controls.maxDistance = 70; controls.maxPolarAngle = Math.PI * 0.495;
+  if (now) { camera.position.copy(HOME_P); controls.target.copy(HOME_C); controls.update(); } else fly(HOME_P, HOME_C);
+}
+function goView(v) {
+  VIEW = v; applyLens(); setMode('ALL');
+  const p = new THREE.Vector3(...v.pos), t = new THREE.Vector3(...v.target);
+  const ahead = p.clone().add(t.sub(p).normalize().multiplyScalar(0.6));   // 見回せるよう、回転の中心は目の前 0.6m
+  controls.minDistance = 0.05; controls.maxDistance = 30; controls.maxPolarAngle = Math.PI * 0.98;
+  fly(p, ahead);
+}
+const SEL = document.getElementById('views');
+fetch('assets/views.json?' + Date.now()).then(r => r.json()).then(j => {
+  const byG = {};
+  j.views.forEach(v => (byG[v.group] ||= []).push(v));
+  Object.entries(byG).forEach(([g, vs]) => {
+    const og = document.createElement('optgroup'); og.label = g;
+    vs.forEach(v => { const o = document.createElement('option'); o.value = v.id; o.textContent = v.label; og.appendChild(o); });
+    SEL.appendChild(og);
+  });
+  controls.addEventListener('start', () => { SEL.value = ''; });   // 回したら選択を外す（同じ視点を選び直せる）
+  SEL.onchange = () => { const id = SEL.value; if (id === 'home') goHome(); else { const v = j.views.find(x => x.id === id); if (v) goView(v); } };
+}).catch(() => {});
 
 function setMode(m) {
   document.querySelectorAll('.modes button').forEach(b => b.classList.toggle('on', b.dataset.m === m));
@@ -92,9 +145,9 @@ function setMode(m) {
 document.querySelectorAll('.modes button').forEach(b => b.onclick = () => setMode(b.dataset.m));
 document.getElementById('site').onclick = e => { const on = !e.target.classList.contains('on'); e.target.classList.toggle('on', on); if (G.G_SITE) G.G_SITE.visible = on; };
 
-function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+function resize() { const w = innerWidth, h = innerHeight; renderer.setSize(w, h, false); camera.aspect = w / h; applyLens(); }
 addEventListener('resize', resize); resize();
-renderer.setAnimationLoop(() => { controls.update(); renderer.render(scene, camera); });
+renderer.setAnimationLoop(now => { if (ANIM) ANIM(now); controls.update(); renderer.render(scene, camera); });
 </script>
 </body>
 </html>
