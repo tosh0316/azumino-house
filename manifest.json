@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-16T01:22",
+ "updated": "2026-12-16T01:35",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1045,6 +1045,16 @@
      "file": "img/night_F1/2026-12-14_v2.png",
      "thumb": "img/night_F1/2026-12-14_v2_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "F1_夜_1階から吹抜のファンとセティ.png",
+     "file": "img/night_F1/2026-12-16_v3.png",
+     "thumb": "img/night_F1/2026-12-16_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -1185,6 +1195,16 @@
      "file": "img/night_N13/2026-12-14_v2.png",
      "thumb": "img/night_N13/2026-12-14_v2_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N13_夜_2Fフリースペースからカウンター.png",
+     "file": "img/night_N13/2026-12-16_v3.png",
+     "thumb": "img/night_N13/2026-12-16_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -1238,6 +1258,16 @@
      "orig": "N9_夜_2F階段を上がった正面の角.png",
      "file": "img/night_N9/2026-12-14_v2.png",
      "thumb": "img/night_N9/2026-12-14_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N9_夜_2F階段を上がった正面の角.png",
+     "file": "img/night_N9/2026-12-16_v3.png",
+     "thumb": "img/night_N9/2026-12-16_v3_t.jpg",
      "type": "image"
     }
    ],
@@ -1438,6 +1468,20 @@
      "pdf": "img/elec_light/2026-12-15_v10.pdf",
      "thumb": "img/elec_light/2026-12-15_v10_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 11,
+     "date": "2026-12-16",
+     "note": "2階: 個室のレールをやめ、東の壁の間接ライン IL-cv-E・棟の梁のレール DR-R・子ども部屋の勾配なりのレール DR-KW/DR-KE",
+     "source": "",
+     "orig": "261216_安曇野の家_v13n_照明器具配置図.pdf",
+     "file": "img/elec_light/2026-12-16_v11_p.png",
+     "pages": [
+      "img/elec_light/2026-12-16_v11_p.png"
+     ],
+     "pdf": "img/elec_light/2026-12-16_v11.pdf",
+     "thumb": "img/elec_light/2026-12-16_v11_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1575,6 +1619,20 @@
      ],
      "pdf": "img/elec_wiring/2026-12-15_v11.pdf",
      "thumb": "img/elec_wiring/2026-12-15_v11_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 12,
+     "date": "2026-12-16",
+     "note": "2階: 階段上 S-2F1 に間接照明・子ども部屋スポット（3路の親）、子ども部屋側に S-K1（3路の子）",
+     "source": "",
+     "orig": "261216_安曇野の家_v13n_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-16_v12_p.png",
+     "pages": [
+      "img/elec_wiring/2026-12-16_v12_p.png"
+     ],
+     "pdf": "img/elec_wiring/2026-12-16_v12.pdf",
+     "thumb": "img/elec_wiring/2026-12-16_v12_t.jpg",
      "type": "image"
     }
    ],
@@ -2419,6 +2477,16 @@
      "file": "img/equip_1/2026-12-14_v1.png",
      "thumb": "img/equip_1/2026-12-14_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "2階の照明の決定を反映",
+     "source": "",
+     "orig": "261216_安曇野の家_v13n_設備器具リスト_1.png",
+     "file": "img/equip_1/2026-12-16_v2.png",
+     "thumb": "img/equip_1/2026-12-16_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2440,6 +2508,16 @@
      "orig": "261214_安曇野の家_v13k_設備器具リスト_2.png",
      "file": "img/equip_2/2026-12-14_v1.png",
      "thumb": "img/equip_2/2026-12-14_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "ダクトレール3本・スポット11・ライン照明（本棚＋東の壁の間接）",
+     "source": "",
+     "orig": "261216_安曇野の家_v13n_設備器具リスト_2.png",
+     "file": "img/equip_2/2026-12-16_v2.png",
+     "thumb": "img/equip_2/2026-12-16_v2_t.jpg",
      "type": "image"
     }
    ],
@@ -4317,6 +4395,16 @@
      "file": "img/night_N18/2026-12-15_v1.png",
      "thumb": "img/night_N18/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N18_夜_フリースペースから北の壁の鏡.png",
+     "file": "img/night_N18/2026-12-16_v2.png",
+     "thumb": "img/night_N18/2026-12-16_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -4446,6 +4534,50 @@
    "tab": "パース",
    "group": "照明の比較",
    "view": "2階 東の壁の間接照明 断面"
+  },
+  {
+   "id": "night_N20",
+   "title": "階段を上がって北（東の壁の間接照明）",
+   "cat": "2階・キャットウォーク",
+   "order": 999,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N20_夜_階段を上がって東の壁.png",
+     "file": "img/night_N20/2026-12-16_v1.png",
+     "thumb": "img/night_N20/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "階段を上がって北（東の壁の間接照明）",
+   "variant": "夜"
+  },
+  {
+   "id": "night_N21",
+   "title": "フリースペースの東から鏡の前",
+   "cat": "2階・キャットウォーク",
+   "order": 999,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N21_夜_フリースペースの東から鏡の前.png",
+     "file": "img/night_N21/2026-12-16_v1.png",
+     "thumb": "img/night_N21/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階・キャットウォーク",
+   "view": "フリースペースの東から鏡の前",
+   "variant": "夜"
   }
  ],
  "tabs": [
