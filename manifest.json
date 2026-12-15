@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T14:34",
+ "updated": "2026-12-15T14:42",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1931,7 +1931,7 @@
    "id": "kobo_section",
    "title": "工房 短手断面スタディ",
    "cat": "工房",
-   "order": 4,
+   "order": 1,
    "versions": [
     {
      "v": 1,
@@ -2002,12 +2002,102 @@
      "file": "img/kobo_section/2026-12-13_v7.png",
      "thumb": "img/kobo_section/2026-12-13_v7_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 8,
+     "date": "2026-12-15",
+     "note": "v4 方杖を尖らせ中腹から登り梁",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v4.png",
+     "file": "img/kobo_section/2026-12-15_v8.png",
+     "thumb": "img/kobo_section/2026-12-15_v8_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 9,
+     "date": "2026-12-15",
+     "note": "v7 西だけ外倒し・方杖を東の登り梁で受ける",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v7_非対称.png",
+     "file": "img/kobo_section/2026-12-15_v9.png",
+     "thumb": "img/kobo_section/2026-12-15_v9_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 10,
+     "date": "2026-12-15",
+     "note": "v9 j4（延長材で上部を三角形に閉じる）",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v9_j4比較.png",
+     "file": "img/kobo_section/2026-12-15_v10.png",
+     "thumb": "img/kobo_section/2026-12-15_v10_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 11,
+     "date": "2026-12-15",
+     "note": "j4 追掛大栓の位置（挟み範囲と曲げ）",
+     "source": "",
+     "orig": "工房_j4_継ぎ手位置.png",
+     "file": "img/kobo_section/2026-12-15_v11.png",
+     "thumb": "img/kobo_section/2026-12-15_v11_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 12,
+     "date": "2026-12-15",
+     "note": "v10 西を上げて 3t ユンボ（K3 など）",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v10_西を上げる.png",
+     "file": "img/kobo_section/2026-12-15_v12.png",
+     "thumb": "img/kobo_section/2026-12-15_v12_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 13,
+     "date": "2026-12-15",
+     "note": "v11 東を低く・段と東向きトップライト",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v11_段と東向きトップライト.png",
+     "file": "img/kobo_section/2026-12-15_v13.png",
+     "thumb": "img/kobo_section/2026-12-15_v13_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 14,
+     "date": "2026-12-15",
+     "note": "v12 段を垂直に（方杖が屋根を貫通→不可）",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v12_垂直の段と継ぎ手.png",
+     "file": "img/kobo_section/2026-12-15_v14.png",
+     "thumb": "img/kobo_section/2026-12-15_v14_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 15,
+     "date": "2026-12-15",
+     "note": "v13 方杖を屋根の内側に",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v13_方杖を屋根の内側に.png",
+     "file": "img/kobo_section/2026-12-15_v15.png",
+     "thumb": "img/kobo_section/2026-12-15_v15_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 16,
+     "date": "2026-12-15",
+     "note": "v14 東の方杖を 1 本で棟まで・方杖なりのトップライト（x1 採用）",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v14_方杖なりのトップライト.png",
+     "file": "img/kobo_section/2026-12-15_v16.png",
+     "thumb": "img/kobo_section/2026-12-15_v16_t.jpg",
+     "type": "image"
     }
    ],
-   "tab": "図面",
-   "group": "断面図",
-   "view": "工房 短手断面スタディ",
-   "variant": ""
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "短手断面スタディ（経緯）",
+   "variant": "-"
   },
   {
    "id": "reel",
@@ -3156,6 +3246,286 @@
    "tab": "図面",
    "group": "構造",
    "view": "外壁の断面"
+  },
+  {
+   "id": "kobo_ext_w",
+   "title": "外観・西から（道路側）",
+   "cat": "工房",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "K3（西を上げた切妻）",
+     "source": "",
+     "orig": "K1_外観_西から（大開口）.png",
+     "file": "img/kobo_ext_w/2026-12-15_v1.png",
+     "thumb": "img/kobo_ext_w/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "x1（東を低く・方杖なりのトップライト）",
+     "source": "",
+     "orig": "X1_外観_西から（大開口）.png",
+     "file": "img/kobo_ext_w/2026-12-15_v2.png",
+     "thumb": "img/kobo_ext_w/2026-12-15_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "x1b（大開口を中央に・床を地盤の平均に・人の添景）",
+     "source": "",
+     "orig": "Y1_外観_西から（中央の大開口）.png",
+     "file": "img/kobo_ext_w/2026-12-15_v3.png",
+     "thumb": "img/kobo_ext_w/2026-12-15_v3_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "外観・西から（道路側）",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_ext_w_near",
+   "title": "外観・西の大開口の近景",
+   "cat": "工房",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "K3",
+     "source": "",
+     "orig": "K4_外観_西の大開口_近景.png",
+     "file": "img/kobo_ext_w_near/2026-12-15_v1.png",
+     "thumb": "img/kobo_ext_w_near/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "x1",
+     "source": "",
+     "orig": "X4_外観_西の大開口_近景.png",
+     "file": "img/kobo_ext_w_near/2026-12-15_v2.png",
+     "thumb": "img/kobo_ext_w_near/2026-12-15_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "x1b（大開口を中央に・引戸を開けた状態）",
+     "source": "",
+     "orig": "Y2_外観_西の大開口_近景.png",
+     "file": "img/kobo_ext_w_near/2026-12-15_v3.png",
+     "thumb": "img/kobo_ext_w_near/2026-12-15_v3_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "外観・西の大開口の近景",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_ext_s",
+   "title": "外観・南から（母屋側から妻面）",
+   "cat": "工房",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "K3",
+     "source": "",
+     "orig": "K3_外観_南から（母屋側から工房の妻面）.png",
+     "file": "img/kobo_ext_s/2026-12-15_v1.png",
+     "thumb": "img/kobo_ext_s/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "x1",
+     "source": "",
+     "orig": "X3_外観_南から（母屋側から工房の妻面）.png",
+     "file": "img/kobo_ext_s/2026-12-15_v2.png",
+     "thumb": "img/kobo_ext_s/2026-12-15_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "x1b（人の添景）",
+     "source": "",
+     "orig": "Y3_外観_南から（母屋側から妻面）.png",
+     "file": "img/kobo_ext_s/2026-12-15_v3.png",
+     "thumb": "img/kobo_ext_s/2026-12-15_v3_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "外観・南から（母屋側から妻面）",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_ext_se",
+   "title": "外観・南東から",
+   "cat": "工房",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1（東向きトップライト）",
+     "source": "",
+     "orig": "X2_外観_南東から（東向きトップライト）.png",
+     "file": "img/kobo_ext_se/2026-12-15_v1.png",
+     "thumb": "img/kobo_ext_se/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "外観・南東から",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_overview_sw",
+   "title": "全景・南西の上空から（母屋と並べる）",
+   "cat": "工房",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1・下書き（樹木を省く）",
+     "source": "",
+     "orig": "X5_全景_南西の上空から（樹木を省く）.png",
+     "file": "img/kobo_overview_sw/2026-12-15_v1.png",
+     "thumb": "img/kobo_overview_sw/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "全景・南西の上空から（母屋と並べる）",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_overview_ne",
+   "title": "全景・北東の上空から",
+   "cat": "工房",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1・下書き（樹木を省く）",
+     "source": "",
+     "orig": "X6_全景_北東の上空から（樹木を省く）.png",
+     "file": "img/kobo_overview_ne/2026-12-15_v1.png",
+     "thumb": "img/kobo_overview_ne/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "全景・北東の上空から",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_int_ns",
+   "title": "内観・北から南を見る（架構とトップライト）",
+   "cat": "工房",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1b",
+     "source": "",
+     "orig": "Y4_内観_北から南を見る（架構とトップライト）.png",
+     "file": "img/kobo_int_ns/2026-12-15_v1.png",
+     "thumb": "img/kobo_int_ns/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "内観・北から南を見る（架構とトップライト）",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_int_e2w",
+   "title": "内観・東から西の大開口",
+   "cat": "工房",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1b（床に下草が出ているのは描画の不具合）",
+     "source": "",
+     "orig": "Y5_内観_東から西の大開口を見る.png",
+     "file": "img/kobo_int_e2w/2026-12-15_v1.png",
+     "thumb": "img/kobo_int_e2w/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "内観・東から西の大開口",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_int_tl",
+   "title": "内観・大開口から東のトップライトを見上げる",
+   "cat": "工房",
+   "order": 9,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1b",
+     "source": "",
+     "orig": "Y6_内観_大開口から東を見る（トップライト）.png",
+     "file": "img/kobo_int_tl/2026-12-15_v1.png",
+     "thumb": "img/kobo_int_tl/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "内観・大開口から東のトップライトを見上げる",
+   "variant": "昼"
+  },
+  {
+   "id": "kobo_3d_gable",
+   "title": "工房 3D・妻面（X7 側から、左＝西）",
+   "cat": "工房の断面スタディ",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "x1 の 3D（妻面・平行投影）",
+     "source": "",
+     "orig": "工房3D_x1_04_妻面_X7側から（左＝西）.png",
+     "file": "img/kobo_3d_gable/2026-12-15_v1.png",
+     "thumb": "img/kobo_3d_gable/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "工房 3D・妻面（X7 側から、左＝西）",
+   "variant": "-"
   }
  ],
  "tabs": [
@@ -3173,7 +3543,8 @@
    "2階・キャットウォーク",
    "玄関・寝室",
    "照明の比較",
-   "動画"
+   "動画",
+   "工房"
   ],
   "図面": [
    "表紙・概要",
@@ -3193,7 +3564,8 @@
    "体感温度（CFD）"
   ],
   "資料": [
-   "家具の候補"
+   "家具の候補",
+   "工房の断面スタディ"
   ]
  },
  "variants": [
