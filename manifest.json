@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T15:22",
+ "updated": "2026-12-15T15:33",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2101,6 +2101,16 @@
      "orig": "工房_短手断面スタディ_v15_棟で1点に召し合わせ.png",
      "file": "img/kobo_section/2026-12-15_v17.png",
      "thumb": "img/kobo_section/2026-12-15_v17_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 18,
+     "date": "2026-12-15",
+     "note": "v16 y1 ベース：西の登り梁を延ばして束を下ろし垂直の東向きトップライト",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v16_延長と束で垂直トップライト.png",
+     "file": "img/kobo_section/2026-12-15_v18.png",
+     "thumb": "img/kobo_section/2026-12-15_v18_t.jpg",
      "type": "image"
     }
    ],
