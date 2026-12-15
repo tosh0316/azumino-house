@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T14:56",
+ "updated": "2026-12-15T15:22",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2091,6 +2091,16 @@
      "orig": "工房_短手断面スタディ_v14_方杖なりのトップライト.png",
      "file": "img/kobo_section/2026-12-15_v16.png",
      "thumb": "img/kobo_section/2026-12-15_v16_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 17,
+     "date": "2026-12-15",
+     "note": "v15 トップライトなし・棟で 1 点に召し合わせ（東の登り梁は曲げゼロの位置で継ぐ）",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v15_棟で1点に召し合わせ.png",
+     "file": "img/kobo_section/2026-12-15_v17.png",
+     "thumb": "img/kobo_section/2026-12-15_v17_t.jpg",
      "type": "image"
     }
    ],
