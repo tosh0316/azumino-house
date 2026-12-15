@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T10:13",
+ "updated": "2026-12-15T10:16",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2812,6 +2812,16 @@
      "file": "img/struct_walls/2026-12-15_v1.png",
      "thumb": "img/struct_walls/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "第 2 版: 外壁は 910 の柱間で開口のない区画だけ片筋かい、内壁は必要な所だけたすき、2 階の見える所は鋼製ブレース、2 階は真下も耐力壁の区画だけ数える → 2 階 Y が不足（10.9/18.3）",
+     "source": "",
+     "orig": "261215_安曇野の家_v2_耐力壁配置図.png",
+     "file": "img/struct_walls/2026-12-15_v2.png",
+     "thumb": "img/struct_walls/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2833,6 +2843,16 @@
      "orig": "261215_安曇野の家_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v1.png",
      "thumb": "img/struct_calc/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "第 2 版（同上）",
+     "source": "",
+     "orig": "261215_安曇野の家_v2_壁量計算表.png",
+     "file": "img/struct_calc/2026-12-15_v2.png",
+     "thumb": "img/struct_calc/2026-12-15_v2_t.jpg",
      "type": "image"
     }
    ],
