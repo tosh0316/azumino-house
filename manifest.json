@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T14:42",
+ "updated": "2026-12-15T14:56",
  "cats": [
   "外観",
   "内観（昼）",
@@ -3282,6 +3282,16 @@
      "file": "img/kobo_ext_w/2026-12-15_v3.png",
      "thumb": "img/kobo_ext_w/2026-12-15_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "x1c（大開口・人用の扉を元の位置に戻す、床の下草を修正）",
+     "source": "",
+     "orig": "Y1_外観_西から（大開口）.png",
+     "file": "img/kobo_ext_w/2026-12-15_v4.png",
+     "thumb": "img/kobo_ext_w/2026-12-15_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -3324,6 +3334,16 @@
      "file": "img/kobo_ext_w_near/2026-12-15_v3.png",
      "thumb": "img/kobo_ext_w_near/2026-12-15_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "x1c（大開口・人用の扉を元の位置に戻す、床の下草を修正）",
+     "source": "",
+     "orig": "Y2_外観_西の大開口_近景.png",
+     "file": "img/kobo_ext_w_near/2026-12-15_v4.png",
+     "thumb": "img/kobo_ext_w_near/2026-12-15_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -3365,6 +3385,16 @@
      "orig": "Y3_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_ext_s/2026-12-15_v3.png",
      "thumb": "img/kobo_ext_s/2026-12-15_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "x1c（大開口・人用の扉を元の位置に戻す、床の下草を修正）",
+     "source": "",
+     "orig": "Y3_外観_南から（母屋側から妻面）.png",
+     "file": "img/kobo_ext_s/2026-12-15_v4.png",
+     "thumb": "img/kobo_ext_s/2026-12-15_v4_t.jpg",
      "type": "image"
     }
    ],
@@ -3454,6 +3484,16 @@
      "file": "img/kobo_int_ns/2026-12-15_v1.png",
      "thumb": "img/kobo_int_ns/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "x1c（大開口・人用の扉を元の位置に戻す、床の下草を修正）",
+     "source": "",
+     "orig": "Y4_内観_北から南を見る（架構とトップライト）.png",
+     "file": "img/kobo_int_ns/2026-12-15_v2.png",
+     "thumb": "img/kobo_int_ns/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -3476,6 +3516,16 @@
      "file": "img/kobo_int_e2w/2026-12-15_v1.png",
      "thumb": "img/kobo_int_e2w/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "x1c（大開口・人用の扉を元の位置に戻す、床の下草を修正）",
+     "source": "",
+     "orig": "Y5_内観_東から西の大開口を見る.png",
+     "file": "img/kobo_int_e2w/2026-12-15_v2.png",
+     "thumb": "img/kobo_int_e2w/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -3497,6 +3547,16 @@
      "orig": "Y6_内観_大開口から東を見る（トップライト）.png",
      "file": "img/kobo_int_tl/2026-12-15_v1.png",
      "thumb": "img/kobo_int_tl/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "x1c（大開口・人用の扉を元の位置に戻す、床の下草を修正）",
+     "source": "",
+     "orig": "Y6_内観_大開口から東を見る（トップライト）.png",
+     "file": "img/kobo_int_tl/2026-12-15_v2.png",
+     "thumb": "img/kobo_int_tl/2026-12-15_v2_t.jpg",
      "type": "image"
     }
    ],
