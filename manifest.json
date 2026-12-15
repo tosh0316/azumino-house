@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T19:47",
+ "updated": "2026-12-15T19:58",
  "cats": [
   "外観",
   "内観（昼）",
@@ -4010,6 +4010,69 @@
    "tab": "資料",
    "group": "工房の断面スタディ",
    "view": "工房 平面図（いまの計画と事務室南西案）"
+  },
+  {
+   "id": "kobo_office_sw_seat",
+   "title": "事務室（南西案）・席から西の景色",
+   "cat": "工房",
+   "order": 22,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "案: 事務室を南西へ・西に窓（W1,260×H1,600）とカウンターの板 席（目の高さ 1.2m）から西の景色",
+     "source": "",
+     "orig": "S1_事務室_席から西の景色.png",
+     "file": "img/kobo_office_sw_seat/2026-12-15_v1.png",
+     "thumb": "img/kobo_office_sw_seat/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "事務室（南西案）・席から西の景色"
+  },
+  {
+   "id": "kobo_office_sw_in",
+   "title": "事務室（南西案）・入口から",
+   "cat": "工房",
+   "order": 23,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "案: 事務室を南西へ・西に窓（W1,260×H1,600）とカウンターの板 入口から",
+     "source": "",
+     "orig": "S2_事務室_入口から西の窓とカウンター.png",
+     "file": "img/kobo_office_sw_in/2026-12-15_v1.png",
+     "thumb": "img/kobo_office_sw_in/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "事務室（南西案）・入口から"
+  },
+  {
+   "id": "kobo_ext_sw_office",
+   "title": "外観・南西から（事務室の窓）",
+   "cat": "工房",
+   "order": 24,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "案: 事務室を南西へ・西に窓（W1,260×H1,600）とカウンターの板 南西の外観",
+     "source": "",
+     "orig": "S3_外観_南西から（事務室の西の窓）.png",
+     "file": "img/kobo_ext_sw_office/2026-12-15_v1.png",
+     "thumb": "img/kobo_ext_sw_office/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "外観・南西から（事務室の窓）"
   }
  ],
  "tabs": [
