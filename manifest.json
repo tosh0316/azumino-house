@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T16:36",
+ "updated": "2026-12-15T17:01",
  "cats": [
   "外観",
   "内観（昼）",
@@ -3652,6 +3652,16 @@
      "file": "img/kobo_vb_calc/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_calc/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v2（半割を回す＋位置を最適化） 最適化と使い勝手（扉・トイレ・掃き出し・カウンター）",
+     "source": "",
+     "orig": "斜め方杖_v2_最適化と使い勝手.png",
+     "file": "img/kobo_vb_calc/2026-12-15_v2.png",
+     "thumb": "img/kobo_vb_calc/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "資料",
@@ -3673,6 +3683,16 @@
      "file": "img/kobo_vb_frame/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_frame/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v2（半割を回す＋位置を最適化） 屋根・壁を外した架構",
+     "source": "",
+     "orig": "工房_斜め方杖v2_01_架構_北西から（屋根・壁を外して）.png",
+     "file": "img/kobo_vb_frame/2026-12-15_v2.png",
+     "thumb": "img/kobo_vb_frame/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "資料",
@@ -3693,6 +3713,16 @@
      "orig": "工房_斜め方杖_04_内観_北（X1）から長手を見る.png",
      "file": "img/kobo_vb_int/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_int/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v2（半割を回す＋位置を最適化） 間仕切り・カウンター・人の添景つき",
+     "source": "",
+     "orig": "工房_斜め方杖v2_03_内観_北（X1）から長手を見る.png",
+     "file": "img/kobo_vb_int/2026-12-15_v2.png",
+     "thumb": "img/kobo_vb_int/2026-12-15_v2_t.jpg",
      "type": "image"
     }
    ],
@@ -3804,6 +3834,69 @@
    "tab": "資料",
    "group": "工房の断面スタディ",
    "view": "斜め方杖・接合（棟）"
+  },
+  {
+   "id": "kobo_vb_door",
+   "title": "斜め方杖・西の人用扉（内から）",
+   "cat": "工房の断面スタディ",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v2（半割を回す＋位置を最適化） 扉の柱間は方杖を FL+1,950 に上げて扉の前を空ける",
+     "source": "",
+     "orig": "工房_斜め方杖v2_04_内観_西の人用扉を内から.png",
+     "file": "img/kobo_vb_door/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_door/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・西の人用扉（内から）"
+  },
+  {
+   "id": "kobo_vb_toilet",
+   "title": "斜め方杖・トイレの柱間",
+   "cat": "工房の断面スタディ",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v2（半割を回す＋位置を最適化） トイレの柱間（西の壁を外して）",
+     "source": "",
+     "orig": "工房_斜め方杖v2_05_トイレの柱間_西の壁を外して外から.png",
+     "file": "img/kobo_vb_toilet/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_toilet/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・トイレの柱間"
+  },
+  {
+   "id": "kobo_vb_eslide",
+   "title": "斜め方杖・東の掃き出し（内から）",
+   "cat": "工房の断面スタディ",
+   "order": 13,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v2（半割を回す＋位置を最適化） 東の掃き出しの柱間は方杖なし",
+     "source": "",
+     "orig": "工房_斜め方杖v2_07_内観_東の掃き出し（X3-X4）.png",
+     "file": "img/kobo_vb_eslide/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_eslide/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・東の掃き出し（内から）"
   }
  ],
  "tabs": [
