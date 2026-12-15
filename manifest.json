@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T10:16",
+ "updated": "2026-12-15T10:37",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2822,6 +2822,16 @@
      "file": "img/struct_walls/2026-12-15_v2.png",
      "thumb": "img/struct_walls/2026-12-15_v2_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "第 3 版（配置の確認用）: 階段下の筋かいを外す、東面の窓をそろえる案（2F W20 を Y5–Y6、1F W4 を Y9 まで）で 1・2 階を通す 4 区画をたすき。全階・全方向で壁量・四分割 OK。正本は未修正",
+     "source": "",
+     "orig": "261215_安曇野の家_v3_耐力壁配置図.png",
+     "file": "img/struct_walls/2026-12-15_v3.png",
+     "thumb": "img/struct_walls/2026-12-15_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2853,6 +2863,16 @@
      "orig": "261215_安曇野の家_v2_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v2.png",
      "thumb": "img/struct_calc/2026-12-15_v2_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "第 3 版（同上）",
+     "source": "",
+     "orig": "261215_安曇野の家_v3_壁量計算表.png",
+     "file": "img/struct_calc/2026-12-15_v3.png",
+     "thumb": "img/struct_calc/2026-12-15_v3_t.jpg",
      "type": "image"
     }
    ],
