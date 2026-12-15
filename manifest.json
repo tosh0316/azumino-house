@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-16T01:35",
+ "updated": "2026-12-16T01:36",
  "cats": [
   "外観",
   "内観（昼）",
@@ -4578,6 +4578,132 @@
    "group": "2階・キャットウォーク",
    "view": "フリースペースの東から鏡の前",
    "variant": "夜"
+  },
+  {
+   "id": "kobo_open_w",
+   "title": "西面開放・外観 西から",
+   "cat": "工房",
+   "order": 30,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "第一段階: 西面は壁なし（東・北・南の 3 面の壁＋骨組み・屋根・床）",
+     "source": "",
+     "orig": "O1_外観_西から（西面は壁なし）.png",
+     "file": "img/kobo_open_w/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_w/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・外観 西から"
+  },
+  {
+   "id": "kobo_open_w_near",
+   "title": "西面開放・外観 西の近景",
+   "cat": "工房",
+   "order": 31,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "第一段階: 西面は壁なし（東・北・南の 3 面の壁＋骨組み・屋根・床）",
+     "source": "",
+     "orig": "O2_外観_西の近景.png",
+     "file": "img/kobo_open_w_near/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_w_near/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・外観 西の近景"
+  },
+  {
+   "id": "kobo_open_sw",
+   "title": "西面開放・外観 南西から",
+   "cat": "工房",
+   "order": 32,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "第一段階: 西面は壁なし（東・北・南の 3 面の壁＋骨組み・屋根・床）",
+     "source": "",
+     "orig": "O3_外観_南西から.png",
+     "file": "img/kobo_open_sw/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_sw/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・外観 南西から"
+  },
+  {
+   "id": "kobo_open_s",
+   "title": "西面開放・外観 南から",
+   "cat": "工房",
+   "order": 33,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "第一段階: 西面は壁なし（東・北・南の 3 面の壁＋骨組み・屋根・床）",
+     "source": "",
+     "orig": "O4_外観_南から（母屋側から妻面）.png",
+     "file": "img/kobo_open_s/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_s/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・外観 南から"
+  },
+  {
+   "id": "kobo_open_int_ns",
+   "title": "西面開放・内観 北から南",
+   "cat": "工房",
+   "order": 34,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "第一段階: 西面は壁なし（東・北・南の 3 面の壁＋骨組み・屋根・床）",
+     "source": "",
+     "orig": "O5_内観_北から南を見る.png",
+     "file": "img/kobo_open_int_ns/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_int_ns/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・内観 北から南"
+  },
+  {
+   "id": "kobo_open_int_e2w",
+   "title": "西面開放・内観 東から西",
+   "cat": "工房",
+   "order": 35,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "第一段階: 西面は壁なし（東・北・南の 3 面の壁＋骨組み・屋根・床）",
+     "source": "",
+     "orig": "O6_内観_東から西を見る.png",
+     "file": "img/kobo_open_int_e2w/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_int_e2w/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・内観 東から西"
   }
  ],
  "tabs": [
