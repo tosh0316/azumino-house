@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T01:42",
+ "updated": "2026-12-15T10:13",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1476,6 +1476,20 @@
      "file": "img/elec_wiring/2026-12-14_v7.png",
      "thumb": "img/elec_wiring/2026-12-14_v7_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 8,
+     "date": "2026-12-15",
+     "note": "浄化槽ブロワーの屋外防雨専用コンセント（X4・東の外壁）、ガレージへの電源（地中）と小型電気温水器の専用回路",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-15_v8_p.png",
+     "pages": [
+      "img/elec_wiring/2026-12-15_v8_p.png"
+     ],
+     "pdf": "img/elec_wiring/2026-12-15_v8.pdf",
+     "thumb": "img/elec_wiring/2026-12-15_v8_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2233,6 +2247,16 @@
      "file": "img/equip_5/2026-12-14_v1.png",
      "thumb": "img/equip_5/2026-12-14_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "浄化槽ブロワーを追加",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_設備器具リスト_5.png",
+     "file": "img/equip_5/2026-12-15_v2.png",
+     "thumb": "img/equip_5/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2752,6 +2776,20 @@
      "pdf": "img/plumb_site/2026-12-15_v2.pdf",
      "thumb": "img/plumb_site/2026-12-15_v2_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-15",
+     "note": "電源（ガレージへ地中・浄化槽ブロワー X4）を追加",
+     "source": "",
+     "orig": "給排水ガス_敷地全体図_v2.pdf",
+     "file": "img/plumb_site/2026-12-15_v3_p.png",
+     "pages": [
+      "img/plumb_site/2026-12-15_v3_p.png"
+     ],
+     "pdf": "img/plumb_site/2026-12-15_v3.pdf",
+     "thumb": "img/plumb_site/2026-12-15_v3_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2800,6 +2838,28 @@
    "tab": "図面",
    "group": "構造",
    "view": "壁量計算表"
+  },
+  {
+   "id": "equip_6",
+   "title": "設備器具リスト 換気・空調・その他 2",
+   "cat": "空調・換気設備",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "ガレージの小型電気温水器",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_設備器具リスト_6.png",
+     "file": "img/equip_6/2026-12-15_v1.png",
+     "thumb": "img/equip_6/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "空調・換気設備",
+   "view": "設備器具リスト 換気・空調・その他 2",
+   "variant": ""
   }
  ],
  "tabs": [
@@ -2830,8 +2890,7 @@
    "建具表",
    "電気設備",
    "空調・換気設備",
-   "給排水・ガス設備",
-   "構造"
+   "給排水・ガス設備"
   ],
   "解析": [
    "体感温度（CFD）"
