@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T10:37",
+ "updated": "2026-12-15T11:29",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2832,6 +2832,16 @@
      "file": "img/struct_walls/2026-12-15_v3.png",
      "thumb": "img/struct_walls/2026-12-15_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "第 4 版（配置の確認用）: ランドリーの南北の線を柱にしてグリッドを 455 ずらし W4 は 2 区画のまま、X9（棟の線）の煙突の東のブレースを個室の壁から 910、W18 を北の端へ寄せる。全部 OK。正本は未修正",
+     "source": "",
+     "orig": "261215_安曇野の家_v4_耐力壁配置図.png",
+     "file": "img/struct_walls/2026-12-15_v4.png",
+     "thumb": "img/struct_walls/2026-12-15_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2873,6 +2883,16 @@
      "orig": "261215_安曇野の家_v3_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v3.png",
      "thumb": "img/struct_calc/2026-12-15_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "第 4 版（同上）",
+     "source": "",
+     "orig": "261215_安曇野の家_v4_壁量計算表.png",
+     "file": "img/struct_calc/2026-12-15_v4.png",
+     "thumb": "img/struct_calc/2026-12-15_v4_t.jpg",
      "type": "image"
     }
    ],
