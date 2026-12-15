@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T23:22",
+ "updated": "2026-12-15T23:27",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1424,6 +1424,20 @@
      "pdf": "img/elec_light/2026-12-15_v9.pdf",
      "thumb": "img/elec_light/2026-12-15_v9_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 10,
+     "date": "2026-12-15",
+     "note": "土間収納のDLを人感センサー付に",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_照明器具配置図.pdf",
+     "file": "img/elec_light/2026-12-15_v10_p.png",
+     "pages": [
+      "img/elec_light/2026-12-15_v10_p.png"
+     ],
+     "pdf": "img/elec_light/2026-12-15_v10.pdf",
+     "thumb": "img/elec_light/2026-12-15_v10_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -1547,6 +1561,20 @@
      ],
      "pdf": "img/elec_wiring/2026-12-15_v10.pdf",
      "thumb": "img/elec_wiring/2026-12-15_v10_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 11,
+     "date": "2026-12-15",
+     "note": "土間収納を人感に・本棚のスイッチを本棚の入口だけに",
+     "source": "",
+     "orig": "261215_安曇野の家_v13n_照明スイッチコンセント配線図.pdf",
+     "file": "img/elec_wiring/2026-12-15_v11_p.png",
+     "pages": [
+      "img/elec_wiring/2026-12-15_v11_p.png"
+     ],
+     "pdf": "img/elec_wiring/2026-12-15_v11.pdf",
+     "thumb": "img/elec_wiring/2026-12-15_v11_t.jpg",
      "type": "image"
     }
    ],
