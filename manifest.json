@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T15:37",
+ "updated": "2026-12-15T15:54",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2121,6 +2121,16 @@
      "orig": "工房_短手断面スタディ_v17_継ぎ手を召し合わせより上に.png",
      "file": "img/kobo_section/2026-12-15_v19.png",
      "thumb": "img/kobo_section/2026-12-15_v19_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 20,
+     "date": "2026-12-15",
+     "note": "丸太でつくる断面の型を工房の寸法で描き比べ（叉首・鋏・上屋下屋・丸太トラス・クラック・いまの案）。模式図・構造未検討",
+     "source": "",
+     "orig": "工房_短手断面_v20_丸太架構の型.png",
+     "file": "img/kobo_section/2026-12-15_v20.png",
+     "thumb": "img/kobo_section/2026-12-15_v20_t.jpg",
      "type": "image"
     }
    ],
