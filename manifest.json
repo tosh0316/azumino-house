@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T14:26",
+ "updated": "2026-12-15T14:34",
  "cats": [
   "外観",
   "内観（昼）",
@@ -3140,6 +3140,16 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v4.png",
      "thumb": "img/struct_wall_section/2026-12-15_v4_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-15",
+     "note": "引き出し線の角度をそろえた（60°・平行）。外側の層（もみ殻を含む）は上へ、室内側の層は下へ",
+     "source": "",
+     "orig": "261215_安曇野の家_外壁断面.png",
+     "file": "img/struct_wall_section/2026-12-15_v5.png",
+     "thumb": "img/struct_wall_section/2026-12-15_v5_t.jpg",
      "type": "image"
     }
    ],
