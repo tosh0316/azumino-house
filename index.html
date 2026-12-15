@@ -18,7 +18,7 @@
     <h1>安曇野の家<span class="sub">検討ボード</span></h1>
     <p class="voice">気になったところに、ひとことください。</p>
   </div>
-  <div class="side"><a class="v3d" href="viewer.html">3D で見る ↗</a><p class="upd mono" id="upd"></p></div>
+  <div class="side"><button class="inboxbtn" id="inboxbtn" type="button">最近のコメント<span class="n mono" id="inboxn"></span></button><a class="v3d" href="viewer.html">3D で見る ↗</a><p class="upd mono" id="upd"></p></div>
 </header>
 <nav class="tabs" id="tabs"></nav>
 <nav class="groups" id="groups"></nav>
@@ -33,6 +33,11 @@
     <button>送る</button>
   </form>
 </section>
+<aside class="inbox" id="inbox" hidden>
+  <div class="ibhead"><h2>最近のコメント</h2><button id="ibclose" aria-label="閉じる">×</button></div>
+  <div class="ibf" id="ibf"></div>
+  <ul class="iblist" id="iblist"></ul>
+</aside>
 <footer class="ft mono">cotomos · azumino house</footer>
 <div id="lb" class="lb" hidden>
   <img id="lbimg" alt="">

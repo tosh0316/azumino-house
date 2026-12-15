@@ -164,18 +164,82 @@ async function loadComments() {
   paintComments();
 }
 
+// ---- コメントのステータス（未対応・検討中・変更済み・却下）。「対応済」（前の印）は変更済みとして扱う
+const ST = ['未対応', '検討中', '変更済み', '却下'];
+const stOf = c => (c.status === '対応済' ? '変更済み' : (c.status || '未対応'));
+const stCls = s => ({ '未対応': 'open', '検討中': 'wip', '変更済み': 'done', '却下': 'no' }[s] || 'open');
+const stHtml = c => `<span class="st st-${stCls(stOf(c))}">${esc(stOf(c))}</span>`;
+
 function paintComments() {
   const saved = localStorage.getItem('azumino_name');
   $$('.thread').forEach(t => {
     const sid = t.dataset.slot; if (!sid) return;
     const cs = COMMENTS.filter(c => c.slot === sid && c.kind === 'comment');
-    t.innerHTML = cs.map(c => `<div class="c"><span class="who">${esc(c.name)}</span><span class="when mono">${mdt(c.ts)}${c.version ? ' · v' + esc(c.version) : ''}</span>${c.status ? `<span class="st">${esc(c.status)}</span>` : ''}<div>${esc(c.text)}</div></div>` +
+    t.innerHTML = cs.map(c => `<div class="c" id="c-${esc(c.id)}"><span class="who">${esc(c.name)}</span><span class="when mono">${mdt(c.ts)}${c.version ? ' · v' + esc(c.version) : ''}</span>${stHtml(c)}` +
+      (ENDPOINT ? `<select class="stsel" data-id="${esc(c.id)}" aria-label="ステータス">${ST.map(s => `<option${s === stOf(c) ? ' selected' : ''}>${s}</option>`).join('')}</select>` : '') +
+      `<div>${esc(c.text)}</div></div>` +
       COMMENTS.filter(r => r.kind === 'reply' && r.reply_to === c.id).map(r => `<div class="c reply"><span class="who">${esc(r.name)}</span><span class="when mono">${mdt(r.ts)}</span><div>${esc(r.text)}</div></div>`).join('')).join('');
     const n = t.closest('.talk')?.querySelector('summary .n'); if (n) n.textContent = cs.length ? ' ' + cs.length : '';
   });
+  $$('.stsel').forEach(s => s.onchange = () => setStatus(s.dataset.id, s.value));
   if (saved) $$('.cform input[name=name]').forEach(i => { if (!i.value) i.value = saved; });
   if (!ENDPOINT) $$('.cform').forEach(f => f.classList.add('off'));
+  paintInbox();
 }
+
+async function setStatus(id, status) {
+  const name = localStorage.getItem('azumino_name') || '';
+  try {
+    const r = await fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ kind: 'status', id, status, name }) });
+    const j = await r.json().catch(() => ({}));
+    if (!j.ok) throw new Error(j.error || 'ng');
+  } catch (err) { alert('ステータスを変えられませんでした（保存先の更新が済んでいないかもしれません）'); }
+  loadComments();
+}
+
+// ---- 最近のコメント（右から出る一覧）。押すとその図・パースへ移ってコメント欄を開く
+let IBF = '未対応';
+function slotLabel(sid) {
+  if (sid === 'general') return '全体';
+  const s = M.slots.find(x => x.id === sid); if (!s) return sid;
+  return `${s.tab} › ${s.view}${s.variant ? '（' + s.variant + '）' : ''}`;
+}
+function paintInbox() {
+  const cs = COMMENTS.filter(c => c.kind === 'comment').sort((a, b) => String(b.ts).localeCompare(String(a.ts)));
+  const open = cs.filter(c => ['未対応', '検討中'].includes(stOf(c))).length;
+  $('#inboxn').textContent = open ? ' ' + open : '';
+  const cnt = s => cs.filter(c => s === 'すべて' || stOf(c) === s).length;
+  $('#ibf').innerHTML = ['未対応', '検討中', '変更済み', '却下', 'すべて'].map(s => `<button data-f="${s}" class="${s === IBF ? 'on' : ''}">${s}<span class="mono"> ${cnt(s)}</span></button>`).join('');
+  $$('#ibf button').forEach(b => b.onclick = () => { IBF = b.dataset.f; paintInbox(); });
+  const list = cs.filter(c => IBF === 'すべて' || stOf(c) === IBF);
+  $('#iblist').innerHTML = list.length ? list.map(c => {
+    const rs = COMMENTS.filter(r => r.kind === 'reply' && r.reply_to === c.id);
+    return `<li data-slot="${esc(c.slot)}" data-id="${esc(c.id)}">${stHtml(c)}<span class="when mono">${mdt(c.ts)}</span><span class="who">${esc(c.name)}</span>
+      <div class="tgt">${esc(slotLabel(c.slot))}${c.version ? ' <span class="mono">v' + esc(c.version) + '</span>' : ''}</div><div class="tx">${esc(c.text)}</div>
+      ${rs.map(r => `<div class="rp">↳ ${esc(r.name)}: ${esc(r.text)}</div>`).join('')}</li>`;
+  }).join('') : '<li class="empty">ありません</li>';
+  $$('#iblist li[data-slot]').forEach(li => li.onclick = () => goTo(li.dataset.slot, li.dataset.id));
+}
+function goTo(slotId, cid) {
+  $('#inbox').hidden = true;                       // 一覧は閉じる（右の列が隠れないように）。もう一度ボタンで開ける
+  const s = M.slots.find(x => x.id === slotId);
+  if (s) history.replaceState(null, '', '#' + encodeURIComponent(s.id));
+  const after = () => {
+    let el = null;
+    if (!s) el = $('#general');
+    else el = isDoc(s.tab) ? $(`.file[data-slot="${CSS.escape(s.id)}"]`) : $(`.view[data-key="${CSS.escape(`${s.tab}|${s.group}|${s.view}`)}"]`);
+    if (s && el && !isDoc(s.tab) && el._pick) el._pick(s.id);
+    const t = el && $('.talk', el); if (t) t.open = true;
+    const c = document.getElementById('c-' + cid);
+    $$('.c.hl').forEach(x => x.classList.remove('hl'));
+    if (c) { c.classList.add('hl'); c.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+    else if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+  if (s && TAB !== s.tab) { show(s.tab); setTimeout(after, 350); }
+  else after();
+}
+$('#inboxbtn').onclick = () => { $('#inbox').hidden = !$('#inbox').hidden; paintInbox(); };
+$('#ibclose').onclick = () => ($('#inbox').hidden = true);
 
 async function send(e) {
   e.preventDefault();

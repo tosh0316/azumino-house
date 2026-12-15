@@ -5,7 +5,7 @@
   uv run --no-project python publish.py list                  # 枠（slot）と最新の版
   uv run --no-project python publish.py comments [--all]      # 奥さんのコメント（未対応のみ／全部）
   uv run --no-project python publish.py reply <comment_id> "<返信>"   # Claude からの返信（ページに出る）
-  uv run --no-project python publish.py resolve <comment_id> [--status 対応済]
+  uv run --no-project python publish.py resolve <comment_id> [--status 変更済み|検討中|却下|未対応|非表示]   # 既定 変更済み
 slot は「同じ画角・同じ時間帯／季節・同じ図面」の枠。新しい版を add すると、その枠の最新になり、古い版は履歴に残る。
 ページの並び: タブ（--tab）→ まとまり（--group: 外観・LDK・吹抜・小さがり…／平面図・照明・電気…）→ 画角（--view）→ 切り替え（--variant: 昼・夜・季節）。
 同じ画角の昼と夜は view を同じにして variant を変える（別の slot）。既存の並びは tools/organize.py と manifest.json の groups を参照。
@@ -144,9 +144,10 @@ def comments(all_=False):
     for r in rows:
         if r.get('kind') != 'comment':
             continue
-        if not all_ and (r.get('status') or r['id'] in replied):
+        st = '変更済み' if r.get('status') == '対応済' else (r.get('status') or '未対応')
+        if st == '非表示' or (not all_ and st not in ('未対応', '検討中')):
             continue
-        print(f"[{r['id']}] {r['ts'][:16]} {r.get('name') or ''} → {title.get(r['slot'], r['slot'])}（{r['slot']} v{r.get('version', '')}）\n    {r['text']}")
+        print(f"[{r['id']}] 【{st}】 {r['ts'][:16]} {r.get('name') or ''} → {title.get(r['slot'], r['slot'])}（{r['slot']} v{r.get('version', '')}）\n    {r['text']}")
         for x in rows:
             if x.get('kind') == 'reply' and x.get('reply_to') == r['id']:
                 print(f"    ↳ {x.get('name')}: {x['text']}")
@@ -170,7 +171,7 @@ def main():
     sp.add_parser('pages')
     p = sp.add_parser('comments'); p.add_argument('--all', action='store_true')
     p = sp.add_parser('reply'); p.add_argument('id'); p.add_argument('text'); p.add_argument('--name', default='Claude')
-    p = sp.add_parser('resolve'); p.add_argument('id'); p.add_argument('--status', default='対応済')
+    p = sp.add_parser('resolve'); p.add_argument('id'); p.add_argument('--status', default='変更済み')
     a = ap.parse_args()
     if a.cmd == 'add':
         add(a)
