@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T15:33",
+ "updated": "2026-12-15T15:37",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2111,6 +2111,16 @@
      "orig": "工房_短手断面スタディ_v16_延長と束で垂直トップライト.png",
      "file": "img/kobo_section/2026-12-15_v18.png",
      "thumb": "img/kobo_section/2026-12-15_v18_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 19,
+     "date": "2026-12-15",
+     "note": "v17 継ぎ手を召し合わせ点より上に（東の軒を詰める）",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v17_継ぎ手を召し合わせより上に.png",
+     "file": "img/kobo_section/2026-12-15_v19.png",
+     "thumb": "img/kobo_section/2026-12-15_v19_t.jpg",
      "type": "image"
     }
    ],
