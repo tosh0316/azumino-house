@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T11:29",
+ "updated": "2026-12-15T11:38",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2842,6 +2842,16 @@
      "file": "img/struct_walls/2026-12-15_v4.png",
      "thumb": "img/struct_walls/2026-12-15_v4_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-15",
+     "note": "第 5 版: 外周の壁は内側に構造用合板（2.5）、内壁の耐力壁は合板両面（5.0）。筋かいは 2 階の見える所の鋼製ブレース 3 区画と、2 階東の外壁 2 区画（合板＋片筋かい）だけ。全部 OK",
+     "source": "",
+     "orig": "261215_安曇野の家_v5_耐力壁配置図.png",
+     "file": "img/struct_walls/2026-12-15_v5.png",
+     "thumb": "img/struct_walls/2026-12-15_v5_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2893,6 +2903,16 @@
      "orig": "261215_安曇野の家_v4_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v4.png",
      "thumb": "img/struct_calc/2026-12-15_v4_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-15",
+     "note": "第 5 版（同上）",
+     "source": "",
+     "orig": "261215_安曇野の家_v5_壁量計算表.png",
+     "file": "img/struct_calc/2026-12-15_v5.png",
+     "thumb": "img/struct_calc/2026-12-15_v5_t.jpg",
      "type": "image"
     }
    ],
