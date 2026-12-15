@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T11:58",
+ "updated": "2026-12-15T12:45",
  "cats": [
   "外観",
   "内観（昼）",
@@ -3005,7 +3005,7 @@
   },
   {
    "id": "plan_struct",
-   "title": "平面図（耐力壁入り・設計用）",
+   "title": "平面図（設計用・正本 12/15）",
    "cat": "平面図",
    "order": 2,
    "versions": [
@@ -3018,11 +3018,84 @@
      "file": "img/plan_struct/2026-12-15_v1.png",
      "thumb": "img/plan_struct/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "耐力壁の記号を外した（耐力壁・軸組は構造図へ）。2 階 W20・W18 の移動は反映",
+     "source": "",
+     "orig": "v13p_平面図_高解像度.png",
+     "file": "img/plan_struct/2026-12-15_v2.png",
+     "thumb": "img/plan_struct/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
    "group": "平面図",
-   "view": "平面図（耐力壁入り・設計用）"
+   "view": "平面図（設計用・正本 12/15）"
+  },
+  {
+   "id": "struct_frame_ext",
+   "title": "軸組図（外周）",
+   "cat": "構造",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "初版: 外周 6 通りの軸組（土台・胴差・桁・屋根なり・柱・開口）と耐力壁（合板＝網掛け、筋かい＝斜線）。高さは 3D モデルから・胴差 240 は仮",
+     "source": "",
+     "orig": "261215_安曇野の家_軸組図_外周.png",
+     "file": "img/struct_frame_ext/2026-12-15_v1.png",
+     "thumb": "img/struct_frame_ext/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "構造",
+   "view": "軸組図（外周）"
+  },
+  {
+   "id": "struct_frame_int",
+   "title": "軸組図（内部）",
+   "cat": "構造",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "初版: 耐力壁のある内部 5 通り（y=7735・Y5・X6・X9・X11）。2 階の鋼製ブレースは柱と頭つなぎの枠で",
+     "source": "",
+     "orig": "261215_安曇野の家_軸組図_内部.png",
+     "file": "img/struct_frame_int/2026-12-15_v1.png",
+     "thumb": "img/struct_frame_int/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "構造",
+   "view": "軸組図（内部）"
+  },
+  {
+   "id": "struct_wall_section",
+   "title": "外壁の断面",
+   "cat": "構造",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "初版: 室内側の構造用合板＋配線層 30（本人案 15 から提案）＋木ずり＋土壁、外はもみ殻 120＋付加 60（縦下地）・不織布・杉荒板・透湿防水シート・通気・目板張り。補充口は軒天",
+     "source": "",
+     "orig": "261215_安曇野の家_外壁断面.png",
+     "file": "img/struct_wall_section/2026-12-15_v1.png",
+     "thumb": "img/struct_wall_section/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "図面",
+   "group": "構造",
+   "view": "外壁の断面"
   }
  ],
  "tabs": [
