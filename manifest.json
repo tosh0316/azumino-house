@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T12:45",
+ "updated": "2026-12-15T14:09",
  "cats": [
   "外観",
   "内観（昼）",
@@ -3049,6 +3049,16 @@
      "file": "img/struct_frame_ext/2026-12-15_v1.png",
      "thumb": "img/struct_frame_ext/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "筋かいを実寸（45×90＝幅 90 の細線）・鋼製ブレースは細線 1 本、色をなくす",
+     "source": "",
+     "orig": "261215_安曇野の家_軸組図_外周.png",
+     "file": "img/struct_frame_ext/2026-12-15_v2.png",
+     "thumb": "img/struct_frame_ext/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -3070,6 +3080,16 @@
      "file": "img/struct_frame_int/2026-12-15_v1.png",
      "thumb": "img/struct_frame_int/2026-12-15_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "同上",
+     "source": "",
+     "orig": "261215_安曇野の家_軸組図_内部.png",
+     "file": "img/struct_frame_int/2026-12-15_v2.png",
+     "thumb": "img/struct_frame_int/2026-12-15_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -3090,6 +3110,16 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v1.png",
      "thumb": "img/struct_wall_section/2026-12-15_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-15",
+     "note": "文章をやめて図と寸法だけ・白黒に（平断面詳細 1/5・縦断面 1/25）",
+     "source": "",
+     "orig": "261215_安曇野の家_外壁断面.png",
+     "file": "img/struct_wall_section/2026-12-15_v2.png",
+     "thumb": "img/struct_wall_section/2026-12-15_v2_t.jpg",
      "type": "image"
     }
    ],
