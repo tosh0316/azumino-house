@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T16:13",
+ "updated": "2026-12-15T16:36",
  "cats": [
   "外観",
   "内観（昼）",
@@ -3636,6 +3636,174 @@
    "group": "工房の断面スタディ",
    "view": "工房 3D・妻面（X7 側から、左＝西）",
    "variant": "-"
+  },
+  {
+   "id": "kobo_vb_calc",
+   "title": "斜め方杖・立体の構造計算",
+   "cat": "工房の断面スタディ",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 立体の構造計算（簡易）",
+     "source": "",
+     "orig": "斜め方杖_v1_立体の構造計算.png",
+     "file": "img/kobo_vb_calc/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_calc/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・立体の構造計算"
+  },
+  {
+   "id": "kobo_vb_frame",
+   "title": "斜め方杖・架構（北西から）",
+   "cat": "工房の断面スタディ",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 屋根を外した架構",
+     "source": "",
+     "orig": "工房_斜め方杖_02_架構_北西から（屋根を外して）.png",
+     "file": "img/kobo_vb_frame/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_frame/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・架構（北西から）"
+  },
+  {
+   "id": "kobo_vb_int",
+   "title": "斜め方杖・内観（北から長手）",
+   "cat": "工房の断面スタディ",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 架構だけ（壁なし）",
+     "source": "",
+     "orig": "工房_斜め方杖_04_内観_北（X1）から長手を見る.png",
+     "file": "img/kobo_vb_int/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_int/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・内観（北から長手）"
+  },
+  {
+   "id": "kobo_vb_int_e",
+   "title": "斜め方杖・内観（東の方杖）",
+   "cat": "工房の断面スタディ",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 架構だけ（壁なし）",
+     "source": "",
+     "orig": "工房_斜め方杖_05_内観_東の方杖を見る.png",
+     "file": "img/kobo_vb_int_e/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_int_e/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・内観（東の方杖）"
+  },
+  {
+   "id": "kobo_vb_j_col",
+   "title": "斜め方杖・接合（柱の足元）",
+   "cat": "工房の断面スタディ",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 半割の丸い側を柱なりに削る・柱に座彫り",
+     "source": "",
+     "orig": "工房_斜め方杖_08_接合_東の柱の足元（X4）.png",
+     "file": "img/kobo_vb_j_col/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_j_col/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・接合（柱の足元）"
+  },
+  {
+   "id": "kobo_vb_j_raf",
+   "title": "斜め方杖・接合（登り梁）",
+   "cat": "工房の断面スタディ",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 半割の平らな側を登り梁の座彫りへ",
+     "source": "",
+     "orig": "工房_斜め方杖_09_接合_東の登り梁に掛かるところ（X4）.png",
+     "file": "img/kobo_vb_j_raf/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_j_raf/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・接合（登り梁）"
+  },
+  {
+   "id": "kobo_vb_j_x",
+   "title": "斜め方杖・接合（交差）",
+   "cat": "工房の断面スタディ",
+   "order": 9,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 交差はボルト 1 本",
+     "source": "",
+     "orig": "工房_斜め方杖_10_接合_東の方杖の交差（X3-X4）.png",
+     "file": "img/kobo_vb_j_x/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_j_x/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・接合（交差）"
+  },
+  {
+   "id": "kobo_vb_j_ridge",
+   "title": "斜め方杖・接合（棟）",
+   "cat": "工房の断面スタディ",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "斜め方杖 v1（y1 の断面・丸太のまま・半割を隣の通りの登り梁へ） 棟は丸太どうしを東の登り梁側で削って召し合わせ",
+     "source": "",
+     "orig": "工房_斜め方杖_11_接合_棟の召し合わせ（X4）.png",
+     "file": "img/kobo_vb_j_ridge/2026-12-15_v1.png",
+     "thumb": "img/kobo_vb_j_ridge/2026-12-15_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・接合（棟）"
   }
  ],
  "tabs": [
