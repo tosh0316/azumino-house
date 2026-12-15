@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T15:54",
+ "updated": "2026-12-15T16:13",
  "cats": [
   "外観",
   "内観（昼）",
@@ -2131,6 +2131,16 @@
      "orig": "工房_短手断面_v20_丸太架構の型.png",
      "file": "img/kobo_section/2026-12-15_v20.png",
      "thumb": "img/kobo_section/2026-12-15_v20_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 21,
+     "date": "2026-12-15",
+     "note": "v18: y1 から西の柱を外へ倒し（10〜24°）、軒 250、方杖の位置を最適化。方杖の足を下げる（FL+600）と y1 並みに戻る",
+     "source": "",
+     "orig": "工房_短手断面スタディ_v18_西の柱を外へ倒し方杖を最適化.png",
+     "file": "img/kobo_section/2026-12-15_v21.png",
+     "thumb": "img/kobo_section/2026-12-15_v21_t.jpg",
      "type": "image"
     }
    ],
