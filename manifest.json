@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-15T22:52",
+ "updated": "2026-12-15T22:55",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1710,6 +1710,20 @@
      "pdf": "img/app_light/2026-12-15_v3.pdf",
      "thumb": "img/app_light/2026-12-15_v3_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "W14 を FIX に（LDK の換気は 2.45㎡ で適合）",
+     "source": "",
+     "orig": "申請_採光・換気計算書.pdf",
+     "file": "img/app_light/2026-12-15_v4_p.png",
+     "pages": [
+      "img/app_light/2026-12-15_v4_p.png"
+     ],
+     "pdf": "img/app_light/2026-12-15_v4.pdf",
+     "thumb": "img/app_light/2026-12-15_v4_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2698,6 +2712,20 @@
      "pdf": "img/app_plan/2026-12-15_v9.pdf",
      "thumb": "img/app_plan/2026-12-15_v9_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 10,
+     "date": "2026-12-15",
+     "note": "キッチンの W14 を 1,235 に、カウンターに立ち上がり（天板＋100）",
+     "source": "",
+     "orig": "申請_平面図.pdf",
+     "file": "img/app_plan/2026-12-15_v10_p.png",
+     "pages": [
+      "img/app_plan/2026-12-15_v10_p.png"
+     ],
+     "pdf": "img/app_plan/2026-12-15_v10.pdf",
+     "thumb": "img/app_plan/2026-12-15_v10_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2750,6 +2778,20 @@
      ],
      "pdf": "img/app_elev/2026-12-15_v3.pdf",
      "thumb": "img/app_elev/2026-12-15_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "W14 を 1,235 に",
+     "source": "",
+     "orig": "申請_立面図.pdf",
+     "file": "img/app_elev/2026-12-15_v4_p.png",
+     "pages": [
+      "img/app_elev/2026-12-15_v4_p.png"
+     ],
+     "pdf": "img/app_elev/2026-12-15_v4.pdf",
+     "thumb": "img/app_elev/2026-12-15_v4_t.jpg",
      "type": "image"
     }
    ],
@@ -2872,6 +2914,33 @@
      "pdf": "img/tenkai/2026-12-15_v4.pdf",
      "thumb": "img/tenkai/2026-12-15_v4_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-15",
+     "note": "キッチンの W14・カウンターの立ち上がり",
+     "source": "",
+     "orig": "展開図.pdf",
+     "file": "img/tenkai/2026-12-15_v5_p.png",
+     "pages": [
+      "img/tenkai/2026-12-15_v5_p.png",
+      "img/tenkai/2026-12-15_v5_p2.png",
+      "img/tenkai/2026-12-15_v5_p3.png",
+      "img/tenkai/2026-12-15_v5_p4.png",
+      "img/tenkai/2026-12-15_v5_p5.png",
+      "img/tenkai/2026-12-15_v5_p6.png",
+      "img/tenkai/2026-12-15_v5_p7.png",
+      "img/tenkai/2026-12-15_v5_p8.png",
+      "img/tenkai/2026-12-15_v5_p9.png",
+      "img/tenkai/2026-12-15_v5_p10.png",
+      "img/tenkai/2026-12-15_v5_p11.png",
+      "img/tenkai/2026-12-15_v5_p12.png",
+      "img/tenkai/2026-12-15_v5_p13.png",
+      "img/tenkai/2026-12-15_v5_p14.png"
+     ],
+     "pdf": "img/tenkai/2026-12-15_v5.pdf",
+     "thumb": "img/tenkai/2026-12-15_v5_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "図面",
@@ -2925,6 +2994,22 @@
      ],
      "pdf": "img/app_fittings/2026-12-15_v3.pdf",
      "thumb": "img/app_fittings/2026-12-15_v3_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "W14 を TW FIX 11905（1,235×570）に",
+     "source": "",
+     "orig": "申請_建具表.pdf",
+     "file": "img/app_fittings/2026-12-15_v4_p.png",
+     "pages": [
+      "img/app_fittings/2026-12-15_v4_p.png",
+      "img/app_fittings/2026-12-15_v4_p2.png",
+      "img/app_fittings/2026-12-15_v4_p3.png"
+     ],
+     "pdf": "img/app_fittings/2026-12-15_v4.pdf",
+     "thumb": "img/app_fittings/2026-12-15_v4_t.jpg",
      "type": "image"
     }
    ],
