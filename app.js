@@ -133,7 +133,7 @@ function media(s, v) {
 function viewHtml(V) {
   const s = V.slots[V.slots.length > 1 && V.slots.some(x => x.variant === '夜') && TAB === 'パース' ? 0 : 0];
   return `<article class="view" data-key="${esc(V.key)}">
-    <div class="m"></div>
+    <div class="m"></div><div class="pgs"></div>
     <div class="row1"><h3>${esc(V.view)}</h3>${V.slots.length > 1 ? `<div class="vars">${V.slots.map(x => `<button data-slot="${esc(x.id)}">${esc(x.variant || x.title)}</button>`).join('')}</div>` : ''}</div>
     <div class="meta mono"></div><p class="note"></p><div class="links"></div><div class="hist"></div>
     <details class="talk"><summary>ひとこと<span class="n"></span></summary><div class="thread"></div>
@@ -150,6 +150,7 @@ function wire(el) {
     $('.meta', el).innerHTML = `v${v.v} · ${v.date}${v === latest ? (s.versions.length > 1 ? ' · <span class="latest">最新</span>' : '') : ' · 以前の版'} ${dvHtml(v)}${v.when ? ' · ' + esc(v.when) : ''}`;
     $('.note', el).textContent = v.note || '';
     $('.links', el).innerHTML = v.pdf ? `<a class="mono" href="${esc(v.pdf)}" target="_blank" rel="noopener">PDF ↗</a>` : '';
+    $('.pgs', el).innerHTML = (v.pages && v.pages.length > 1) ? v.pages.map((pp, i) => `<img class="pg pic" loading="lazy" src="${esc(pp)}" data-full="${esc(pp)}" alt="${i + 1} ページ" title="${i + 1} ページ">`).join('') : '';   // PDF は全ページの見本
     $$('.hist figure', el).forEach(f => f.classList.toggle('on', +f.dataset.v === v.v));
     const f = $('.cform', el); f.dataset.slot = s.id; f.dataset.v = v.v;
     $('.thread', el).dataset.slot = s.id;

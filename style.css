@@ -228,3 +228,5 @@ body.hide-stale .view.stale { display: none; }
 .allimgs > summary { cursor: pointer; font-size: 14px; color: #444; }
 .allimgs > summary .mono { font-size: 11px; color: #999; margin-left: 6px; }
 .kv .kwhen { font-size: 11px; color: #5a6b80; }
+.view .pgs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.view .pgs img.pg { width: 92px; height: 65px; object-fit: cover; object-position: top; border: 1px solid #ddd; cursor: zoom-in; }

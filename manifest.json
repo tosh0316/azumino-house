@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-16T23:02",
+ "updated": "2026-12-16T23:56",
  "cats": [
   "外観",
   "内観（昼）",
@@ -6439,77 +6439,49 @@
    "variant": "夜"
   },
   {
-   "id": "cfd_cool_v26",
-   "title": "1階エアコン2案×2階2案の冷房 CFD（夏 7/24 14時）",
+   "id": "cfd_cooling",
+   "title": "冷房 CFD（エアコンの位置）",
    "cat": "冷房（エアコンの位置）",
    "order": 999,
    "versions": [
     {
      "v": 1,
      "date": "2026-12-16",
-     "note": "1F A＝下がり壁→東／B＝玄関とWICの間の壁→南、2F C2＝子ども部屋の西の壁→東／C5＝Y6の壁の北面→北。色＝温度（26℃が白）・矢印＝気流",
+     "note": "最初の比較: 1F A（下がり壁→東）・B（北の壁→南）× 2F C2（子ども部屋の西の壁→東）・C5（Y6 の壁の北面→北）の 4 ケース。図と比較表",
      "source": "",
-     "orig": "cooling_v26_compare.png",
-     "file": "img/cfd_cool_v26/2026-12-16_v1.png",
-     "thumb": "img/cfd_cool_v26/2026-12-16_v1_t.jpg",
+     "orig": "冷房CFD_最初の比較_v26.pdf",
+     "file": "img/cfd_cooling/2026-12-16_v1_p.png",
+     "pages": [
+      "img/cfd_cooling/2026-12-16_v1_p.png",
+      "img/cfd_cooling/2026-12-16_v1_p2.png"
+     ],
+     "pdf": "img/cfd_cooling/2026-12-16_v1.pdf",
+     "thumb": "img/cfd_cooling/2026-12-16_v1_t.jpg",
      "type": "image",
      "design": "a021f479"
-    }
-   ],
-   "tab": "解析",
-   "group": "冷房（エアコンの位置）",
-   "view": "1階エアコン2案×2階2案の冷房 CFD（夏 7/24 14時）"
-  },
-  {
-   "id": "cfd_cool_v26_table",
-   "title": "冷房 CFD の比較表（場所ごとの温度・風速）",
-   "cat": "冷房（エアコンの位置）",
-   "order": 999,
-   "versions": [
+    },
     {
-     "v": 1,
+     "v": 2,
      "date": "2026-12-16",
-     "note": "居る高さの平均温度・上位5%の暑さ・風速（座っている人は0.25m/s以下が目安）、エアコンの吸込み温度と取っている熱",
-     "source": "",
-     "orig": "cooling_v26_table.png",
-     "file": "img/cfd_cool_v26_table/2026-12-16_v1.png",
-     "thumb": "img/cfd_cool_v26_table/2026-12-16_v1_t.jpg",
-     "type": "image",
-     "design": "a021f479"
-    }
-   ],
-   "tab": "解析",
-   "group": "冷房（エアコンの位置）",
-   "view": "冷房 CFD の比較表（場所ごとの温度・風速）"
-  },
-  {
-   "id": "cfd_cool_v27_report",
-   "title": "冷房 CFD レポート（1階 A・B × 2階 Y6 の下がり壁）",
-   "cat": "冷房（エアコンの位置）",
-   "order": 999,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-16",
-     "note": "2F は Y6 の下がり壁（X5〜X6・X6Y6 に柱）から南向き。1F A（下がり壁→東）と B（北の壁→南）をルーバー水平で比較。場所ごとの温度と風の判定、要点",
+     "note": "レポート: 2F は Y6 の下がり壁（X5〜X6・X6Y6 に柱）から南向き、1F A・B（ルーバー水平）を比較。結論・場所ごとの早見表・案ごとの図（◎△×を書き込み）・前提",
      "source": "",
      "orig": "冷房CFDレポート_v27.pdf",
-     "file": "img/cfd_cool_v27_report/2026-12-16_v1_p.png",
+     "file": "img/cfd_cooling/2026-12-16_v2_p.png",
      "pages": [
-      "img/cfd_cool_v27_report/2026-12-16_v1_p.png",
-      "img/cfd_cool_v27_report/2026-12-16_v1_p2.png",
-      "img/cfd_cool_v27_report/2026-12-16_v1_p3.png",
-      "img/cfd_cool_v27_report/2026-12-16_v1_p4.png"
+      "img/cfd_cooling/2026-12-16_v2_p.png",
+      "img/cfd_cooling/2026-12-16_v2_p2.png",
+      "img/cfd_cooling/2026-12-16_v2_p3.png",
+      "img/cfd_cooling/2026-12-16_v2_p4.png"
      ],
-     "pdf": "img/cfd_cool_v27_report/2026-12-16_v1.pdf",
-     "thumb": "img/cfd_cool_v27_report/2026-12-16_v1_t.jpg",
+     "pdf": "img/cfd_cooling/2026-12-16_v2.pdf",
+     "thumb": "img/cfd_cooling/2026-12-16_v2_t.jpg",
      "type": "image",
      "design": "a021f479"
     }
    ],
    "tab": "解析",
    "group": "冷房（エアコンの位置）",
-   "view": "冷房 CFD レポート（1階 A・B × 2階 Y6 の下がり壁）"
+   "view": "冷房 CFD（エアコンの位置）"
   }
  ],
  "tabs": [
