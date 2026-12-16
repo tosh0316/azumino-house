@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-16T23:56",
+ "updated": "2026-12-17T00:11",
  "cats": [
   "外観",
   "内観（昼）",
@@ -1953,236 +1953,6 @@
    "group": "各種計算・表",
    "view": "採光・換気計算書",
    "variant": ""
-  },
-  {
-   "id": "cfd_0_plan",
-   "title": "体感温度 冬6時 2回焚き＋障子＋地中給気（平面）",
-   "cat": "温熱",
-   "order": 65,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_冬6時_2回焚き＋障子＋地中給気_平面.png",
-     "file": "img/cfd_0_plan/2026-12-12_v1.png",
-     "thumb": "img/cfd_0_plan/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "平面",
-   "variant": "冬 6時"
-  },
-  {
-   "id": "cfd_0_sec",
-   "title": "体感温度 冬6時 2回焚き＋障子＋地中給気（断面）",
-   "cat": "温熱",
-   "order": 66,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_冬6時_2回焚き＋障子＋地中給気_断面.png",
-     "file": "img/cfd_0_sec/2026-12-12_v1.png",
-     "thumb": "img/cfd_0_sec/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "断面",
-   "variant": "冬 6時"
-  },
-  {
-   "id": "cfd_1_plan",
-   "title": "体感温度 冬8時 2回焚き＋障子＋地中給気（平面）",
-   "cat": "温熱",
-   "order": 67,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_冬8時_2回焚き＋障子＋地中給気_平面.png",
-     "file": "img/cfd_1_plan/2026-12-12_v1.png",
-     "thumb": "img/cfd_1_plan/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "平面",
-   "variant": "冬 8時"
-  },
-  {
-   "id": "cfd_1_sec",
-   "title": "体感温度 冬8時 2回焚き＋障子＋地中給気（断面）",
-   "cat": "温熱",
-   "order": 68,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_冬8時_2回焚き＋障子＋地中給気_断面.png",
-     "file": "img/cfd_1_sec/2026-12-12_v1.png",
-     "thumb": "img/cfd_1_sec/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "断面",
-   "variant": "冬 8時"
-  },
-  {
-   "id": "cfd_2_plan",
-   "title": "体感温度 冬18時 朝晩2回焚き（平面）",
-   "cat": "温熱",
-   "order": 69,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_冬18時_朝晩2回焚き_平面.png",
-     "file": "img/cfd_2_plan/2026-12-12_v1.png",
-     "thumb": "img/cfd_2_plan/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "平面",
-   "variant": "冬 18時"
-  },
-  {
-   "id": "cfd_2_sec",
-   "title": "体感温度 冬18時 朝晩2回焚き（断面）",
-   "cat": "温熱",
-   "order": 70,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_冬18時_朝晩2回焚き_断面.png",
-     "file": "img/cfd_2_sec/2026-12-12_v1.png",
-     "thumb": "img/cfd_2_sec/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "断面",
-   "variant": "冬 18時"
-  },
-  {
-   "id": "cfd_3_plan",
-   "title": "体感温度 夏 冷房①③（平面）",
-   "cat": "温熱",
-   "order": 71,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_夏_冷房①③_平面.png",
-     "file": "img/cfd_3_plan/2026-12-12_v1.png",
-     "thumb": "img/cfd_3_plan/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "平面",
-   "variant": "夏"
-  },
-  {
-   "id": "cfd_3_sec",
-   "title": "体感温度 夏 冷房①③（断面）",
-   "cat": "温熱",
-   "order": 72,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_夏_冷房①③_断面.png",
-     "file": "img/cfd_3_sec/2026-12-12_v1.png",
-     "thumb": "img/cfd_3_sec/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "断面",
-   "variant": "夏"
-  },
-  {
-   "id": "cfd_4_plan",
-   "title": "体感温度 中間期 窓開け（平面）",
-   "cat": "温熱",
-   "order": 73,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_中間期_窓開け_平面.png",
-     "file": "img/cfd_4_plan/2026-12-12_v1.png",
-     "thumb": "img/cfd_4_plan/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "平面",
-   "variant": "中間期"
-  },
-  {
-   "id": "cfd_4_sec",
-   "title": "体感温度 中間期 窓開け（断面）",
-   "cat": "温熱",
-   "order": 74,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24",
-     "source": "seed",
-     "orig": "261212_安曇野の家_v24_体感温度CFD_中間期_窓開け_断面.png",
-     "file": "img/cfd_4_sec/2026-12-12_v1.png",
-     "thumb": "img/cfd_4_sec/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "断面",
-   "variant": "中間期"
   },
   {
    "id": "kobo_section",
@@ -6482,6 +6252,42 @@
    "tab": "解析",
    "group": "冷房（エアコンの位置）",
    "view": "冷房 CFD（エアコンの位置）"
+  },
+  {
+   "id": "cfd_comfort",
+   "title": "体感温度 CFD（冬・夏・中間期）",
+   "cat": "体感温度（CFD）",
+   "order": 65,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24（もみ殻断熱・版築の蓄熱壁・エアコン③）。冬 6時・8時・18時（朝晩 2 回焚きなど）・夏 14時（冷房）・中間期 14時（窓開け）の平面と断面",
+     "source": "",
+     "orig": "体感温度CFD_v24_まとめ.pdf",
+     "file": "img/cfd_comfort/2026-12-12_v1_p.png",
+     "pages": [
+      "img/cfd_comfort/2026-12-12_v1_p.png",
+      "img/cfd_comfort/2026-12-12_v1_p2.png",
+      "img/cfd_comfort/2026-12-12_v1_p3.png",
+      "img/cfd_comfort/2026-12-12_v1_p4.png",
+      "img/cfd_comfort/2026-12-12_v1_p5.png",
+      "img/cfd_comfort/2026-12-12_v1_p6.png",
+      "img/cfd_comfort/2026-12-12_v1_p7.png",
+      "img/cfd_comfort/2026-12-12_v1_p8.png",
+      "img/cfd_comfort/2026-12-12_v1_p9.png",
+      "img/cfd_comfort/2026-12-12_v1_p10.png",
+      "img/cfd_comfort/2026-12-12_v1_p11.png"
+     ],
+     "pdf": "img/cfd_comfort/2026-12-12_v1.pdf",
+     "thumb": "img/cfd_comfort/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc"
+    }
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "体感温度 CFD（冬・夏・中間期）"
   }
  ],
  "tabs": [
