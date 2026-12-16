@@ -28,7 +28,8 @@
      "orig": "261212_安曇野の家_v13cスタディ_林_外観_南西から.png",
      "file": "img/ext_sw_day/2026-12-12_v1.png",
      "thumb": "img/ext_sw_day/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -38,7 +39,8 @@
      "orig": "261212_安曇野の家_v13c林_E1_外観_南西から.png",
      "file": "img/ext_sw_day/2026-12-12_v2.png",
      "thumb": "img/ext_sw_day/2026-12-12_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -60,7 +62,8 @@
      "orig": "261212_安曇野の家_v13c林_E3_外観_南西の足元とデッキ（近景）.png",
      "file": "img/ext_sw_deck_day/2026-12-12_v1.png",
      "thumb": "img/ext_sw_deck_day/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -82,7 +85,8 @@
      "orig": "261212_安曇野の家_v13c林_E2_外観_北西から北面.png",
      "file": "img/ext_nw_day/2026-12-12_v1.png",
      "thumb": "img/ext_nw_day/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -104,7 +108,8 @@
      "orig": "261212_安曇野の家_v13c林_E4_外観_北から玄関ポーチ.png",
      "file": "img/ext_n_porch_day/2026-12-12_v1.png",
      "thumb": "img/ext_n_porch_day/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -126,7 +131,8 @@
      "orig": "261212_安曇野の家_v13c照明_N5_夜_北から玄関ポーチ.png",
      "file": "img/ext_nw_porch_night/2026-12-12_v1.png",
      "thumb": "img/ext_nw_porch_night/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -136,7 +142,8 @@
      "orig": "X1_夜_北西から玄関ポーチ.png",
      "file": "img/ext_nw_porch_night/2026-12-13_v2.png",
      "thumb": "img/ext_nw_porch_night/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -146,7 +153,8 @@
      "orig": "X1_夜_北西から玄関ポーチ.png",
      "file": "img/ext_nw_porch_night/2026-12-13_v3.png",
      "thumb": "img/ext_nw_porch_night/2026-12-13_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -168,7 +176,8 @@
      "orig": "X2_夜_南西から.png",
      "file": "img/ext_sw_night/2026-12-13_v1.png",
      "thumb": "img/ext_sw_night/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -178,7 +187,8 @@
      "orig": "X2_夜_南西から.png",
      "file": "img/ext_sw_night/2026-12-13_v2.png",
      "thumb": "img/ext_sw_night/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -188,7 +198,8 @@
      "orig": "X2_夜_南西から.png",
      "file": "img/ext_sw_night/2026-12-13_v3.png",
      "thumb": "img/ext_sw_night/2026-12-13_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -210,7 +221,8 @@
      "orig": "D1_玄関を入ってすぐ.png",
      "file": "img/day_D1/2026-12-13_v1.png",
      "thumb": "img/day_D1/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -232,7 +244,8 @@
      "orig": "D2_玄関からLDKに入って南南東.png",
      "file": "img/day_D2/2026-12-13_v1.png",
      "thumb": "img/day_D2/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -254,7 +267,8 @@
      "orig": "D3_ダイニングの東から北の棚とキャットウォーク.png",
      "file": "img/day_D3/2026-12-13_v1.png",
      "thumb": "img/day_D3/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -276,7 +290,8 @@
      "orig": "D4_1F西側から吹抜の上を見上げる.png",
      "file": "img/day_D4/2026-12-13_v1.png",
      "thumb": "img/day_D4/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -298,7 +313,8 @@
      "orig": "D5_暖炉の前から北西（キッチン・キャットウォーク）.png",
      "file": "img/day_D5/2026-12-13_v1.png",
      "thumb": "img/day_D5/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -320,7 +336,8 @@
      "orig": "D6_小さがりに座って北を見る.png",
      "file": "img/day_D6/2026-12-13_v1.png",
      "thumb": "img/day_D6/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -342,7 +359,8 @@
      "orig": "D7_2Fフリースペースから南西（ブレースと棟の丸太）.png",
      "file": "img/day_D7/2026-12-13_v1.png",
      "thumb": "img/day_D7/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -364,7 +382,8 @@
      "orig": "D8_2Fに上がって左前（東の壁と北の壁）.png",
      "file": "img/day_D8/2026-12-13_v1.png",
      "thumb": "img/day_D8/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -386,7 +405,8 @@
      "orig": "D9_キャットウォーク東端から西を見る.png",
      "file": "img/day_D9/2026-12-13_v1.png",
      "thumb": "img/day_D9/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -408,7 +428,8 @@
      "orig": "E1_キッチンの北西からダイニング・小上がり越しに南東.png",
      "file": "img/day1_E1/2026-12-13_v1.png",
      "thumb": "img/day1_E1/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -430,7 +451,8 @@
      "orig": "E2_ダイニング南西の隅から北東（キッチン・暖炉・キャットウォーク）.png",
      "file": "img/day1_E2/2026-12-13_v1.png",
      "thumb": "img/day1_E2/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -452,7 +474,8 @@
      "orig": "E3_小上がりに立って北西（LDK・ダイニング・キッチン）.png",
      "file": "img/day1_E3/2026-12-13_v1.png",
      "thumb": "img/day1_E3/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -474,7 +497,8 @@
      "orig": "E4_ダイニングから暖炉と階段（東北東）.png",
      "file": "img/day1_E4/2026-12-13_v1.png",
      "thumb": "img/day1_E4/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -496,7 +520,8 @@
      "orig": "E5_リビングから小上がりと南の窓（南東）.png",
      "file": "img/day1_E5/2026-12-13_v1.png",
      "thumb": "img/day1_E5/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -518,7 +543,8 @@
      "orig": "E6_ダイニングからキッチン（北西）.png",
      "file": "img/day1_E6/2026-12-13_v1.png",
      "thumb": "img/day1_E6/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -540,7 +566,8 @@
      "orig": "F1_ダイニングから東の廊下の奥の窓と緑.png",
      "file": "img/day1_F1/2026-12-13_v1.png",
      "thumb": "img/day1_F1/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -562,7 +589,8 @@
      "orig": "F2_リビングの東から廊下の奥の窓と緑.png",
      "file": "img/day1_F2/2026-12-13_v1.png",
      "thumb": "img/day1_F2/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -584,7 +612,8 @@
      "orig": "F3_ダイニングから東の廊下の奥の窓と緑（望遠ぎみ）.png",
      "file": "img/day1_F3/2026-12-13_v1.png",
      "thumb": "img/day1_F3/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -606,7 +635,8 @@
      "orig": "261212_安曇野の家_v13c林_I1_内観_暖炉側からキッチンダイニング.png",
      "file": "img/day_I1/2026-12-12_v1.png",
      "thumb": "img/day_I1/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -628,7 +658,8 @@
      "orig": "261212_安曇野の家_v13c林_I2_内観_ダイニングから南のデッキと林.png",
      "file": "img/day_I2/2026-12-12_v1.png",
      "thumb": "img/day_I2/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -650,7 +681,8 @@
      "orig": "261212_安曇野の家_v13c林_I3_内観_小さがりに座って南西の林.png",
      "file": "img/day_I3/2026-12-12_v1.png",
      "thumb": "img/day_I3/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -672,7 +704,8 @@
      "orig": "261212_安曇野の家_v13c林_I4_内観_2Fから吹抜と南の窓越しの林.png",
      "file": "img/day_I4/2026-12-12_v1.png",
      "thumb": "img/day_I4/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -694,7 +727,8 @@
      "orig": "261212_安曇野の家_v13c林_I5_内観_寝室から南東の林.png",
      "file": "img/day_I5/2026-12-12_v1.png",
      "thumb": "img/day_I5/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "パース",
@@ -716,7 +750,8 @@
      "orig": "N14_夜_玄関からLDKに入ったところ.png",
      "file": "img/night_N14/2026-12-14_v1.png",
      "thumb": "img/night_N14/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -738,7 +773,8 @@
      "orig": "261212_安曇野の家_v13c照明_N1_夜_暖炉側からキッチンダイニング.png",
      "file": "img/night_N1/2026-12-12_v1.png",
      "thumb": "img/night_N1/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -748,7 +784,8 @@
      "orig": "261213_安曇野の家_v13g照明_N1_夜_暖炉側からキッチンダイニング.png",
      "file": "img/night_N1/2026-12-13_v2.png",
      "thumb": "img/night_N1/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -758,7 +795,8 @@
      "orig": "261213_安曇野の家_v13h照明_N1_夜_暖炉側からキッチンダイニング.png",
      "file": "img/night_N1/2026-12-13_v3.png",
      "thumb": "img/night_N1/2026-12-13_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 4,
@@ -768,7 +806,8 @@
      "orig": "N1_夜_暖炉側からキッチンダイニング.png",
      "file": "img/night_N1/2026-12-14_v4.png",
      "thumb": "img/night_N1/2026-12-14_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -790,7 +829,8 @@
      "orig": "261212_安曇野の家_v13c照明_N6_夜_ダイニングから暖炉側.png",
      "file": "img/night_N6/2026-12-12_v1.png",
      "thumb": "img/night_N6/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -800,7 +840,8 @@
      "orig": "261213_安曇野の家_v13h照明_N6_夜_ダイニングから暖炉側.png",
      "file": "img/night_N6/2026-12-13_v2.png",
      "thumb": "img/night_N6/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -810,7 +851,8 @@
      "orig": "N6_夜_ダイニングから暖炉側.png",
      "file": "img/night_N6/2026-12-14_v3.png",
      "thumb": "img/night_N6/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -832,7 +874,8 @@
      "orig": "261213_安曇野の家_v13g照明_N7_夜_キッチン（横長窓と吊戸棚）.png",
      "file": "img/night_N7/2026-12-13_v1.png",
      "thumb": "img/night_N7/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -842,7 +885,8 @@
      "orig": "261213_安曇野の家_v13h照明_N7_夜_キッチン（横長窓と吊戸棚）.png",
      "file": "img/night_N7/2026-12-13_v2.png",
      "thumb": "img/night_N7/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -852,7 +896,8 @@
      "orig": "N7_夜_キッチン（横長窓と吊戸棚）.png",
      "file": "img/night_N7/2026-12-14_v3.png",
      "thumb": "img/night_N7/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 4,
@@ -862,7 +907,8 @@
      "orig": "N7_夜_キッチン（横長窓と吊戸棚）.png",
      "file": "img/night_N7/2026-12-15_v4.png",
      "thumb": "img/night_N7/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -884,7 +930,8 @@
      "orig": "261212_安曇野の家_v13c照明_N2_夜_ダイニングから南のデッキ.png",
      "file": "img/night_N2/2026-12-12_v1.png",
      "thumb": "img/night_N2/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -894,7 +941,8 @@
      "orig": "261213_安曇野の家_v13h照明_N2_夜_ダイニングから南のデッキ.png",
      "file": "img/night_N2/2026-12-13_v2.png",
      "thumb": "img/night_N2/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -916,7 +964,8 @@
      "orig": "261213_安曇野の家_v13h照明_N11_夜_リビングから小さがり.png",
      "file": "img/night_N11/2026-12-13_v1.png",
      "thumb": "img/night_N11/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -926,7 +975,8 @@
      "orig": "N11_夜_リビングから小さがり.png",
      "file": "img/night_N11/2026-12-14_v2.png",
      "thumb": "img/night_N11/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -948,7 +998,8 @@
      "orig": "N16_夜_リビングから小さがり（引き）.png",
      "file": "img/night_N16/2026-12-14_v1.png",
      "thumb": "img/night_N16/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -970,7 +1021,8 @@
      "orig": "N17_夜_小さがりの窓台.png",
      "file": "img/night_N17/2026-12-14_v1.png",
      "thumb": "img/night_N17/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -992,7 +1044,8 @@
      "orig": "261212_安曇野の家_v13c照明_N3_夜_小さがりに座って南西.png",
      "file": "img/night_N3/2026-12-12_v1.png",
      "thumb": "img/night_N3/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -1002,7 +1055,8 @@
      "orig": "261213_安曇野の家_v13h照明_N3_夜_小さがりに座って南西.png",
      "file": "img/night_N3/2026-12-13_v2.png",
      "thumb": "img/night_N3/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -1012,7 +1066,8 @@
      "orig": "N3_夜_小さがりに座って南西.png",
      "file": "img/night_N3/2026-12-14_v3.png",
      "thumb": "img/night_N3/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -1034,7 +1089,8 @@
      "orig": "F1_夜_1階から吹抜のファンとセティ.png",
      "file": "img/night_F1/2026-12-13_v1.png",
      "thumb": "img/night_F1/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -1044,7 +1100,8 @@
      "orig": "F1_夜_1階から吹抜のファンとセティ.png",
      "file": "img/night_F1/2026-12-14_v2.png",
      "thumb": "img/night_F1/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 3,
@@ -1054,7 +1111,8 @@
      "orig": "F1_夜_1階から吹抜のファンとセティ.png",
      "file": "img/night_F1/2026-12-16_v3.png",
      "thumb": "img/night_F1/2026-12-16_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -1076,7 +1134,8 @@
      "orig": "N12_夜_LDKから北壁の棚とキャットウォーク.png",
      "file": "img/night_N12/2026-12-14_v1.png",
      "thumb": "img/night_N12/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -1098,7 +1157,8 @@
      "orig": "261213_安曇野の家_v13h照明_N8_夜_LDKから廊下側.png",
      "file": "img/night_N8/2026-12-13_v1.png",
      "thumb": "img/night_N8/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -1120,7 +1180,8 @@
      "orig": "261213_安曇野の家_v13h照明_N10_夜_LDKから北の壁（玄関・WICの扉の間）.png",
      "file": "img/night_N10/2026-12-13_v1.png",
      "thumb": "img/night_N10/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -1142,7 +1203,8 @@
      "orig": "261212_安曇野の家_v13c照明_N4_夜_2Fから吹抜と南の窓.png",
      "file": "img/night_N4/2026-12-12_v1.png",
      "thumb": "img/night_N4/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -1152,7 +1214,8 @@
      "orig": "261213_安曇野の家_v13h照明_N4_夜_2Fから吹抜と南の窓.png",
      "file": "img/night_N4/2026-12-13_v2.png",
      "thumb": "img/night_N4/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -1162,7 +1225,8 @@
      "orig": "N4_夜_2Fから吹抜と南の窓.png",
      "file": "img/night_N4/2026-12-14_v3.png",
      "thumb": "img/night_N4/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -1184,7 +1248,8 @@
      "orig": "N13_夜_2Fフリースペースからカウンター.png",
      "file": "img/night_N13/2026-12-14_v1.png",
      "thumb": "img/night_N13/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -1194,7 +1259,8 @@
      "orig": "N13_夜_2Fフリースペースからカウンター.png",
      "file": "img/night_N13/2026-12-14_v2.png",
      "thumb": "img/night_N13/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 3,
@@ -1204,7 +1270,8 @@
      "orig": "N13_夜_2Fフリースペースからカウンター.png",
      "file": "img/night_N13/2026-12-16_v3.png",
      "thumb": "img/night_N13/2026-12-16_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -1226,7 +1293,8 @@
      "orig": "F2_夜_2階から吹抜のファン.png",
      "file": "img/night_F2/2026-12-13_v1.png",
      "thumb": "img/night_F2/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "パース",
@@ -1248,7 +1316,8 @@
      "orig": "261213_安曇野の家_v13h照明_N9_夜_2F階段を上がった正面の角.png",
      "file": "img/night_N9/2026-12-13_v1.png",
      "thumb": "img/night_N9/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -1258,7 +1327,8 @@
      "orig": "N9_夜_2F階段を上がった正面の角.png",
      "file": "img/night_N9/2026-12-14_v2.png",
      "thumb": "img/night_N9/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 3,
@@ -1268,7 +1338,8 @@
      "orig": "N9_夜_2F階段を上がった正面の角.png",
      "file": "img/night_N9/2026-12-16_v3.png",
      "thumb": "img/night_N9/2026-12-16_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -1290,7 +1361,8 @@
      "orig": "K-01_面構成（壁）.png",
      "file": "img/kanabakari_wall/2026-12-13_v1.png",
      "thumb": "img/kanabakari_wall/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "図面",
@@ -1312,7 +1384,8 @@
      "orig": "K-02_面構成（屋根・床）.png",
      "file": "img/kanabakari_roof/2026-12-13_v1.png",
      "thumb": "img/kanabakari_roof/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "図面",
@@ -1334,7 +1407,8 @@
      "orig": "261212_安曇野の家_敷地統合_北上_確認図.png",
      "file": "img/site/2026-12-12_v1.png",
      "thumb": "img/site/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -1344,7 +1418,8 @@
      "orig": "261212_安曇野の家_敷地統合_北上_v2_確認図.png",
      "file": "img/site/2026-12-12_v2.png",
      "thumb": "img/site/2026-12-12_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "図面",
@@ -1366,7 +1441,8 @@
      "orig": "261212_安曇野の家_v13c_照明器具配置図.png",
      "file": "img/elec_light/2026-12-12_v1.png",
      "thumb": "img/elec_light/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -1376,7 +1452,8 @@
      "orig": "261213_安曇野の家_v13g_照明器具配置図.png",
      "file": "img/elec_light/2026-12-13_v2.png",
      "thumb": "img/elec_light/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -1387,7 +1464,8 @@
      "file": "img/elec_light/2026-12-14_v3_p.png",
      "pdf": "img/elec_light/2026-12-14_v3.pdf",
      "thumb": "img/elec_light/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 4,
@@ -1398,7 +1476,8 @@
      "file": "img/elec_light/2026-12-14_v4_p.png",
      "pdf": "img/elec_light/2026-12-14_v4.pdf",
      "thumb": "img/elec_light/2026-12-14_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 5,
@@ -1409,7 +1488,8 @@
      "file": "img/elec_light/2026-12-14_v5_p.png",
      "pdf": "img/elec_light/2026-12-14_v5.pdf",
      "thumb": "img/elec_light/2026-12-14_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 6,
@@ -1419,7 +1499,8 @@
      "orig": "261214_安曇野の家_v13k_照明器具配置図.png",
      "file": "img/elec_light/2026-12-14_v6.png",
      "thumb": "img/elec_light/2026-12-14_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 7,
@@ -1429,7 +1510,8 @@
      "orig": "261214_安曇野の家_v13k_照明器具配置図.png",
      "file": "img/elec_light/2026-12-14_v7.png",
      "thumb": "img/elec_light/2026-12-14_v7_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 8,
@@ -1439,7 +1521,8 @@
      "orig": "261214_安曇野の家_v13k_照明器具配置図.png",
      "file": "img/elec_light/2026-12-15_v8.png",
      "thumb": "img/elec_light/2026-12-15_v8_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 9,
@@ -1453,7 +1536,8 @@
      ],
      "pdf": "img/elec_light/2026-12-15_v9.pdf",
      "thumb": "img/elec_light/2026-12-15_v9_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 10,
@@ -1467,7 +1551,8 @@
      ],
      "pdf": "img/elec_light/2026-12-15_v10.pdf",
      "thumb": "img/elec_light/2026-12-15_v10_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 11,
@@ -1481,7 +1566,8 @@
      ],
      "pdf": "img/elec_light/2026-12-16_v11.pdf",
      "thumb": "img/elec_light/2026-12-16_v11_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "図面",
@@ -1504,7 +1590,8 @@
      "file": "img/elec_wiring/2026-12-14_v1_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v1.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -1515,7 +1602,8 @@
      "file": "img/elec_wiring/2026-12-14_v2_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v2.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 3,
@@ -1526,7 +1614,8 @@
      "file": "img/elec_wiring/2026-12-14_v3_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v3.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 4,
@@ -1537,7 +1626,8 @@
      "file": "img/elec_wiring/2026-12-14_v4_p.png",
      "pdf": "img/elec_wiring/2026-12-14_v4.pdf",
      "thumb": "img/elec_wiring/2026-12-14_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 5,
@@ -1547,7 +1637,8 @@
      "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
      "file": "img/elec_wiring/2026-12-14_v5.png",
      "thumb": "img/elec_wiring/2026-12-14_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 6,
@@ -1557,7 +1648,8 @@
      "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
      "file": "img/elec_wiring/2026-12-14_v6.png",
      "thumb": "img/elec_wiring/2026-12-14_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 7,
@@ -1567,7 +1659,8 @@
      "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
      "file": "img/elec_wiring/2026-12-14_v7.png",
      "thumb": "img/elec_wiring/2026-12-14_v7_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 8,
@@ -1581,7 +1674,8 @@
      ],
      "pdf": "img/elec_wiring/2026-12-15_v8.pdf",
      "thumb": "img/elec_wiring/2026-12-15_v8_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 9,
@@ -1591,7 +1685,8 @@
      "orig": "261214_安曇野の家_v13k_照明スイッチコンセント配線図.png",
      "file": "img/elec_wiring/2026-12-15_v9.png",
      "thumb": "img/elec_wiring/2026-12-15_v9_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 10,
@@ -1605,7 +1700,8 @@
      ],
      "pdf": "img/elec_wiring/2026-12-15_v10.pdf",
      "thumb": "img/elec_wiring/2026-12-15_v10_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 11,
@@ -1619,7 +1715,8 @@
      ],
      "pdf": "img/elec_wiring/2026-12-15_v11.pdf",
      "thumb": "img/elec_wiring/2026-12-15_v11_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 12,
@@ -1633,7 +1730,8 @@
      ],
      "pdf": "img/elec_wiring/2026-12-16_v12.pdf",
      "thumb": "img/elec_wiring/2026-12-16_v12_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "図面",
@@ -1655,7 +1753,8 @@
      "orig": "d30_dim_compare.png",
      "file": "img/cmp_koagari_dim/2026-12-14_v1.png",
      "thumb": "img/cmp_koagari_dim/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -1677,7 +1776,8 @@
      "orig": "d28_tilt_compare.png",
      "file": "img/cmp_koagari_tilt/2026-12-14_v1.png",
      "thumb": "img/cmp_koagari_tilt/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -1699,7 +1799,8 @@
      "orig": "d37_shelf_compare.png",
      "file": "img/cmp_shelf/2026-12-14_v1.png",
      "thumb": "img/cmp_shelf/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -1722,7 +1823,8 @@
      "file": "img/app_site/2026-12-13_v1_p.png",
      "pdf": "img/app_site/2026-12-13_v1.pdf",
      "thumb": "img/app_site/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -1736,7 +1838,8 @@
      ],
      "pdf": "img/app_site/2026-12-15_v2.pdf",
      "thumb": "img/app_site/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -1759,7 +1862,8 @@
      "file": "img/app_section/2026-12-13_v1_p.png",
      "pdf": "img/app_section/2026-12-13_v1.pdf",
      "thumb": "img/app_section/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -1773,7 +1877,8 @@
      ],
      "pdf": "img/app_section/2026-12-15_v2.pdf",
      "thumb": "img/app_section/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -1795,7 +1900,8 @@
      "orig": "採光換気チェック_v1.png",
      "file": "img/app_light/2026-12-13_v1.png",
      "thumb": "img/app_light/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -1809,7 +1915,8 @@
      ],
      "pdf": "img/app_light/2026-12-15_v2.pdf",
      "thumb": "img/app_light/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -1823,7 +1930,8 @@
      ],
      "pdf": "img/app_light/2026-12-15_v3.pdf",
      "thumb": "img/app_light/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -1837,7 +1945,8 @@
      ],
      "pdf": "img/app_light/2026-12-15_v4.pdf",
      "thumb": "img/app_light/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -1859,7 +1968,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_冬6時_2回焚き＋障子＋地中給気_平面.png",
      "file": "img/cfd_0_plan/2026-12-12_v1.png",
      "thumb": "img/cfd_0_plan/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -1881,7 +1991,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_冬6時_2回焚き＋障子＋地中給気_断面.png",
      "file": "img/cfd_0_sec/2026-12-12_v1.png",
      "thumb": "img/cfd_0_sec/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -1903,7 +2014,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_冬8時_2回焚き＋障子＋地中給気_平面.png",
      "file": "img/cfd_1_plan/2026-12-12_v1.png",
      "thumb": "img/cfd_1_plan/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -1925,7 +2037,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_冬8時_2回焚き＋障子＋地中給気_断面.png",
      "file": "img/cfd_1_sec/2026-12-12_v1.png",
      "thumb": "img/cfd_1_sec/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -1947,7 +2060,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_冬18時_朝晩2回焚き_平面.png",
      "file": "img/cfd_2_plan/2026-12-12_v1.png",
      "thumb": "img/cfd_2_plan/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -1969,7 +2083,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_冬18時_朝晩2回焚き_断面.png",
      "file": "img/cfd_2_sec/2026-12-12_v1.png",
      "thumb": "img/cfd_2_sec/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -1991,7 +2106,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_夏_冷房①③_平面.png",
      "file": "img/cfd_3_plan/2026-12-12_v1.png",
      "thumb": "img/cfd_3_plan/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -2013,7 +2129,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_夏_冷房①③_断面.png",
      "file": "img/cfd_3_sec/2026-12-12_v1.png",
      "thumb": "img/cfd_3_sec/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -2035,7 +2152,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_中間期_窓開け_平面.png",
      "file": "img/cfd_4_plan/2026-12-12_v1.png",
      "thumb": "img/cfd_4_plan/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -2057,7 +2175,8 @@
      "orig": "261212_安曇野の家_v24_体感温度CFD_中間期_窓開け_断面.png",
      "file": "img/cfd_4_sec/2026-12-12_v1.png",
      "thumb": "img/cfd_4_sec/2026-12-12_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "1bf6e4cc"
     }
    ],
    "tab": "解析",
@@ -2079,7 +2198,8 @@
      "orig": "工房_短手断面スタディ_v1.png",
      "file": "img/kobo_section/2026-12-13_v1.png",
      "thumb": "img/kobo_section/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -2089,7 +2209,8 @@
      "orig": "工房_短手断面スタディ_v2.png",
      "file": "img/kobo_section/2026-12-13_v2.png",
      "thumb": "img/kobo_section/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 3,
@@ -2099,7 +2220,8 @@
      "orig": "工房_短手断面スタディ_v3.png",
      "file": "img/kobo_section/2026-12-13_v3.png",
      "thumb": "img/kobo_section/2026-12-13_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 4,
@@ -2109,7 +2231,8 @@
      "orig": "工房_短手断面スタディ_v4.png",
      "file": "img/kobo_section/2026-12-13_v4.png",
      "thumb": "img/kobo_section/2026-12-13_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 5,
@@ -2119,7 +2242,8 @@
      "orig": "工房_短手断面スタディ_v5_外方杖.png",
      "file": "img/kobo_section/2026-12-13_v5.png",
      "thumb": "img/kobo_section/2026-12-13_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 6,
@@ -2129,7 +2253,8 @@
      "orig": "工房_短手断面スタディ_v6_逆方杖.png",
      "file": "img/kobo_section/2026-12-13_v6.png",
      "thumb": "img/kobo_section/2026-12-13_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 7,
@@ -2139,7 +2264,8 @@
      "orig": "工房_短手断面スタディ_v7_非対称.png",
      "file": "img/kobo_section/2026-12-13_v7.png",
      "thumb": "img/kobo_section/2026-12-13_v7_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 8,
@@ -2149,7 +2275,8 @@
      "orig": "工房_短手断面スタディ_v4.png",
      "file": "img/kobo_section/2026-12-15_v8.png",
      "thumb": "img/kobo_section/2026-12-15_v8_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 9,
@@ -2159,7 +2286,8 @@
      "orig": "工房_短手断面スタディ_v7_非対称.png",
      "file": "img/kobo_section/2026-12-15_v9.png",
      "thumb": "img/kobo_section/2026-12-15_v9_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 10,
@@ -2169,7 +2297,8 @@
      "orig": "工房_短手断面スタディ_v9_j4比較.png",
      "file": "img/kobo_section/2026-12-15_v10.png",
      "thumb": "img/kobo_section/2026-12-15_v10_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 11,
@@ -2179,7 +2308,8 @@
      "orig": "工房_j4_継ぎ手位置.png",
      "file": "img/kobo_section/2026-12-15_v11.png",
      "thumb": "img/kobo_section/2026-12-15_v11_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 12,
@@ -2189,7 +2319,8 @@
      "orig": "工房_短手断面スタディ_v10_西を上げる.png",
      "file": "img/kobo_section/2026-12-15_v12.png",
      "thumb": "img/kobo_section/2026-12-15_v12_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 13,
@@ -2199,7 +2330,8 @@
      "orig": "工房_短手断面スタディ_v11_段と東向きトップライト.png",
      "file": "img/kobo_section/2026-12-15_v13.png",
      "thumb": "img/kobo_section/2026-12-15_v13_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 14,
@@ -2209,7 +2341,8 @@
      "orig": "工房_短手断面スタディ_v12_垂直の段と継ぎ手.png",
      "file": "img/kobo_section/2026-12-15_v14.png",
      "thumb": "img/kobo_section/2026-12-15_v14_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 15,
@@ -2219,7 +2352,8 @@
      "orig": "工房_短手断面スタディ_v13_方杖を屋根の内側に.png",
      "file": "img/kobo_section/2026-12-15_v15.png",
      "thumb": "img/kobo_section/2026-12-15_v15_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 16,
@@ -2229,7 +2363,8 @@
      "orig": "工房_短手断面スタディ_v14_方杖なりのトップライト.png",
      "file": "img/kobo_section/2026-12-15_v16.png",
      "thumb": "img/kobo_section/2026-12-15_v16_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 17,
@@ -2239,7 +2374,8 @@
      "orig": "工房_短手断面スタディ_v15_棟で1点に召し合わせ.png",
      "file": "img/kobo_section/2026-12-15_v17.png",
      "thumb": "img/kobo_section/2026-12-15_v17_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 18,
@@ -2249,7 +2385,8 @@
      "orig": "工房_短手断面スタディ_v16_延長と束で垂直トップライト.png",
      "file": "img/kobo_section/2026-12-15_v18.png",
      "thumb": "img/kobo_section/2026-12-15_v18_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 19,
@@ -2259,7 +2396,8 @@
      "orig": "工房_短手断面スタディ_v17_継ぎ手を召し合わせより上に.png",
      "file": "img/kobo_section/2026-12-15_v19.png",
      "thumb": "img/kobo_section/2026-12-15_v19_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 20,
@@ -2269,7 +2407,8 @@
      "orig": "工房_短手断面_v20_丸太架構の型.png",
      "file": "img/kobo_section/2026-12-15_v20.png",
      "thumb": "img/kobo_section/2026-12-15_v20_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 21,
@@ -2279,7 +2418,8 @@
      "orig": "工房_短手断面スタディ_v18_西の柱を外へ倒し方杖を最適化.png",
      "file": "img/kobo_section/2026-12-15_v21.png",
      "thumb": "img/kobo_section/2026-12-15_v21_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -2300,7 +2440,8 @@
      "source": "seed",
      "orig": "安曇野の家_検討パース_reel_軽量.mp4",
      "file": "img/reel/2026-12-14_v1.mp4",
-     "type": "video"
+     "type": "video",
+     "design": "c554640a"
     }
    ],
    "tab": "パース",
@@ -2322,7 +2463,8 @@
      "orig": "_candidates_low.png",
      "file": "img/furn_nakashima/2026-12-13_v1.png",
      "thumb": "img/furn_nakashima/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -2332,7 +2474,8 @@
      "orig": "_candidates_nakashima.png",
      "file": "img/furn_nakashima/2026-12-13_v2.png",
      "thumb": "img/furn_nakashima/2026-12-13_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     }
    ],
    "tab": "資料",
@@ -2354,7 +2497,8 @@
      "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
      "file": "img/mech_hvac/2026-12-14_v1.png",
      "thumb": "img/mech_hvac/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -2364,7 +2508,8 @@
      "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
      "file": "img/mech_hvac/2026-12-14_v2.png",
      "thumb": "img/mech_hvac/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 3,
@@ -2374,7 +2519,8 @@
      "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
      "file": "img/mech_hvac/2026-12-14_v3.png",
      "thumb": "img/mech_hvac/2026-12-14_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 4,
@@ -2384,7 +2530,8 @@
      "orig": "261214_安曇野の家_v13k_空調換気設備図.png",
      "file": "img/mech_hvac/2026-12-15_v4.png",
      "thumb": "img/mech_hvac/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2406,7 +2553,8 @@
      "orig": "261214_安曇野の家_v13k_給排水衛生ガス設備図.png",
      "file": "img/plumb/2026-12-14_v1.png",
      "thumb": "img/plumb/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -2416,7 +2564,8 @@
      "orig": "261214_安曇野の家_v13k_給排水衛生ガス設備図.png",
      "file": "img/plumb/2026-12-14_v2.png",
      "thumb": "img/plumb/2026-12-14_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 3,
@@ -2430,7 +2579,8 @@
      ],
      "pdf": "img/plumb/2026-12-15_v3.pdf",
      "thumb": "img/plumb/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -2444,7 +2594,8 @@
      ],
      "pdf": "img/plumb/2026-12-15_v4.pdf",
      "thumb": "img/plumb/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -2454,7 +2605,8 @@
      "orig": "261214_安曇野の家_v13k_給排水衛生ガス設備図.png",
      "file": "img/plumb/2026-12-15_v5.png",
      "thumb": "img/plumb/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2476,7 +2628,8 @@
      "orig": "261214_安曇野の家_v13k_設備器具リスト_1.png",
      "file": "img/equip_1/2026-12-14_v1.png",
      "thumb": "img/equip_1/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -2486,7 +2639,8 @@
      "orig": "261216_安曇野の家_v13n_設備器具リスト_1.png",
      "file": "img/equip_1/2026-12-16_v2.png",
      "thumb": "img/equip_1/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "図面",
@@ -2508,7 +2662,8 @@
      "orig": "261214_安曇野の家_v13k_設備器具リスト_2.png",
      "file": "img/equip_2/2026-12-14_v1.png",
      "thumb": "img/equip_2/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -2518,7 +2673,8 @@
      "orig": "261216_安曇野の家_v13n_設備器具リスト_2.png",
      "file": "img/equip_2/2026-12-16_v2.png",
      "thumb": "img/equip_2/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "図面",
@@ -2540,7 +2696,8 @@
      "orig": "261214_安曇野の家_v13k_設備器具リスト_3.png",
      "file": "img/equip_3/2026-12-14_v1.png",
      "thumb": "img/equip_3/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "図面",
@@ -2562,7 +2719,8 @@
      "orig": "261214_安曇野の家_v13k_設備器具リスト_4.png",
      "file": "img/equip_4/2026-12-14_v1.png",
      "thumb": "img/equip_4/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     }
    ],
    "tab": "図面",
@@ -2584,7 +2742,8 @@
      "orig": "261214_安曇野の家_v13k_設備器具リスト_5.png",
      "file": "img/equip_5/2026-12-14_v1.png",
      "thumb": "img/equip_5/2026-12-14_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "c554640a"
     },
     {
      "v": 2,
@@ -2594,7 +2753,8 @@
      "orig": "261215_安曇野の家_v13n_設備器具リスト_5.png",
      "file": "img/equip_5/2026-12-15_v2.png",
      "thumb": "img/equip_5/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2620,7 +2780,8 @@
      ],
      "pdf": "img/app_cover/2026-12-15_v1.pdf",
      "thumb": "img/app_cover/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2646,7 +2807,8 @@
      ],
      "pdf": "img/app_overview/2026-12-15_v1.pdf",
      "thumb": "img/app_overview/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2672,7 +2834,8 @@
      ],
      "pdf": "img/app_area/2026-12-15_v1.pdf",
      "thumb": "img/app_area/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2698,7 +2861,8 @@
      ],
      "pdf": "img/app_finish/2026-12-15_v1.pdf",
      "thumb": "img/app_finish/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -2712,7 +2876,8 @@
      ],
      "pdf": "img/app_finish/2026-12-15_v2.pdf",
      "thumb": "img/app_finish/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2737,7 +2902,8 @@
      "type": "image",
      "pages": [
       "img/plan_sheet/2026-12-12_v1.png"
-     ]
+     ],
+     "design": "1bf6e4cc"
     },
     {
      "v": 2,
@@ -2750,7 +2916,8 @@
      "type": "image",
      "pages": [
       "img/plan_sheet/2026-12-12_v2.png"
-     ]
+     ],
+     "design": "1bf6e4cc"
     },
     {
      "v": 3,
@@ -2763,7 +2930,8 @@
      "type": "image",
      "pages": [
       "img/plan_sheet/2026-12-12_v3.png"
-     ]
+     ],
+     "design": "1bf6e4cc"
     },
     {
      "v": 4,
@@ -2776,7 +2944,8 @@
      "type": "image",
      "pages": [
       "img/plan_sheet/2026-12-13_v4.png"
-     ]
+     ],
+     "design": "f7c5cfe8"
     },
     {
      "date": "2026-12-13",
@@ -2790,7 +2959,8 @@
      "pages": [
       "img/drawings_pdf/2026-12-13_v1_p.png"
      ],
-     "v": 5
+     "v": 5,
+     "design": "f7c5cfe8"
     },
     {
      "v": 6,
@@ -2803,7 +2973,8 @@
      "type": "image",
      "pages": [
       "img/plan_sheet/2026-12-14_v5.png"
-     ]
+     ],
+     "design": "c554640a"
     },
     {
      "v": 7,
@@ -2817,7 +2988,8 @@
      ],
      "pdf": "img/app_plan/2026-12-15_v1.pdf",
      "thumb": "img/app_plan/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 8,
@@ -2831,7 +3003,8 @@
      ],
      "pdf": "img/app_plan/2026-12-15_v8.pdf",
      "thumb": "img/app_plan/2026-12-15_v8_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 9,
@@ -2845,7 +3018,8 @@
      ],
      "pdf": "img/app_plan/2026-12-15_v9.pdf",
      "thumb": "img/app_plan/2026-12-15_v9_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 10,
@@ -2859,7 +3033,8 @@
      ],
      "pdf": "img/app_plan/2026-12-15_v10.pdf",
      "thumb": "img/app_plan/2026-12-15_v10_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 11,
@@ -2873,7 +3048,8 @@
      ],
      "pdf": "img/app_plan/2026-12-15_v11.pdf",
      "thumb": "img/app_plan/2026-12-15_v11_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2898,7 +3074,8 @@
      "pages": [
       "img/drawings_pdf/2026-12-13_v1_p2.png"
      ],
-     "v": 1
+     "v": 1,
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -2912,7 +3089,8 @@
      ],
      "pdf": "img/app_elev/2026-12-15_v1.pdf",
      "thumb": "img/app_elev/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -2926,7 +3104,8 @@
      ],
      "pdf": "img/app_elev/2026-12-15_v3.pdf",
      "thumb": "img/app_elev/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -2940,7 +3119,8 @@
      ],
      "pdf": "img/app_elev/2026-12-15_v4.pdf",
      "thumb": "img/app_elev/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -2954,7 +3134,8 @@
      ],
      "pdf": "img/app_elev/2026-12-15_v5.pdf",
      "thumb": "img/app_elev/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -2994,7 +3175,8 @@
       "img/drawings_pdf/2026-12-13_v1_p17.png",
       "img/drawings_pdf/2026-12-13_v1_p18.png"
      ],
-     "v": 1
+     "v": 1,
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -3021,7 +3203,8 @@
      ],
      "pdf": "img/tenkai/2026-12-15_v1.pdf",
      "thumb": "img/tenkai/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3048,7 +3231,8 @@
      ],
      "pdf": "img/tenkai/2026-12-15_v3.pdf",
      "thumb": "img/tenkai/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3075,7 +3259,8 @@
      ],
      "pdf": "img/tenkai/2026-12-15_v4.pdf",
      "thumb": "img/tenkai/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3102,7 +3287,8 @@
      ],
      "pdf": "img/tenkai/2026-12-15_v5.pdf",
      "thumb": "img/tenkai/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 6,
@@ -3129,7 +3315,8 @@
      ],
      "pdf": "img/tenkai/2026-12-15_v6.pdf",
      "thumb": "img/tenkai/2026-12-15_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3151,7 +3338,8 @@
      "orig": "v13m_建具リスト.png",
      "file": "img/fittings/2026-12-13_v1.png",
      "thumb": "img/fittings/2026-12-13_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "f7c5cfe8"
     },
     {
      "v": 2,
@@ -3167,7 +3355,8 @@
      ],
      "pdf": "img/app_fittings/2026-12-15_v1.pdf",
      "thumb": "img/app_fittings/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3183,7 +3372,8 @@
      ],
      "pdf": "img/app_fittings/2026-12-15_v3.pdf",
      "thumb": "img/app_fittings/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3199,7 +3389,8 @@
      ],
      "pdf": "img/app_fittings/2026-12-15_v4.pdf",
      "thumb": "img/app_fittings/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3225,7 +3416,8 @@
      ],
      "pdf": "img/plumb_site/2026-12-15_v1.pdf",
      "thumb": "img/plumb_site/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3239,7 +3431,8 @@
      ],
      "pdf": "img/plumb_site/2026-12-15_v2.pdf",
      "thumb": "img/plumb_site/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3253,7 +3446,8 @@
      ],
      "pdf": "img/plumb_site/2026-12-15_v3.pdf",
      "thumb": "img/plumb_site/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3275,7 +3469,8 @@
      "orig": "261215_安曇野の家_耐力壁配置図.png",
      "file": "img/struct_walls/2026-12-15_v1.png",
      "thumb": "img/struct_walls/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3285,7 +3480,8 @@
      "orig": "261215_安曇野の家_v2_耐力壁配置図.png",
      "file": "img/struct_walls/2026-12-15_v2.png",
      "thumb": "img/struct_walls/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3295,7 +3491,8 @@
      "orig": "261215_安曇野の家_v3_耐力壁配置図.png",
      "file": "img/struct_walls/2026-12-15_v3.png",
      "thumb": "img/struct_walls/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3305,7 +3502,8 @@
      "orig": "261215_安曇野の家_v4_耐力壁配置図.png",
      "file": "img/struct_walls/2026-12-15_v4.png",
      "thumb": "img/struct_walls/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3315,7 +3513,8 @@
      "orig": "261215_安曇野の家_v5_耐力壁配置図.png",
      "file": "img/struct_walls/2026-12-15_v5.png",
      "thumb": "img/struct_walls/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 6,
@@ -3325,7 +3524,8 @@
      "orig": "261215_安曇野の家_v6_耐力壁配置図.png",
      "file": "img/struct_walls/2026-12-15_v6.png",
      "thumb": "img/struct_walls/2026-12-15_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3347,7 +3547,8 @@
      "orig": "261215_安曇野の家_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v1.png",
      "thumb": "img/struct_calc/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3357,7 +3558,8 @@
      "orig": "261215_安曇野の家_v2_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v2.png",
      "thumb": "img/struct_calc/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3367,7 +3569,8 @@
      "orig": "261215_安曇野の家_v3_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v3.png",
      "thumb": "img/struct_calc/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3377,7 +3580,8 @@
      "orig": "261215_安曇野の家_v4_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v4.png",
      "thumb": "img/struct_calc/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3387,7 +3591,8 @@
      "orig": "261215_安曇野の家_v5_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v5.png",
      "thumb": "img/struct_calc/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 6,
@@ -3397,7 +3602,8 @@
      "orig": "261215_安曇野の家_v6_壁量計算表.png",
      "file": "img/struct_calc/2026-12-15_v6.png",
      "thumb": "img/struct_calc/2026-12-15_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3419,7 +3625,8 @@
      "orig": "261215_安曇野の家_v13n_設備器具リスト_6.png",
      "file": "img/equip_6/2026-12-15_v1.png",
      "thumb": "img/equip_6/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3441,7 +3648,8 @@
      "orig": "v13o_平面図_高解像度.png",
      "file": "img/plan_struct/2026-12-15_v1.png",
      "thumb": "img/plan_struct/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3451,7 +3659,8 @@
      "orig": "v13p_平面図_高解像度.png",
      "file": "img/plan_struct/2026-12-15_v2.png",
      "thumb": "img/plan_struct/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3472,7 +3681,8 @@
      "orig": "261215_安曇野の家_軸組図_外周.png",
      "file": "img/struct_frame_ext/2026-12-15_v1.png",
      "thumb": "img/struct_frame_ext/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3482,7 +3692,8 @@
      "orig": "261215_安曇野の家_軸組図_外周.png",
      "file": "img/struct_frame_ext/2026-12-15_v2.png",
      "thumb": "img/struct_frame_ext/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3503,7 +3714,8 @@
      "orig": "261215_安曇野の家_軸組図_内部.png",
      "file": "img/struct_frame_int/2026-12-15_v1.png",
      "thumb": "img/struct_frame_int/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3513,7 +3725,8 @@
      "orig": "261215_安曇野の家_軸組図_内部.png",
      "file": "img/struct_frame_int/2026-12-15_v2.png",
      "thumb": "img/struct_frame_int/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3534,7 +3747,8 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v1.png",
      "thumb": "img/struct_wall_section/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3544,7 +3758,8 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v2.png",
      "thumb": "img/struct_wall_section/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3554,7 +3769,8 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v3.png",
      "thumb": "img/struct_wall_section/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3564,7 +3780,8 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v4.png",
      "thumb": "img/struct_wall_section/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3574,7 +3791,8 @@
      "orig": "261215_安曇野の家_外壁断面.png",
      "file": "img/struct_wall_section/2026-12-15_v5.png",
      "thumb": "img/struct_wall_section/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "図面",
@@ -3595,7 +3813,8 @@
      "orig": "K1_外観_西から（大開口）.png",
      "file": "img/kobo_ext_w/2026-12-15_v1.png",
      "thumb": "img/kobo_ext_w/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3605,7 +3824,8 @@
      "orig": "X1_外観_西から（大開口）.png",
      "file": "img/kobo_ext_w/2026-12-15_v2.png",
      "thumb": "img/kobo_ext_w/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3615,7 +3835,8 @@
      "orig": "Y1_外観_西から（中央の大開口）.png",
      "file": "img/kobo_ext_w/2026-12-15_v3.png",
      "thumb": "img/kobo_ext_w/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3625,7 +3846,8 @@
      "orig": "Y1_外観_西から（大開口）.png",
      "file": "img/kobo_ext_w/2026-12-15_v4.png",
      "thumb": "img/kobo_ext_w/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3635,7 +3857,8 @@
      "orig": "Z1_外観_西から（大開口）.png",
      "file": "img/kobo_ext_w/2026-12-15_v5.png",
      "thumb": "img/kobo_ext_w/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3657,7 +3880,8 @@
      "orig": "K4_外観_西の大開口_近景.png",
      "file": "img/kobo_ext_w_near/2026-12-15_v1.png",
      "thumb": "img/kobo_ext_w_near/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3667,7 +3891,8 @@
      "orig": "X4_外観_西の大開口_近景.png",
      "file": "img/kobo_ext_w_near/2026-12-15_v2.png",
      "thumb": "img/kobo_ext_w_near/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3677,7 +3902,8 @@
      "orig": "Y2_外観_西の大開口_近景.png",
      "file": "img/kobo_ext_w_near/2026-12-15_v3.png",
      "thumb": "img/kobo_ext_w_near/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3687,7 +3913,8 @@
      "orig": "Y2_外観_西の大開口_近景.png",
      "file": "img/kobo_ext_w_near/2026-12-15_v4.png",
      "thumb": "img/kobo_ext_w_near/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3697,7 +3924,8 @@
      "orig": "Z2_外観_西の大開口_近景.png",
      "file": "img/kobo_ext_w_near/2026-12-15_v5.png",
      "thumb": "img/kobo_ext_w_near/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3719,7 +3947,8 @@
      "orig": "K3_外観_南から（母屋側から工房の妻面）.png",
      "file": "img/kobo_ext_s/2026-12-15_v1.png",
      "thumb": "img/kobo_ext_s/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3729,7 +3958,8 @@
      "orig": "X3_外観_南から（母屋側から工房の妻面）.png",
      "file": "img/kobo_ext_s/2026-12-15_v2.png",
      "thumb": "img/kobo_ext_s/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3739,7 +3969,8 @@
      "orig": "Y3_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_ext_s/2026-12-15_v3.png",
      "thumb": "img/kobo_ext_s/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 4,
@@ -3749,7 +3980,8 @@
      "orig": "Y3_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_ext_s/2026-12-15_v4.png",
      "thumb": "img/kobo_ext_s/2026-12-15_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 5,
@@ -3759,7 +3991,8 @@
      "orig": "Z3_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_ext_s/2026-12-15_v5.png",
      "thumb": "img/kobo_ext_s/2026-12-15_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3781,7 +4014,8 @@
      "orig": "X2_外観_南東から（東向きトップライト）.png",
      "file": "img/kobo_ext_se/2026-12-15_v1.png",
      "thumb": "img/kobo_ext_se/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3803,7 +4037,8 @@
      "orig": "X5_全景_南西の上空から（樹木を省く）.png",
      "file": "img/kobo_overview_sw/2026-12-15_v1.png",
      "thumb": "img/kobo_overview_sw/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3825,7 +4060,8 @@
      "orig": "X6_全景_北東の上空から（樹木を省く）.png",
      "file": "img/kobo_overview_ne/2026-12-15_v1.png",
      "thumb": "img/kobo_overview_ne/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3847,7 +4083,8 @@
      "orig": "Y4_内観_北から南を見る（架構とトップライト）.png",
      "file": "img/kobo_int_ns/2026-12-15_v1.png",
      "thumb": "img/kobo_int_ns/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3857,7 +4094,8 @@
      "orig": "Y4_内観_北から南を見る（架構とトップライト）.png",
      "file": "img/kobo_int_ns/2026-12-15_v2.png",
      "thumb": "img/kobo_int_ns/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3867,7 +4105,8 @@
      "orig": "Z4_内観_北から南を見る（斜め方杖）.png",
      "file": "img/kobo_int_ns/2026-12-15_v3.png",
      "thumb": "img/kobo_int_ns/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3889,7 +4128,8 @@
      "orig": "Y5_内観_東から西の大開口を見る.png",
      "file": "img/kobo_int_e2w/2026-12-15_v1.png",
      "thumb": "img/kobo_int_e2w/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3899,7 +4139,8 @@
      "orig": "Y5_内観_東から西の大開口を見る.png",
      "file": "img/kobo_int_e2w/2026-12-15_v2.png",
      "thumb": "img/kobo_int_e2w/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 3,
@@ -3909,7 +4150,8 @@
      "orig": "Z5_内観_東から西の大開口を見る.png",
      "file": "img/kobo_int_e2w/2026-12-15_v3.png",
      "thumb": "img/kobo_int_e2w/2026-12-15_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3931,7 +4173,8 @@
      "orig": "Y6_内観_大開口から東を見る（トップライト）.png",
      "file": "img/kobo_int_tl/2026-12-15_v1.png",
      "thumb": "img/kobo_int_tl/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3941,7 +4184,8 @@
      "orig": "Y6_内観_大開口から東を見る（トップライト）.png",
      "file": "img/kobo_int_tl/2026-12-15_v2.png",
      "thumb": "img/kobo_int_tl/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -3963,7 +4207,8 @@
      "orig": "工房3D_x1_04_妻面_X7側から（左＝西）.png",
      "file": "img/kobo_3d_gable/2026-12-15_v1.png",
      "thumb": "img/kobo_3d_gable/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -3985,7 +4230,8 @@
      "orig": "斜め方杖_v1_立体の構造計算.png",
      "file": "img/kobo_vb_calc/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_calc/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -3995,7 +4241,8 @@
      "orig": "斜め方杖_v2_最適化と使い勝手.png",
      "file": "img/kobo_vb_calc/2026-12-15_v2.png",
      "thumb": "img/kobo_vb_calc/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4016,7 +4263,8 @@
      "orig": "工房_斜め方杖_02_架構_北西から（屋根を外して）.png",
      "file": "img/kobo_vb_frame/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_frame/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -4026,7 +4274,8 @@
      "orig": "工房_斜め方杖v2_01_架構_北西から（屋根・壁を外して）.png",
      "file": "img/kobo_vb_frame/2026-12-15_v2.png",
      "thumb": "img/kobo_vb_frame/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4047,7 +4296,8 @@
      "orig": "工房_斜め方杖_04_内観_北（X1）から長手を見る.png",
      "file": "img/kobo_vb_int/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_int/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -4057,7 +4307,8 @@
      "orig": "工房_斜め方杖v2_03_内観_北（X1）から長手を見る.png",
      "file": "img/kobo_vb_int/2026-12-15_v2.png",
      "thumb": "img/kobo_vb_int/2026-12-15_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4078,7 +4329,8 @@
      "orig": "工房_斜め方杖_05_内観_東の方杖を見る.png",
      "file": "img/kobo_vb_int_e/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_int_e/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4099,7 +4351,8 @@
      "orig": "工房_斜め方杖_08_接合_東の柱の足元（X4）.png",
      "file": "img/kobo_vb_j_col/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_j_col/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4120,7 +4373,8 @@
      "orig": "工房_斜め方杖_09_接合_東の登り梁に掛かるところ（X4）.png",
      "file": "img/kobo_vb_j_raf/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_j_raf/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4141,7 +4395,8 @@
      "orig": "工房_斜め方杖_10_接合_東の方杖の交差（X3-X4）.png",
      "file": "img/kobo_vb_j_x/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_j_x/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4162,7 +4417,8 @@
      "orig": "工房_斜め方杖_11_接合_棟の召し合わせ（X4）.png",
      "file": "img/kobo_vb_j_ridge/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_j_ridge/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4183,7 +4439,8 @@
      "orig": "工房_斜め方杖v2_04_内観_西の人用扉を内から.png",
      "file": "img/kobo_vb_door/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_door/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4204,7 +4461,8 @@
      "orig": "工房_斜め方杖v2_05_トイレの柱間_西の壁を外して外から.png",
      "file": "img/kobo_vb_toilet/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_toilet/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4225,7 +4483,8 @@
      "orig": "工房_斜め方杖v2_07_内観_東の掃き出し（X3-X4）.png",
      "file": "img/kobo_vb_eslide/2026-12-15_v1.png",
      "thumb": "img/kobo_vb_eslide/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4246,7 +4505,8 @@
      "orig": "Z6_内観_西の人用扉を見る.png",
      "file": "img/kobo_int_wdoor/2026-12-15_v1.png",
      "thumb": "img/kobo_int_wdoor/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -4267,7 +4527,8 @@
      "orig": "Z7_内観_南（X6）から北を見る.png",
      "file": "img/kobo_int_sn/2026-12-15_v1.png",
      "thumb": "img/kobo_int_sn/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -4288,7 +4549,8 @@
      "orig": "工房_平面図_v2_いまの計画と事務室南西案.png",
      "file": "img/kobo_plan/2026-12-15_v1.png",
      "thumb": "img/kobo_plan/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "資料",
@@ -4309,7 +4571,8 @@
      "orig": "S1_事務室_席から西の景色.png",
      "file": "img/kobo_office_sw_seat/2026-12-15_v1.png",
      "thumb": "img/kobo_office_sw_seat/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -4330,7 +4593,8 @@
      "orig": "S2_事務室_入口から西の窓とカウンター.png",
      "file": "img/kobo_office_sw_in/2026-12-15_v1.png",
      "thumb": "img/kobo_office_sw_in/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -4351,7 +4615,8 @@
      "orig": "S3_外観_南西から（事務室の西の窓）.png",
      "file": "img/kobo_ext_sw_office/2026-12-15_v1.png",
      "thumb": "img/kobo_ext_sw_office/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -4372,7 +4637,8 @@
      "orig": "N19_夜_ダイニングからキッチンの腰壁.png",
      "file": "img/night_N19/2026-12-15_v1.png",
      "thumb": "img/night_N19/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     }
    ],
    "tab": "パース",
@@ -4394,7 +4660,8 @@
      "orig": "N18_夜_フリースペースから北の壁の鏡.png",
      "file": "img/night_N18/2026-12-15_v1.png",
      "thumb": "img/night_N18/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "b03af06c"
     },
     {
      "v": 2,
@@ -4404,7 +4671,8 @@
      "orig": "N18_夜_フリースペースから北の壁の鏡.png",
      "file": "img/night_N18/2026-12-16_v2.png",
      "thumb": "img/night_N18/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4426,7 +4694,8 @@
      "orig": "2階の照明_2案の比較_下書き.png",
      "file": "img/cmp_2f_light/2026-12-15_v1.png",
      "thumb": "img/cmp_2f_light/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "4738f16a"
     },
     {
      "v": 2,
@@ -4436,7 +4705,8 @@
      "orig": "2階の照明_2案の比較_v2_下書き.png",
      "file": "img/cmp_2f_light/2026-12-16_v2.png",
      "thumb": "img/cmp_2f_light/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "14c89483"
     },
     {
      "v": 3,
@@ -4446,7 +4716,8 @@
      "orig": "2階の照明_第3版_天井を撫でる間接照明_下書き.png",
      "file": "img/cmp_2f_light/2026-12-16_v3.png",
      "thumb": "img/cmp_2f_light/2026-12-16_v3_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "3a41b3b7"
     },
     {
      "v": 4,
@@ -4456,7 +4727,8 @@
      "orig": "2階の照明_第4版_棚の上のライン照明_下書き.png",
      "file": "img/cmp_2f_light/2026-12-16_v4.png",
      "thumb": "img/cmp_2f_light/2026-12-16_v4_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "5ebc5e32"
     },
     {
      "v": 5,
@@ -4466,7 +4738,8 @@
      "orig": "2階の照明_第5版_ライン照明はY6より南_下書き.png",
      "file": "img/cmp_2f_light/2026-12-16_v5.png",
      "thumb": "img/cmp_2f_light/2026-12-16_v5_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "4a8019a2"
     },
     {
      "v": 6,
@@ -4476,7 +4749,8 @@
      "orig": "2階の照明_第6版_スポットを鏡の前に_下書き.png",
      "file": "img/cmp_2f_light/2026-12-16_v6.png",
      "thumb": "img/cmp_2f_light/2026-12-16_v6_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "40061660"
     },
     {
      "v": 7,
@@ -4486,7 +4760,8 @@
      "orig": "2階の照明_第6版b_鏡の前_下書き.png",
      "file": "img/cmp_2f_light/2026-12-16_v7.png",
      "thumb": "img/cmp_2f_light/2026-12-16_v7_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "40061660"
     }
    ],
    "tab": "パース",
@@ -4507,7 +4782,8 @@
      "orig": "2階の照明_2案の比較_1階から・階段上_下書き.png",
      "file": "img/cmp_2f_light2/2026-12-15_v1.png",
      "thumb": "img/cmp_2f_light2/2026-12-15_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "4738f16a"
     }
    ],
    "tab": "パース",
@@ -4528,7 +4804,8 @@
      "orig": "2階_東の壁の間接照明_断面_第4版.png",
      "file": "img/cmp_2f_cove_section/2026-12-16_v1.png",
      "thumb": "img/cmp_2f_cove_section/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "5ebc5e32"
     }
    ],
    "tab": "パース",
@@ -4549,7 +4826,8 @@
      "orig": "N20_夜_階段を上がって東の壁.png",
      "file": "img/night_N20/2026-12-16_v1.png",
      "thumb": "img/night_N20/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4571,7 +4849,8 @@
      "orig": "N21_夜_フリースペースの東から鏡の前.png",
      "file": "img/night_N21/2026-12-16_v1.png",
      "thumb": "img/night_N21/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4593,7 +4872,8 @@
      "orig": "O1_外観_西から（西面は壁なし）.png",
      "file": "img/kobo_open_w/2026-12-16_v1.png",
      "thumb": "img/kobo_open_w/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     },
     {
      "v": 2,
@@ -4603,7 +4883,8 @@
      "orig": "U1_外観_西から（西面は壁なし）.png",
      "file": "img/kobo_open_w/2026-12-16_v2.png",
      "thumb": "img/kobo_open_w/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4624,7 +4905,8 @@
      "orig": "O2_外観_西の近景.png",
      "file": "img/kobo_open_w_near/2026-12-16_v1.png",
      "thumb": "img/kobo_open_w_near/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     },
     {
      "v": 2,
@@ -4634,7 +4916,8 @@
      "orig": "U2_外観_西の近景.png",
      "file": "img/kobo_open_w_near/2026-12-16_v2.png",
      "thumb": "img/kobo_open_w_near/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4655,7 +4938,8 @@
      "orig": "O3_外観_南西から.png",
      "file": "img/kobo_open_sw/2026-12-16_v1.png",
      "thumb": "img/kobo_open_sw/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     },
     {
      "v": 2,
@@ -4665,7 +4949,8 @@
      "orig": "U3_外観_南西から.png",
      "file": "img/kobo_open_sw/2026-12-16_v2.png",
      "thumb": "img/kobo_open_sw/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4686,7 +4971,8 @@
      "orig": "O4_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_open_s/2026-12-16_v1.png",
      "thumb": "img/kobo_open_s/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     },
     {
      "v": 2,
@@ -4696,7 +4982,8 @@
      "orig": "U4_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_open_s/2026-12-16_v2.png",
      "thumb": "img/kobo_open_s/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4717,7 +5004,8 @@
      "orig": "O5_内観_北から南を見る.png",
      "file": "img/kobo_open_int_ns/2026-12-16_v1.png",
      "thumb": "img/kobo_open_int_ns/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     },
     {
      "v": 2,
@@ -4727,7 +5015,8 @@
      "orig": "U5_内観_北から南を見る.png",
      "file": "img/kobo_open_int_ns/2026-12-16_v2.png",
      "thumb": "img/kobo_open_int_ns/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4748,7 +5037,8 @@
      "orig": "O6_内観_東から西を見る.png",
      "file": "img/kobo_open_int_e2w/2026-12-16_v1.png",
      "thumb": "img/kobo_open_int_e2w/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     },
     {
      "v": 2,
@@ -4758,7 +5048,8 @@
      "orig": "U6_内観_東から西を見る.png",
      "file": "img/kobo_open_int_e2w/2026-12-16_v2.png",
      "thumb": "img/kobo_open_int_e2w/2026-12-16_v2_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4779,7 +5070,8 @@
      "orig": "U7_内観_西の柱ぞいを南へ見る（方杖の下）.png",
      "file": "img/kobo_open_int_wcol/2026-12-16_v1.png",
      "thumb": "img/kobo_open_int_wcol/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "パース",
@@ -4800,7 +5092,8 @@
      "orig": "斜め方杖_v3_西の方杖をそろえる.png",
      "file": "img/kobo_vb_uni/2026-12-16_v1.png",
      "thumb": "img/kobo_vb_uni/2026-12-16_v1_t.jpg",
-     "type": "image"
+     "type": "image",
+     "design": "a021f479"
     }
    ],
    "tab": "資料",

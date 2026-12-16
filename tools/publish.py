@@ -6,6 +6,9 @@
   uv run --no-project python publish.py comments [--all]      # 奥さんのコメント（未対応のみ／全部）
   uv run --no-project python publish.py reply <comment_id> "<返信>"   # Claude からの返信（ページに出る）
   uv run --no-project python publish.py resolve <comment_id> [--status 変更済み|検討中|却下|未対応|非表示]   # 既定 変更済み
+  uv run --no-project python publish.py mark <slot> <v> <commit>   # 版の印（設計データの台帳のコミット）を付け直す
+版の印: add するとき、設計データの台帳（Documents\azumino-design、tools/design.py）のいまの版（本線 第 n 版／スタディの案）を自動で付ける（--design none で付けない、--design <commit> で指定）。
+  正本に台帳にない変更があると、台帳が自動で版を足してから付ける。push のとき台帳の流れを design.json に書き出す。
 slot は「同じ画角・同じ時間帯／季節・同じ図面」の枠。新しい版を add すると、その枠の最新になり、古い版は履歴に残る。
 ページの並び: タブ（--tab）→ まとまり（--group: 外観・LDK・吹抜・小さがり…／平面図・照明・電気…）→ 画角（--view）→ 切り替え（--variant: 昼・夜・季節）。
 同じ画角の昼と夜は view を同じにして variant を変える（別の slot）。既存の並びは tools/organize.py と manifest.json の groups を参照。
@@ -19,6 +22,18 @@ CFG = os.path.join(ROOT, 'config.js')
 TOKEN_FILE = os.path.join(os.path.expanduser('~'), '.azumino_review_token')
 CATS = ['外観', '内観（昼）', '内観（夜）', '図面', '照明・電気', '申請', '温熱', '工房', '動画', 'その他']
 IMG = ('.png', '.jpg', '.jpeg', '.webp')
+DESIGN = os.path.join(os.path.dirname(ROOT), 'azumino-design', 'tools', 'design.py')
+
+
+def design(*args):
+    """設計データの台帳（design.py）を呼ぶ。無ければ None"""
+    if not os.path.exists(DESIGN):
+        return None
+    r = subprocess.run(['uv', 'run', '--no-project', 'python', DESIGN, *args], capture_output=True, text=True, encoding='utf-8',
+                       env=dict(os.environ, PYTHONIOENCODING='utf-8'))
+    if r.stderr.strip():
+        print(r.stderr.strip()[-300:])
+    return r.stdout.strip() if r.returncode == 0 else None
 
 
 def load():
@@ -125,12 +140,22 @@ def add(a):
             thumb(a.poster, os.path.join(d, base + '_t.jpg')); ver['thumb'] = f'img/{a.slot}/{base}_t.jpg'
     else:
         sys.exit('対応していない形式: ' + ext)
+    if (a.design or 'auto') == 'auto':
+        out = design('label', '--json')
+        if out:
+            j = json.loads(out.splitlines()[-1]); ver['design'] = j['commit']; print('版の印:', j['label'], j['commit'])
+    elif a.design.startswith(('study/', 'main')):
+        ver['design'] = design('rev', a.design); print('版の印:', a.design, ver['design'])
+    elif a.design != 'none':
+        ver['design'] = a.design[:8]
     s['versions'].append(ver)
     save(m)
     print(f'{a.slot} v{v} {date} ← {os.path.basename(a.file)}')
 
 
 def push(msg):
+    if design('export', os.path.join(ROOT, 'design.json')) is None and os.path.exists(DESIGN):
+        print('design.json を書き出せなかった（台帳を確認）')
     for c in (['git', 'add', '-A'], ['git', 'commit', '-m', msg], ['git', 'push']):
         r = subprocess.run(c, cwd=ROOT, capture_output=True, text=True, encoding='utf-8')
         print(' '.join(c[:2]), r.returncode, (r.stdout + r.stderr).strip()[-300:])
@@ -165,7 +190,8 @@ def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd')
     p = sp.add_parser('add'); p.add_argument('slot'); p.add_argument('file'); p.add_argument('--title'); p.add_argument('--cat'); p.add_argument('--note')
     p.add_argument('--date'); p.add_argument('--source'); p.add_argument('--order', type=int); p.add_argument('--poster')
-    p.add_argument('--tab'); p.add_argument('--group'); p.add_argument('--view'); p.add_argument('--variant')
+    p.add_argument('--tab'); p.add_argument('--group'); p.add_argument('--view'); p.add_argument('--variant'); p.add_argument('--design', default='auto')
+    p = sp.add_parser('mark'); p.add_argument('slot'); p.add_argument('v', type=int); p.add_argument('commit')
     p = sp.add_parser('push'); p.add_argument('msg', nargs='?', default='検討ボードを更新')
     sp.add_parser('list')
     sp.add_parser('pages')
@@ -179,7 +205,10 @@ def main():
         push(a.msg)
     elif a.cmd == 'list':
         for s in sorted(load()['slots'], key=lambda s: (s.get('tab', ''), s.get('group', ''), s.get('order', 999))):
-            v = s['versions'][-1]; print(f"{s.get('tab')}/{s.get('group')}/{s.get('view')} [{s.get('variant') or '-'}]  {s['id']}  v{v['v']} {v['date']}")
+            v = s['versions'][-1]; print(f"{s.get('tab')}/{s.get('group')}/{s.get('view')} [{s.get('variant') or '-'}]  {s['id']}  v{v['v']} {v['date']} {v.get('design', '')}")
+    elif a.cmd == 'mark':
+        m = load(); s = next(x for x in m['slots'] if x['id'] == a.slot); v = next(x for x in s['versions'] if x['v'] == a.v)
+        v['design'] = a.commit[:8]; save(m); print(a.slot, 'v', a.v, '→', a.commit[:8])
     elif a.cmd == 'pages':
         migrate_pages()
     elif a.cmd == 'comments':
