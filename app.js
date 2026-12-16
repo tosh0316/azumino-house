@@ -13,7 +13,9 @@ const isMainVer = v => { const d = dinfo(v); return !d || !d.study; };          
 const isStale = v => { const d = dinfo(v); return !!(DS && d && d.main != null && d.main < DS.head.index); };
 const shortLab = l => String(l || '').replace(/^スタディ「[^」]*」/, '');
 const dvHtml = v => { const d = dinfo(v); if (!d) return '';
-  return isStale(v) ? `<span class="dv old" title="いまは ${esc(DS.head.label)}">古い版 · ${esc(d.label)}</span>` : `<span class="dv ${d.study ? 'stu' : 'now'}">${esc(d.study ? shortLab(d.label) : d.label)}</span>`; };
+  return `<span class="dv ${d.study ? 'stu' : (d.main === DS.head.index ? 'now' : 'old')}">${esc(d.study ? shortLab(d.label) : d.label)}</span>`; };
+const KVSLOT = /^kv\d\d_(day|night)$/;
+let SEL = null;                                   // パースタブで選んでいる版 { main: index } | { study: slug }
 const keepVers = (s, f) => ({ ...s, versions: s.versions.filter(f) });
 
 async function main() {
@@ -25,6 +27,7 @@ async function main() {
   // 画角ごとにまとめる（同じ tab/group/view の slot が切り替え）
   for (const s0 of M.slots) {
     const s = keepVers(s0, isMainVer); if (!s.versions.length) continue;   // スタディだけの枠は「スタディ」のページへ
+    if (KVSLOT.test(s.id)) { MAINS[s.id] = s; continue; }                 // 定点の枠は定点の欄だけに出す
     MAINS[s.id] = s;
     const k = `${s.tab}|${s.group}|${s.view}`;
     (VIEWS[k] ||= { key: k, tab: s.tab, group: s.group, view: s.view, order: s.order ?? 999, slots: [] }).slots.push(s);
@@ -34,7 +37,7 @@ async function main() {
   function vi(s) { const i = vorder.indexOf(s.variant); return i < 0 ? 50 : i; }
   const tabs = M.tabs.filter(t => Object.values(MAINS).some(s => s.tab === t));
   if (DS) tabs.push(...SPECIAL);
-  $('#tabs').innerHTML = tabs.map(t => `<button data-tab="${esc(t)}" class="${SPECIAL.includes(t) ? 'sp' : ''}">${esc(t)}<span class="n">${t === 'スタディ' ? DS.studies.length : t === '履歴' ? DS.main.length : Object.values(VIEWS).filter(v => v.tab === t).length}</span></button>`).join('');
+  $('#tabs').innerHTML = tabs.map(t => `<button data-tab="${esc(t)}" class="${SPECIAL.includes(t) ? 'sp' : ''}">${esc(t)}<span class="n">${t === 'スタディ' ? DS.studies.length : t === '履歴' ? DS.main.length : t === 'パース' && DS.views ? DS.views.length : Object.values(VIEWS).filter(v => v.tab === t).length}</span></button>`).join('');
   $$('#tabs button').forEach(b => b.onclick = () => { show(b.dataset.tab); history.replaceState(null, '', '#' + encodeURIComponent(b.dataset.tab)); window.scrollTo({ top: 0 }); });
   $$('.general .cform').forEach(f => f.addEventListener('submit', send));   // 全体へのひとこと（各図の欄は wire / wireDoc で付ける）
   const h = decodeURIComponent(location.hash.slice(1));
@@ -46,13 +49,13 @@ async function main() {
 function show(tab, focusSlot) {
   TAB = tab;
   $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === tab));
-  document.body.classList.toggle('hide-stale', !!localStorage.getItem('azumino_hidest') && !SPECIAL.includes(tab));
   if (tab === 'スタディ') return showStudies();
+  if (tab === 'パース' && DS && DS.views) return showPerse(focusSlot);
   if (tab === '履歴') return showHistory();
   const groups = (M.groups?.[tab] || []).filter(g => Object.values(VIEWS).some(v => v.tab === tab && v.group === g));
   const nst = Object.values(VIEWS).filter(v => v.tab === tab && viewStale(v)).length;
   $('#groups').innerHTML = groups.map((g, i) => `<a href="#g${i}" data-g="${i}">${esc(g)}</a>`).join('') +
-    (DS && nst && !isDoc(tab) ? `<label class="hidest"><input type="checkbox" id="hidest"${localStorage.getItem('azumino_hidest') ? ' checked' : ''}> 古い版の画角を隠す <span class="mono">${nst}</span></label>` : '');
+'';
   const hs = $('#hidest'); if (hs) hs.onchange = () => { hs.checked ? localStorage.setItem('azumino_hidest', '1') : localStorage.removeItem('azumino_hidest'); document.body.classList.toggle('hide-stale', hs.checked); };
   $$('#groups a').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById('g' + a.dataset.g).scrollIntoView({ behavior: 'smooth' }); });
   // 最近の更新（このタブ・直近 3 日）
@@ -63,7 +66,7 @@ function show(tab, focusSlot) {
   $('#main').innerHTML = (news.length ? `<details class="recent"><summary>最近の更新 <span class="mono">${news.length}</span></summary><ul>` +
       news.map(x => `<li><span class="d mono">${md(x.v.date)}</span><a href="#${esc(x.s.id)}" data-slot="${esc(x.s.id)}">${esc(x.s.view)}${x.s.variant ? '（' + esc(x.s.variant) + '）' : ''}</a> ${x.v.v > 1 ? '<span class="mono">v' + x.v.v + '</span>' : '新規'} ${dvHtml(x.v)} ${esc(x.v.note)}</li>`).join('') + '</ul></details>' : '') +
     groups.map((g, i) => {
-      const vs = Object.values(VIEWS).filter(v => v.tab === tab && v.group === g).sort((a, b) => isDoc(tab) ? a.order - b.order : (viewStale(a) - viewStale(b)) || a.order - b.order);   // いまの版の画角を先に
+      const vs = Object.values(VIEWS).filter(v => v.tab === tab && v.group === g).sort((a, b) => a.order - b.order);
       if (isDoc(tab))   // 図面: 1 冊の PDF のように、ファイルごとの全ページを下へ続けて並べる
         return `<section class="grp doc" id="g${i}"><h2>${esc(g)}<span class="n">${vs.length}</span></h2>${vs.flatMap(v => v.slots).map(docHtml).join('')}</section>`;
       return `<section class="grp" id="g${i}"><h2>${esc(g)}<span class="n">${vs.length}</span></h2><div class="views">${vs.map(viewHtml).join('')}</div></section>`;
@@ -145,7 +148,6 @@ function wire(el) {
     const latest = s.versions[s.versions.length - 1];
     $('.m', el).innerHTML = media(s, v);
     $('.meta', el).innerHTML = `v${v.v} · ${v.date}${v === latest ? (s.versions.length > 1 ? ' · <span class="latest">最新</span>' : '') : ' · 以前の版'} ${dvHtml(v)}`;
-    el.classList.toggle('stale', isStale(v));
     $('.note', el).textContent = v.note || '';
     $('.links', el).innerHTML = v.pdf ? `<a class="mono" href="${esc(v.pdf)}" target="_blank" rel="noopener">PDF ↗</a>` : '';
     $$('.hist figure', el).forEach(f => f.classList.toggle('on', +f.dataset.v === v.v));
@@ -156,7 +158,7 @@ function wire(el) {
   const pick = id => {
     cur = V.slots.find(x => x.id === id) || V.slots[0];
     $$('.vars button', el).forEach(b => b.classList.toggle('on', b.dataset.slot === cur.id));
-    $('.hist', el).innerHTML = cur.versions.length > 1 ? cur.versions.slice().reverse().map(x => `<figure data-v="${x.v}" class="${isStale(x) ? 'old' : ''}"><img src="${esc(x.thumb || x.file)}" alt=""><figcaption>v${x.v} ${md(x.date)}${dinfo(x) ? '<br>' + esc(shortLab(dinfo(x).label)) : ''}</figcaption></figure>`).join('') : '';
+    $('.hist', el).innerHTML = cur.versions.length > 1 ? cur.versions.slice().reverse().map(x => `<figure data-v="${x.v}" class=""><img src="${esc(x.thumb || x.file)}" alt=""><figcaption>v${x.v} ${md(x.date)}${dinfo(x) ? '<br>' + esc(shortLab(dinfo(x).label)) : ''}</figcaption></figure>`).join('') : '';
     $$('.hist figure', el).forEach(f => f.onclick = () => setVer(cur, cur.versions.find(x => x.v === +f.dataset.v)));
     setVer(cur, cur.versions[cur.versions.length - 1]);
   };
@@ -354,5 +356,127 @@ function showHistory() {
         ${im.length ? `<div class="himgs">${im.slice(0, 12).map(x => `<figure data-full="${esc(x.v.file)}" data-cap="${esc(x.s.view)}"><img loading="lazy" src="${esc(x.v.thumb || x.v.file)}" alt=""><figcaption>${esc(x.s.view)}${x.s.variant ? '（' + esc(x.s.variant) + '）' : ''}</figcaption></figure>`).join('')}${im.length > 12 ? `<span class="more mono">ほか ${im.length - 12}</span>` : ''}</div>` : ''}</div></li>`;
     }).join('') + '</ol>';
   $$('.himgs figure').forEach(f => f.onclick = () => { $('#lbimg').src = f.dataset.full; $('#lbopen').href = f.dataset.full; $('#lbcap').textContent = f.dataset.cap; $('#lb').hidden = false; });
+}
+// ================= パース: 定点（メイン画角）＋版を選ぶ帯 =================
+const VAR = { day: '昼', night: '夜' };
+const slotById = id => M.slots.find(x => x.id === id);
+function studyOf(slug) { return DS.studies.find(x => x.slug === slug); }
+function kvRender(kv, vk, sel) {
+  // 選んだ版で見せる 1 枚と、その状態。本線: その版までに本線で描いた最新。スタディ: そのスタディで描いたものがあればそれ
+  const sid = kv.slots[vk]; const s = sid && slotById(sid); if (!s) return { s: null };
+  const K = sel.study ? studyOf(sel.study).base_index : sel.main;
+  const mains = s.versions.filter(v => { const d = dinfo(v); return d && !d.study && d.main != null && d.main <= K; });
+  const base = mains[mains.length - 1] || null;
+  let why = [];
+  if (base) {
+    const R = dinfo(base).main;
+    for (const im of DS.impacts || []) if (im.index > R && im.index <= K) { const w = im.views?.[kv.id]?.[vk]; if (w) why.push(`${DS.main[im.index].label}: ${w.join('・')}`); }
+  }
+  let stv = null;
+  if (sel.study) { const cs = new Set(studyOf(sel.study).commits.map(c => c.commit)); const x = s.versions.filter(v => cs.has(v.design)); stv = x[x.length - 1] || null; }
+  return { s, base, why, stv };
+}
+function kvStatus(r, sel) {
+  if (!r.s || (!r.base && !r.stv)) return '<span class="ks none">まだ描いていません</span>';
+  if (r.stv) return `<span class="ks stu">このスタディで描いた · ${esc(shortLab(dinfo(r.stv).label))}</span>`;
+  const lab = dinfo(r.base)?.label || '';
+  if (r.why.length) {
+    const items = r.why.flatMap(w => w.split(': ')[1].split('・').map(x => x.replace(/（[A-Za-z]+）$/, '')));
+    const uniq = [...new Set(items)];
+    return `<span class="ks need">要更新</span> <span class="kw" title="${esc(r.why.join(' ／ '))}">${esc(lab)}で描画 → 写る変更: ${esc(uniq.slice(0, 2).join('・'))}${uniq.length > 2 ? ` ほか ${uniq.length - 2} 件` : ''}</span>`;
+  }
+  const K = sel.study ? studyOf(sel.study).base_index : sel.main;
+  const upto = DS.main[K]?.label || '';
+  return `<span class="ks ok">有効</span> <span class="kw">${esc(lab)}で描画${lab !== upto ? ` · ${esc(upto)}まで写る変更なし` : ''}</span>`;
+}
+
+function showPerse(focusSlot) {
+  SEL ||= { main: DS.head.index };
+  const st = SEL.study ? studyOf(SEL.study) : null;
+  $('#groups').innerHTML = '';
+  const chips = DS.main.slice().reverse().map(m => `<button class="vc${!SEL.study && SEL.main === m.index ? ' on' : ''}${m.kind === 'legacy' ? ' leg' : ''}" data-main="${m.index}">${esc(m.label)}<span class="mono">${md(m.date)}</span>${m.index === DS.head.index ? '<i>いま</i>' : ''}</button>`).join('') +
+    DS.studies.map(x => `<button class="vc stu${SEL.study === x.slug ? ' on' : ''}" data-study="${esc(x.slug)}">スタディ「${esc(x.title)}」<span class="mono">${esc(x.status)}</span></button>`).join('');
+  const groups = [...new Set(DS.views.map(v => v.group))];
+  const kvs = DS.views;
+  const cmp = !!(st && localStorage.getItem('azumino_cmp'));
+  const head = st
+    ? `<div class="vnote">スタディ「${esc(st.title)}」（${esc(st.base_label)} から・${esc(st.status)}${st.merged_label ? ' → ' + esc(st.merged_label) : ''}）を見ています。このスタディで描いた定点は差し替え、それ以外は本線のままです。<label><input type="checkbox" id="cmpchk"${cmp ? ' checked' : ''}> 本線と比べる</label></div>`
+    : `<div class="vnote">${esc(DS.main[SEL.main].label)}の定点です。描いたあとに写る変更がない画角は、前の版の画像のまま「有効」です。写る変更があったものだけ「要更新」になります。</div>`;
+  $('#main').innerHTML = `<div class="vbar">${chips}</div>${head}` +
+    groups.map(g => `<section class="grp kvg"><h2>${esc(g)}</h2><div class="kvgrid">${kvs.filter(v => v.group === g).map(v => kvHtml(v)).join('')}</div></section>`).join('') +
+    (st ? studyExtraHtml(st) : '') +
+    `<details class="allimgs" id="allimgs"><summary>すべての画像（定点のほかの画角・前の版）<span class="mono">${Object.values(VIEWS).filter(v => v.tab === 'パース' && !v.key.startsWith('study:')).length}</span></summary><div id="allbody"></div></details>`;
+  $$('.vbar .vc').forEach(b => b.onclick = () => { SEL = b.dataset.study ? { study: b.dataset.study } : { main: +b.dataset.main }; showPerse(); });
+  const cc = $('#cmpchk'); if (cc) cc.onchange = () => { cc.checked ? localStorage.setItem('azumino_cmp', '1') : localStorage.removeItem('azumino_cmp'); showPerse(); };
+  $$('.kv').forEach(el => kvWire(el, cmp));
+  if (st) $$('#stextra .view').forEach(el => wire(el));
+  // すべての画像: 開いたときに今までの並び（まとまり → 画角）を作る
+  const al = $('#allimgs');
+  al.addEventListener('toggle', () => { if (al.open && !$('#allbody').innerHTML) { $('#allbody').innerHTML = allHtml(); $$('#allbody .view').forEach(el => wire(el)); paintComments(); } });
+  if (focusSlot && !KVSLOT.test(focusSlot.id)) { al.open = true; setTimeout(() => focus(focusSlot.id), 80); }
+  paintComments();
+}
+
+function kvHtml(v) {
+  const n = String(DS.views.indexOf(v) + 1).padStart(2, '0');
+  const vk = Object.keys(v.slots);
+  return `<article class="kv" data-kv="${v.id}"><div class="m"></div>
+    <div class="row1"><h3><span class="no mono">${n}</span>${esc(v.name)}</h3>${vk.length > 1 ? `<div class="vars">${vk.map(k => `<button data-var="${k}">${VAR[k]}</button>`).join('')}</div>` : ''}</div>
+    <div class="kvst"></div><p class="note"></p>
+    <details class="talk"><summary>ひとこと<span class="n"></span></summary><div class="thread"></div>
+      <form class="cform"><input name="name" placeholder="名前" required><textarea name="text" rows="1" placeholder="この画角へのひとこと" required></textarea><input name="website" class="hp" tabindex="-1" autocomplete="off"><button>送る</button></form>
+    </details></article>`;
+}
+
+function kvWire(el, cmp) {
+  const v = DS.views.find(x => x.id === el.dataset.kv);
+  let vk = localStorage.getItem('azumino_kvvar') === 'night' && v.slots.night ? 'night' : 'day';
+  const img = (x, cap) => x ? `<figure class="kvimg"><img class="pic" loading="lazy" src="${esc(x.thumb || x.file)}" data-full="${esc(x.file)}" alt="${esc(v.name)}">${cap ? `<figcaption>${cap}</figcaption>` : ''}</figure>` : `<div class="kvnone">${cap ? cap + '：' : ''}まだ描いていません</div>`;
+  const paint = () => {
+    const r = kvRender(v, vk, SEL);
+    $$('.vars button', el).forEach(b => b.classList.toggle('on', b.dataset.var === vk));
+    const show_ = r.stv || r.base;
+    $('.m', el).innerHTML = cmp && r.stv ? `<div class="cmp">${img(r.base, '本線')}${img(r.stv, 'スタディ')}</div>` : img(show_);
+    $('.kvst', el).innerHTML = kvStatus(r, SEL);
+    $('.note', el).textContent = show_?.note || '';
+    el.classList.toggle('need', !r.stv && r.why?.length > 0);
+    el.classList.toggle('isstu', !!r.stv);
+    el.classList.toggle('dim', !!SEL.study && !r.stv);
+    const f = $('.cform', el); f.dataset.slot = r.s?.id || ''; f.dataset.v = show_?.v || '';
+    $('.thread', el).dataset.slot = r.s?.id || '';
+    paintComments();
+  };
+  $$('.vars button', el).forEach(b => b.onclick = () => { vk = b.dataset.var; localStorage.setItem('azumino_kvvar', vk); $$('.kv').forEach(e => e._paint && e._var !== vk && (e._setVar(vk))); paint(); });
+  el._setVar = k => { if (v.slots[k]) { vk = k; paint(); } };
+  el._paint = paint;
+  el.addEventListener('click', e => {
+    const im = e.target.closest('img.pic'); if (!im) return;
+    $('#lbimg').src = im.dataset.full; $('#lbopen').href = im.dataset.full; $('#lbcap').textContent = `${v.name}（${VAR[vk]}）`; $('#lb').hidden = false;
+  });
+  $('.cform', el).addEventListener('submit', send);
+  paint();
+}
+
+function studyExtraHtml(st) {
+  const cs = new Set(st.commits.map(c => c.commit));
+  const vs = {};
+  for (const s0 of M.slots) {
+    if (KVSLOT.test(s0.id)) continue;
+    const s = keepVers(s0, v => cs.has(v.design)); if (!s.versions.length) continue;
+    const k = `study:${st.slug}|${s.tab}|${s.group}|${s.view}`;
+    (vs[k] ||= { key: k, tab: s.tab, group: s.group, view: s.view, order: s.order ?? 999, slots: [] }).slots.push(s);
+  }
+  Object.assign(VIEWS, vs);
+  return `<section class="grp" id="stextra"><h2>このスタディの検討画像<span class="n">${Object.keys(vs).length}</span></h2>
+    <ol class="scommits">${st.commits.slice().reverse().map(c => `<li><span class="dv stu">${esc(shortLab(c.label))}</span> <span class="mono">${mdt(c.date)}</span> ${esc(c.subject)}</li>`).join('')}</ol>
+    <div class="views">${Object.values(vs).sort((a, b) => a.order - b.order).map(viewHtml).join('') || '<p class="empty">定点のほかに描いた画像はありません</p>'}</div></section>`;
+}
+
+function allHtml() {
+  const groups = (M.groups?.['パース'] || []).filter(g => Object.values(VIEWS).some(v => v.tab === 'パース' && v.group === g && !v.key.startsWith('study:')));
+  return groups.map(g => {
+    const vs = Object.values(VIEWS).filter(v => v.tab === 'パース' && v.group === g && !v.key.startsWith('study:')).sort((a, b) => a.order - b.order);
+    return `<section class="grp"><h2>${esc(g)}<span class="n">${vs.length}</span></h2><div class="views">${vs.map(viewHtml).join('')}</div></section>`;
+  }).join('');
 }
 main();

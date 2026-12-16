@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-16T10:23",
+ "updated": "2026-12-16T14:47",
  "cats": [
   "外観",
   "内観（昼）",
@@ -5099,6 +5099,1326 @@
    "tab": "資料",
    "group": "工房の断面スタディ",
    "view": "斜め方杖・西の方杖をそろえる"
+  },
+  {
+   "id": "kv01_day",
+   "title": "南西から",
+   "cat": "外観",
+   "order": 0,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "林の中に",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13cスタディ_林_外観_南西から.png",
+     "file": "img/ext_sw_day/2026-12-12_v1.png",
+     "thumb": "img/ext_sw_day/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "ext_sw_day"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-12",
+     "note": "クヌギ・コナラの林、下草",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_E1_外観_南西から.png",
+     "file": "img/ext_sw_day/2026-12-12_v2.png",
+     "thumb": "img/ext_sw_day/2026-12-12_v2_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "ext_sw_day"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv01_day.png",
+     "file": "img/kv01_day/2026-12-16_v3.png",
+     "thumb": "img/kv01_day/2026-12-16_v3_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "南西から",
+   "variant": "昼"
+  },
+  {
+   "id": "kv01_night",
+   "title": "南西から",
+   "cat": "外観",
+   "order": 0,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv01_night.png",
+     "file": "img/kv01_night/2026-12-16_v1.png",
+     "thumb": "img/kv01_night/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "南西から",
+   "variant": "夜"
+  },
+  {
+   "id": "kv02_day",
+   "title": "北から玄関ポーチ",
+   "cat": "外観",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "玄関の庇・ポーチ・袖壁",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_E4_外観_北から玄関ポーチ.png",
+     "file": "img/ext_n_porch_day/2026-12-12_v1.png",
+     "thumb": "img/ext_n_porch_day/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "ext_n_porch_day"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv02_day.png",
+     "file": "img/kv02_day/2026-12-16_v2.png",
+     "thumb": "img/kv02_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "北から玄関ポーチ",
+   "variant": "昼"
+  },
+  {
+   "id": "kv02_night",
+   "title": "北から玄関ポーチ",
+   "cat": "外観",
+   "order": 1,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv02_night.png",
+     "file": "img/kv02_night/2026-12-16_v1.png",
+     "thumb": "img/kv02_night/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "北から玄関ポーチ",
+   "variant": "夜"
+  },
+  {
+   "id": "kv03_day",
+   "title": "北西から北面",
+   "cat": "外観",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv03_day.png",
+     "file": "img/kv03_day/2026-12-16_v1.png",
+     "thumb": "img/kv03_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "北西から北面",
+   "variant": "昼"
+  },
+  {
+   "id": "kv03_night",
+   "title": "北西から北面",
+   "cat": "外観",
+   "order": 2,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv03_night.png",
+     "file": "img/kv03_night/2026-12-16_v1.png",
+     "thumb": "img/kv03_night/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "外観",
+   "view": "北西から北面",
+   "variant": "夜"
+  },
+  {
+   "id": "kv04_day",
+   "title": "暖炉側からキッチン・ダイニング",
+   "cat": "LDK・吹抜",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I1_内観_暖炉側からキッチンダイニング.png",
+     "file": "img/day_I1/2026-12-12_v1.png",
+     "thumb": "img/day_I1/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "day_I1"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv04_day.png",
+     "file": "img/kv04_day/2026-12-16_v2.png",
+     "thumb": "img/kv04_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "暖炉側からキッチン・ダイニング",
+   "variant": "昼"
+  },
+  {
+   "id": "kv04_night",
+   "title": "暖炉側からキッチン・ダイニング",
+   "cat": "LDK・吹抜",
+   "order": 3,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-12_v1.png",
+     "thumb": "img/night_N1/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "night_N1"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13g照明_N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-13_v2.png",
+     "thumb": "img/night_N1/2026-12-13_v2_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N1"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-13_v3.png",
+     "thumb": "img/night_N1/2026-12-13_v3_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N1"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N1_夜_暖炉側からキッチンダイニング.png",
+     "file": "img/night_N1/2026-12-14_v4.png",
+     "thumb": "img/night_N1/2026-12-14_v4_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N1"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv04_night.png",
+     "file": "img/kv04_night/2026-12-16_v5.png",
+     "thumb": "img/kv04_night/2026-12-16_v5_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "暖炉側からキッチン・ダイニング",
+   "variant": "夜"
+  },
+  {
+   "id": "kv05_day",
+   "title": "ダイニングから暖炉側",
+   "cat": "LDK・吹抜",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv05_day.png",
+     "file": "img/kv05_day/2026-12-16_v1.png",
+     "thumb": "img/kv05_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "ダイニングから暖炉側",
+   "variant": "昼"
+  },
+  {
+   "id": "kv05_night",
+   "title": "ダイニングから暖炉側",
+   "cat": "LDK・吹抜",
+   "order": 4,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N6_夜_ダイニングから暖炉側.png",
+     "file": "img/night_N6/2026-12-12_v1.png",
+     "thumb": "img/night_N6/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "night_N6"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N6_夜_ダイニングから暖炉側.png",
+     "file": "img/night_N6/2026-12-13_v2.png",
+     "thumb": "img/night_N6/2026-12-13_v2_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N6"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "プロジェクターの映像",
+     "source": "seed",
+     "orig": "N6_夜_ダイニングから暖炉側.png",
+     "file": "img/night_N6/2026-12-14_v3.png",
+     "thumb": "img/night_N6/2026-12-14_v3_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N6"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv05_night.png",
+     "file": "img/kv05_night/2026-12-16_v4.png",
+     "thumb": "img/kv05_night/2026-12-16_v4_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "ダイニングから暖炉側",
+   "variant": "夜"
+  },
+  {
+   "id": "kv06_day",
+   "title": "玄関からLDKに入ったところ",
+   "cat": "LDK・吹抜",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv06_day.png",
+     "file": "img/kv06_day/2026-12-16_v1.png",
+     "thumb": "img/kv06_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "玄関からLDKに入ったところ",
+   "variant": "昼"
+  },
+  {
+   "id": "kv06_night",
+   "title": "玄関からLDKに入ったところ",
+   "cat": "LDK・吹抜",
+   "order": 5,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "セティ・ちゃぶ台・プロジェクター",
+     "source": "seed",
+     "orig": "N14_夜_玄関からLDKに入ったところ.png",
+     "file": "img/night_N14/2026-12-14_v1.png",
+     "thumb": "img/night_N14/2026-12-14_v1_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N14"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv06_night.png",
+     "file": "img/kv06_night/2026-12-16_v2.png",
+     "thumb": "img/kv06_night/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "玄関からLDKに入ったところ",
+   "variant": "夜"
+  },
+  {
+   "id": "kv07_day",
+   "title": "吹抜を見上げる",
+   "cat": "LDK・吹抜",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv07_day.png",
+     "file": "img/kv07_day/2026-12-16_v1.png",
+     "thumb": "img/kv07_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "吹抜を見上げる",
+   "variant": "昼"
+  },
+  {
+   "id": "kv07_night",
+   "title": "吹抜を見上げる",
+   "cat": "LDK・吹抜",
+   "order": 6,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "F1_夜_1階から吹抜のファンとセティ.png",
+     "file": "img/night_F1/2026-12-13_v1.png",
+     "thumb": "img/night_F1/2026-12-13_v1_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_F1"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "棚は縦勝ち・縦ライン照明",
+     "source": "seed",
+     "orig": "F1_夜_1階から吹抜のファンとセティ.png",
+     "file": "img/night_F1/2026-12-14_v2.png",
+     "thumb": "img/night_F1/2026-12-14_v2_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_F1"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "F1_夜_1階から吹抜のファンとセティ.png",
+     "file": "img/night_F1/2026-12-16_v3.png",
+     "thumb": "img/night_F1/2026-12-16_v3_t.jpg",
+     "type": "image",
+     "design": "a021f479",
+     "from_slot": "night_F1"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv07_night.png",
+     "file": "img/kv07_night/2026-12-16_v4.png",
+     "thumb": "img/kv07_night/2026-12-16_v4_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "吹抜を見上げる",
+   "variant": "夜"
+  },
+  {
+   "id": "kv08_day",
+   "title": "LDKから北の棚とキャットウォーク",
+   "cat": "LDK・吹抜",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv08_day.png",
+     "file": "img/kv08_day/2026-12-16_v1.png",
+     "thumb": "img/kv08_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "LDKから北の棚とキャットウォーク",
+   "variant": "昼"
+  },
+  {
+   "id": "kv08_night",
+   "title": "LDKから北の棚とキャットウォーク",
+   "cat": "LDK・吹抜",
+   "order": 7,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N12_夜_LDKから北壁の棚とキャットウォーク.png",
+     "file": "img/night_N12/2026-12-14_v1.png",
+     "thumb": "img/night_N12/2026-12-14_v1_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N12"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv08_night.png",
+     "file": "img/kv08_night/2026-12-16_v2.png",
+     "thumb": "img/kv08_night/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "LDK・吹抜",
+   "view": "LDKから北の棚とキャットウォーク",
+   "variant": "夜"
+  },
+  {
+   "id": "kv09_day",
+   "title": "キッチン（横長窓と吊戸棚）",
+   "cat": "キッチン・ダイニング",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv09_day.png",
+     "file": "img/kv09_day/2026-12-16_v1.png",
+     "thumb": "img/kv09_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "キッチン（横長窓と吊戸棚）",
+   "variant": "昼"
+  },
+  {
+   "id": "kv09_night",
+   "title": "キッチン（横長窓と吊戸棚）",
+   "cat": "キッチン・ダイニング",
+   "order": 8,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13g照明_N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-13_v1.png",
+     "thumb": "img/night_N7/2026-12-13_v1_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N7"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-13_v2.png",
+     "thumb": "img/night_N7/2026-12-13_v2_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N7"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-14_v3.png",
+     "thumb": "img/night_N7/2026-12-14_v3_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N7"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-15",
+     "note": "W14 を柱の間いっぱい 1,235 に・カウンターに立ち上がり 100（下書き）",
+     "source": "",
+     "orig": "N7_夜_キッチン（横長窓と吊戸棚）.png",
+     "file": "img/night_N7/2026-12-15_v4.png",
+     "thumb": "img/night_N7/2026-12-15_v4_t.jpg",
+     "type": "image",
+     "design": "b03af06c",
+     "from_slot": "night_N7"
+    },
+    {
+     "v": 5,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv09_night.png",
+     "file": "img/kv09_night/2026-12-16_v5.png",
+     "thumb": "img/kv09_night/2026-12-16_v5_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "キッチン（横長窓と吊戸棚）",
+   "variant": "夜"
+  },
+  {
+   "id": "kv10_day",
+   "title": "ダイニングから南のデッキ",
+   "cat": "キッチン・ダイニング",
+   "order": 9,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I2_内観_ダイニングから南のデッキと林.png",
+     "file": "img/day_I2/2026-12-12_v1.png",
+     "thumb": "img/day_I2/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "day_I2"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv10_day.png",
+     "file": "img/kv10_day/2026-12-16_v2.png",
+     "thumb": "img/kv10_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "ダイニングから南のデッキ",
+   "variant": "昼"
+  },
+  {
+   "id": "kv10_night",
+   "title": "ダイニングから南のデッキ",
+   "cat": "キッチン・ダイニング",
+   "order": 9,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N2_夜_ダイニングから南のデッキ.png",
+     "file": "img/night_N2/2026-12-12_v1.png",
+     "thumb": "img/night_N2/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "night_N2"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N2_夜_ダイニングから南のデッキ.png",
+     "file": "img/night_N2/2026-12-13_v2.png",
+     "thumb": "img/night_N2/2026-12-13_v2_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N2"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv10_night.png",
+     "file": "img/kv10_night/2026-12-16_v3.png",
+     "thumb": "img/kv10_night/2026-12-16_v3_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "キッチン・ダイニング",
+   "view": "ダイニングから南のデッキ",
+   "variant": "夜"
+  },
+  {
+   "id": "kv11_day",
+   "title": "リビングから小さがり",
+   "cat": "小さがり",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv11_day.png",
+     "file": "img/kv11_day/2026-12-16_v1.png",
+     "thumb": "img/kv11_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "リビングから小さがり",
+   "variant": "昼"
+  },
+  {
+   "id": "kv11_night",
+   "title": "リビングから小さがり",
+   "cat": "小さがり",
+   "order": 10,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N11_夜_リビングから小さがり.png",
+     "file": "img/night_N11/2026-12-13_v1.png",
+     "thumb": "img/night_N11/2026-12-13_v1_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N11"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "畳・窓台の板・上枠の溝のライン照明",
+     "source": "seed",
+     "orig": "N11_夜_リビングから小さがり.png",
+     "file": "img/night_N11/2026-12-14_v2.png",
+     "thumb": "img/night_N11/2026-12-14_v2_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N11"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv11_night.png",
+     "file": "img/kv11_night/2026-12-16_v3.png",
+     "thumb": "img/kv11_night/2026-12-16_v3_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "リビングから小さがり",
+   "variant": "夜"
+  },
+  {
+   "id": "kv12_day",
+   "title": "小さがりに座って南西",
+   "cat": "小さがり",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I3_内観_小さがりに座って南西の林.png",
+     "file": "img/day_I3/2026-12-12_v1.png",
+     "thumb": "img/day_I3/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "day_I3"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv12_day.png",
+     "file": "img/kv12_day/2026-12-16_v2.png",
+     "thumb": "img/kv12_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "小さがりに座って南西",
+   "variant": "昼"
+  },
+  {
+   "id": "kv12_night",
+   "title": "小さがりに座って南西",
+   "cat": "小さがり",
+   "order": 11,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N3_夜_小さがりに座って南西.png",
+     "file": "img/night_N3/2026-12-12_v1.png",
+     "thumb": "img/night_N3/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "night_N3"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N3_夜_小さがりに座って南西.png",
+     "file": "img/night_N3/2026-12-13_v2.png",
+     "thumb": "img/night_N3/2026-12-13_v2_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N3"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "ライン照明 5° 内側",
+     "source": "seed",
+     "orig": "N3_夜_小さがりに座って南西.png",
+     "file": "img/night_N3/2026-12-14_v3.png",
+     "thumb": "img/night_N3/2026-12-14_v3_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N3"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv12_night.png",
+     "file": "img/kv12_night/2026-12-16_v4.png",
+     "thumb": "img/kv12_night/2026-12-16_v4_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "小さがり",
+   "view": "小さがりに座って南西",
+   "variant": "夜"
+  },
+  {
+   "id": "kv13_day",
+   "title": "廊下の奥の窓と緑",
+   "cat": "廊下・寝室・玄関",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv13_day.png",
+     "file": "img/kv13_day/2026-12-16_v1.png",
+     "thumb": "img/kv13_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "廊下・寝室・玄関",
+   "view": "廊下の奥の窓と緑",
+   "variant": "昼"
+  },
+  {
+   "id": "kv13_night",
+   "title": "廊下の奥の窓と緑",
+   "cat": "廊下・寝室・玄関",
+   "order": 12,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N8_夜_LDKから廊下側.png",
+     "file": "img/night_N8/2026-12-13_v1.png",
+     "thumb": "img/night_N8/2026-12-13_v1_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N8"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv13_night.png",
+     "file": "img/kv13_night/2026-12-16_v2.png",
+     "thumb": "img/kv13_night/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "廊下・寝室・玄関",
+   "view": "廊下の奥の窓と緑",
+   "variant": "夜"
+  },
+  {
+   "id": "kv14_day",
+   "title": "寝室から南東の林",
+   "cat": "廊下・寝室・玄関",
+   "order": 13,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I5_内観_寝室から南東の林.png",
+     "file": "img/day_I5/2026-12-12_v1.png",
+     "thumb": "img/day_I5/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "day_I5"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv14_day.png",
+     "file": "img/kv14_day/2026-12-16_v2.png",
+     "thumb": "img/kv14_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "廊下・寝室・玄関",
+   "view": "寝室から南東の林",
+   "variant": "昼"
+  },
+  {
+   "id": "kv14_night",
+   "title": "寝室から南東の林",
+   "cat": "廊下・寝室・玄関",
+   "order": 13,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv14_night.png",
+     "file": "img/kv14_night/2026-12-16_v1.png",
+     "thumb": "img/kv14_night/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "廊下・寝室・玄関",
+   "view": "寝室から南東の林",
+   "variant": "夜"
+  },
+  {
+   "id": "kv15_day",
+   "title": "玄関を入ってすぐ",
+   "cat": "廊下・寝室・玄関",
+   "order": 14,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "v13m・低画質",
+     "source": "seed",
+     "orig": "D1_玄関を入ってすぐ.png",
+     "file": "img/day_D1/2026-12-13_v1.png",
+     "thumb": "img/day_D1/2026-12-13_v1_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "day_D1"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv15_day.png",
+     "file": "img/kv15_day/2026-12-16_v2.png",
+     "thumb": "img/kv15_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "廊下・寝室・玄関",
+   "view": "玄関を入ってすぐ",
+   "variant": "昼"
+  },
+  {
+   "id": "kv15_night",
+   "title": "玄関を入ってすぐ",
+   "cat": "廊下・寝室・玄関",
+   "order": 14,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv15_night.png",
+     "file": "img/kv15_night/2026-12-16_v1.png",
+     "thumb": "img/kv15_night/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "廊下・寝室・玄関",
+   "view": "玄関を入ってすぐ",
+   "variant": "夜"
+  },
+  {
+   "id": "kv16_day",
+   "title": "2階から吹抜と南の窓",
+   "cat": "2階",
+   "order": 15,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v13c",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c林_I4_内観_2Fから吹抜と南の窓越しの林.png",
+     "file": "img/day_I4/2026-12-12_v1.png",
+     "thumb": "img/day_I4/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "day_I4"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv16_day.png",
+     "file": "img/kv16_day/2026-12-16_v2.png",
+     "thumb": "img/kv16_day/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階",
+   "view": "2階から吹抜と南の窓",
+   "variant": "昼"
+  },
+  {
+   "id": "kv16_night",
+   "title": "2階から吹抜と南の窓",
+   "cat": "2階",
+   "order": 15,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "",
+     "source": "seed",
+     "orig": "261212_安曇野の家_v13c照明_N4_夜_2Fから吹抜と南の窓.png",
+     "file": "img/night_N4/2026-12-12_v1.png",
+     "thumb": "img/night_N4/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc",
+     "from_slot": "night_N4"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N4_夜_2Fから吹抜と南の窓.png",
+     "file": "img/night_N4/2026-12-13_v2.png",
+     "thumb": "img/night_N4/2026-12-13_v2_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N4"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N4_夜_2Fから吹抜と南の窓.png",
+     "file": "img/night_N4/2026-12-14_v3.png",
+     "thumb": "img/night_N4/2026-12-14_v3_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N4"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv16_night.png",
+     "file": "img/kv16_night/2026-12-16_v4.png",
+     "thumb": "img/kv16_night/2026-12-16_v4_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階",
+   "view": "2階から吹抜と南の窓",
+   "variant": "夜"
+  },
+  {
+   "id": "kv17_day",
+   "title": "フリースペースから北の壁の鏡",
+   "cat": "2階",
+   "order": 16,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv17_day.png",
+     "file": "img/kv17_day/2026-12-16_v1.png",
+     "thumb": "img/kv17_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階",
+   "view": "フリースペースから北の壁の鏡",
+   "variant": "昼"
+  },
+  {
+   "id": "kv17_night",
+   "title": "フリースペースから北の壁の鏡",
+   "cat": "2階",
+   "order": 16,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-15",
+     "note": "北の窓W17を東へ910ずらし、棟から東へ1,820を天井いっぱいまで鏡シートに。勾配天井なりのレール＋スポット4と子供部屋側のレールを点灯",
+     "source": "",
+     "orig": "N18_夜_フリースペースから北の壁の鏡.png",
+     "file": "img/night_N18/2026-12-15_v1.png",
+     "thumb": "img/night_N18/2026-12-15_v1_t.jpg",
+     "type": "image",
+     "design": "b03af06c",
+     "from_slot": "night_N18"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N18_夜_フリースペースから北の壁の鏡.png",
+     "file": "img/night_N18/2026-12-16_v2.png",
+     "thumb": "img/night_N18/2026-12-16_v2_t.jpg",
+     "type": "image",
+     "design": "a021f479",
+     "from_slot": "night_N18"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv17_night.png",
+     "file": "img/kv17_night/2026-12-16_v3.png",
+     "thumb": "img/kv17_night/2026-12-16_v3_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階",
+   "view": "フリースペースから北の壁の鏡",
+   "variant": "夜"
+  },
+  {
+   "id": "kv18_day",
+   "title": "階段を上がった正面の角",
+   "cat": "2階",
+   "order": 17,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv18_day.png",
+     "file": "img/kv18_day/2026-12-16_v1.png",
+     "thumb": "img/kv18_day/2026-12-16_v1_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階",
+   "view": "階段を上がった正面の角",
+   "variant": "昼"
+  },
+  {
+   "id": "kv18_night",
+   "title": "階段を上がった正面の角",
+   "cat": "2階",
+   "order": 17,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-13",
+     "note": "",
+     "source": "seed",
+     "orig": "261213_安曇野の家_v13h照明_N9_夜_2F階段を上がった正面の角.png",
+     "file": "img/night_N9/2026-12-13_v1.png",
+     "thumb": "img/night_N9/2026-12-13_v1_t.jpg",
+     "type": "image",
+     "design": "f7c5cfe8",
+     "from_slot": "night_N9"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-14",
+     "note": "",
+     "source": "seed",
+     "orig": "N9_夜_2F階段を上がった正面の角.png",
+     "file": "img/night_N9/2026-12-14_v2.png",
+     "thumb": "img/night_N9/2026-12-14_v2_t.jpg",
+     "type": "image",
+     "design": "c554640a",
+     "from_slot": "night_N9"
+    },
+    {
+     "v": 3,
+     "date": "2026-12-16",
+     "note": "2階の照明を決定（下書き）: 東の壁の棚の上の間接ライン（Y6より南）・棟の梁の下にレール＋SP4（カウンター）・子ども部屋の上に勾配なりのレール＋SP7（鏡の前）",
+     "source": "",
+     "orig": "N9_夜_2F階段を上がった正面の角.png",
+     "file": "img/night_N9/2026-12-16_v3.png",
+     "thumb": "img/night_N9/2026-12-16_v3_t.jpg",
+     "type": "image",
+     "design": "a021f479",
+     "from_slot": "night_N9"
+    },
+    {
+     "v": 4,
+     "date": "2026-12-16",
+     "note": "定点（本線 第1版で描画・下書き）",
+     "source": "",
+     "orig": "kv18_night.png",
+     "file": "img/kv18_night/2026-12-16_v4.png",
+     "thumb": "img/kv18_night/2026-12-16_v4_t.jpg",
+     "type": "image",
+     "design": "a021f479"
+    }
+   ],
+   "tab": "パース",
+   "group": "2階",
+   "view": "階段を上がった正面の角",
+   "variant": "夜"
   }
  ],
  "tabs": [
@@ -5117,7 +6437,9 @@
    "玄関・寝室",
    "照明の比較",
    "動画",
-   "工房"
+   "工房",
+   "廊下・寝室・玄関",
+   "2階"
   ],
   "図面": [
    "表紙・概要",

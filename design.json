@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T11:37",
+ "generated": "2026-12-16T14:47",
  "head": {
   "commit": "a021f479",
   "label": "本線 第1版",
@@ -124,6 +124,21 @@
   }
  ],
  "commits": {
+  "e4376c51": {
+   "label": "本線 第1版",
+   "main": 4,
+   "study": null
+  },
+  "acb4f7df": {
+   "label": "本線 第1版",
+   "main": 4,
+   "study": null
+  },
+  "1c15a4be": {
+   "label": "本線 第1版",
+   "main": 4,
+   "study": null
+  },
   "32a2d5ad": {
    "label": "本線 第1版",
    "main": 4,
@@ -194,5 +209,1247 @@
    "main": 0,
    "study": null
   }
- }
+ },
+ "views": [
+  {
+   "id": "kv01",
+   "group": "外観",
+   "name": "南西から",
+   "kind": "ext",
+   "slots": {
+    "day": "kv01_day",
+    "night": "kv01_night"
+   }
+  },
+  {
+   "id": "kv02",
+   "group": "外観",
+   "name": "北から玄関ポーチ",
+   "kind": "ext",
+   "slots": {
+    "day": "kv02_day",
+    "night": "kv02_night"
+   }
+  },
+  {
+   "id": "kv03",
+   "group": "外観",
+   "name": "北西から北面",
+   "kind": "ext",
+   "slots": {
+    "day": "kv03_day",
+    "night": "kv03_night"
+   }
+  },
+  {
+   "id": "kv04",
+   "group": "LDK・吹抜",
+   "name": "暖炉側からキッチン・ダイニング",
+   "kind": "int",
+   "slots": {
+    "day": "kv04_day",
+    "night": "kv04_night"
+   }
+  },
+  {
+   "id": "kv05",
+   "group": "LDK・吹抜",
+   "name": "ダイニングから暖炉側",
+   "kind": "int",
+   "slots": {
+    "day": "kv05_day",
+    "night": "kv05_night"
+   }
+  },
+  {
+   "id": "kv06",
+   "group": "LDK・吹抜",
+   "name": "玄関からLDKに入ったところ",
+   "kind": "int",
+   "slots": {
+    "day": "kv06_day",
+    "night": "kv06_night"
+   }
+  },
+  {
+   "id": "kv07",
+   "group": "LDK・吹抜",
+   "name": "吹抜を見上げる",
+   "kind": "int",
+   "slots": {
+    "day": "kv07_day",
+    "night": "kv07_night"
+   }
+  },
+  {
+   "id": "kv08",
+   "group": "LDK・吹抜",
+   "name": "LDKから北の棚とキャットウォーク",
+   "kind": "int",
+   "slots": {
+    "day": "kv08_day",
+    "night": "kv08_night"
+   }
+  },
+  {
+   "id": "kv09",
+   "group": "キッチン・ダイニング",
+   "name": "キッチン（横長窓と吊戸棚）",
+   "kind": "int",
+   "slots": {
+    "day": "kv09_day",
+    "night": "kv09_night"
+   }
+  },
+  {
+   "id": "kv10",
+   "group": "キッチン・ダイニング",
+   "name": "ダイニングから南のデッキ",
+   "kind": "int",
+   "slots": {
+    "day": "kv10_day",
+    "night": "kv10_night"
+   }
+  },
+  {
+   "id": "kv11",
+   "group": "小さがり",
+   "name": "リビングから小さがり",
+   "kind": "int",
+   "slots": {
+    "day": "kv11_day",
+    "night": "kv11_night"
+   }
+  },
+  {
+   "id": "kv12",
+   "group": "小さがり",
+   "name": "小さがりに座って南西",
+   "kind": "int",
+   "slots": {
+    "day": "kv12_day",
+    "night": "kv12_night"
+   }
+  },
+  {
+   "id": "kv13",
+   "group": "廊下・寝室・玄関",
+   "name": "廊下の奥の窓と緑",
+   "kind": "int",
+   "slots": {
+    "day": "kv13_day",
+    "night": "kv13_night"
+   }
+  },
+  {
+   "id": "kv14",
+   "group": "廊下・寝室・玄関",
+   "name": "寝室から南東の林",
+   "kind": "int",
+   "slots": {
+    "day": "kv14_day",
+    "night": "kv14_night"
+   }
+  },
+  {
+   "id": "kv15",
+   "group": "廊下・寝室・玄関",
+   "name": "玄関を入ってすぐ",
+   "kind": "int",
+   "slots": {
+    "day": "kv15_day",
+    "night": "kv15_night"
+   }
+  },
+  {
+   "id": "kv16",
+   "group": "2階",
+   "name": "2階から吹抜と南の窓",
+   "kind": "int",
+   "slots": {
+    "day": "kv16_day",
+    "night": "kv16_night"
+   }
+  },
+  {
+   "id": "kv17",
+   "group": "2階",
+   "name": "フリースペースから北の壁の鏡",
+   "kind": "int",
+   "slots": {
+    "day": "kv17_day",
+    "night": "kv17_night"
+   }
+  },
+  {
+   "id": "kv18",
+   "group": "2階",
+   "name": "階段を上がった正面の角",
+   "kind": "int",
+   "slots": {
+    "day": "kv18_day",
+    "night": "kv18_night"
+   }
+  },
+  {
+   "id": "kv19",
+   "group": "工房",
+   "name": "外観・西から（道路側）",
+   "kind": "kobo",
+   "slots": {
+    "day": "kobo_open_w"
+   }
+  },
+  {
+   "id": "kv20",
+   "group": "工房",
+   "name": "内観・東から西",
+   "kind": "kobo",
+   "slots": {
+    "day": "kobo_open_int_e2w"
+   }
+  }
+ ],
+ "impacts": [
+  {
+   "index": 1,
+   "commit": "f7c5cfe8",
+   "views": {
+    "kv01": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "Furniture",
+      "OuterWall",
+      "W10（Window）",
+      "W11（Window）",
+      "W12（Window）"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "Furniture",
+      "OuterWall",
+      "W10（Window）",
+      "W11（Window）",
+      "W12（Window）"
+     ]
+    },
+    "kv02": {
+     "day": [
+      "D1（Door）",
+      "OuterWall",
+      "W15（Window）",
+      "W16（Window）",
+      "W17（Window）",
+      "W1（Window）"
+     ],
+     "night": [
+      "D1（Door）",
+      "OuterWall",
+      "W15（Window）",
+      "W16（Window）",
+      "W17（Window）",
+      "W1（Window）"
+     ]
+    },
+    "kv03": {
+     "day": [
+      "D1（Door）",
+      "OuterWall",
+      "W12（Window）",
+      "W13（Window）",
+      "W14（Window）",
+      "W15（Window）"
+     ],
+     "night": [
+      "D1（Door）",
+      "OuterWall",
+      "W12（Window）",
+      "W13（Window）",
+      "W14（Window）",
+      "W15（Window）"
+     ]
+    },
+    "kv04": {
+     "day": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W10（Window）",
+      "W11（Window）",
+      "W12（Window）",
+      "W13（Window）",
+      "W14（Window）"
+     ],
+     "night": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W10（Window）",
+      "W11（Window）",
+      "W12（Window）",
+      "W13（Window）",
+      "W14（Window）"
+     ]
+    },
+    "kv05": {
+     "day": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W21（Window）",
+      "W6（Window）",
+      "X5（Structure）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 2（Lighting）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 3（Lighting）"
+     ],
+     "night": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W21（Window）",
+      "W6（Window）",
+      "X5（Structure）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 2（Lighting）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 3（Lighting）"
+     ]
+    },
+    "kv06": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W10（Window）",
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W10（Window）",
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）"
+     ]
+    },
+    "kv07": {
+     "day": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "Furniture",
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）",
+      "W24（Window）"
+     ],
+     "night": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "Furniture",
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）",
+      "W24（Window）"
+     ]
+    },
+    "kv08": {
+     "day": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W14（Window）",
+      "WD1（Fitting）",
+      "X5（Structure）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 1（Lighting）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 2（Lighting）"
+     ],
+     "night": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "W14（Window）",
+      "WD1（Fitting）",
+      "X5（Structure）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 1（Lighting）",
+      "アッパースポット（キャットウォークの南の縁）北壁の棚 2（Lighting）"
+     ]
+    },
+    "kv09": {
+     "day": [
+      "W13（Window）",
+      "W14（Window）",
+      "WD1（Fitting）",
+      "コンロ前の壁の南端（Structure）",
+      "ダウンライト φ50 キッチンの通路の真上（Lighting）",
+      "ダウンライト φ50 吊戸棚の下（壁側カウンター）（Lighting）"
+     ],
+     "night": [
+      "W13（Window）",
+      "W14（Window）",
+      "WD1（Fitting）",
+      "コンロ前の壁の南端（Structure）",
+      "ダウンライト φ50 キッチンの通路の真上（Lighting）",
+      "ダウンライト φ50 吊戸棚の下（壁側カウンター）（Lighting）"
+     ]
+    },
+    "kv10": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "W10（Window）",
+      "W12（Window）",
+      "W13（Window）",
+      "W24（Window）",
+      "W25（Window）"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "W10（Window）",
+      "W12（Window）",
+      "W13（Window）",
+      "W24（Window）",
+      "W25（Window）"
+     ]
+    },
+    "kv11": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "W10（Window）",
+      "W11（Window）",
+      "W26（Window）",
+      "枝の手すり照明（階段）弱めにぼんやり（Lighting）",
+      "読書灯（スイングアーム＋Toldbod 170）小さがり北の短い壁・階段脇の腰掛けを照らす（Lighting）"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "W10（Window）",
+      "W11（Window）",
+      "W26（Window）",
+      "枝の手すり照明（階段）弱めにぼんやり（Lighting）",
+      "読書灯（スイングアーム＋Toldbod 170）小さがり北の短い壁・階段脇の腰掛けを照らす（Lighting）"
+     ]
+    },
+    "kv12": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "W10（Window）",
+      "W11（Window）",
+      "間接照明（小さがりの窓台の下・床を照らす）1900K 相当・さらに控えめ（Lighting）"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "W10（Window）",
+      "W11（Window）",
+      "間接照明（小さがりの窓台の下・床を照らす）1900K 相当・さらに控えめ（Lighting）"
+     ]
+    },
+    "kv13": {
+     "day": [
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）",
+      "W24（Window）",
+      "W6（Window）",
+      "カウンター（吹抜側）（Furniture）"
+     ],
+     "night": [
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）",
+      "W24（Window）",
+      "W6（Window）",
+      "カウンター（吹抜側）（Furniture）"
+     ]
+    },
+    "kv14": {
+     "day": [
+      "W8（Window）",
+      "W9（Window）",
+      "電球ブラケット 寝室（Lighting）"
+     ],
+     "night": [
+      "W8（Window）",
+      "W9（Window）",
+      "電球ブラケット 寝室（Lighting）"
+     ]
+    },
+    "kv15": {
+     "day": [
+      "W26（Window）",
+      "WD1（Fitting）",
+      "キャットウォーク床（Catwalk）",
+      "丸いブラケット（LDK 北の壁・玄関と WIC の扉の間）（Lighting）",
+      "人感センサー付ダウンライト 玄関（Lighting）",
+      "北壁の棚（Catwalk）"
+     ],
+     "night": [
+      "W26（Window）",
+      "WD1（Fitting）",
+      "キャットウォーク床（Catwalk）",
+      "丸いブラケット（LDK 北の壁・玄関と WIC の扉の間）（Lighting）",
+      "人感センサー付ダウンライト 玄関（Lighting）",
+      "北壁の棚（Catwalk）"
+     ]
+    },
+    "kv16": {
+     "day": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "Furniture",
+      "W12（Window）",
+      "W13（Window）",
+      "W21（Window）",
+      "W22（Window）"
+     ],
+     "night": [
+      "AKARI φ800 ペンダント（吹抜・大）（Lighting）",
+      "Furniture",
+      "W12（Window）",
+      "W13（Window）",
+      "W21（Window）",
+      "W22（Window）"
+     ]
+    },
+    "kv17": {
+     "day": [
+      "Furniture",
+      "OuterWall",
+      "W16（Window）",
+      "W17（Window）",
+      "W18（Window）",
+      "W27（Window）"
+     ],
+     "night": [
+      "Furniture",
+      "OuterWall",
+      "W16（Window）",
+      "W17（Window）",
+      "W18（Window）",
+      "W27（Window）"
+     ]
+    },
+    "kv18": {
+     "day": [
+      "Furniture",
+      "W20（Window）",
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）",
+      "カウンター（吹抜側）（Furniture）"
+     ],
+     "night": [
+      "Furniture",
+      "W20（Window）",
+      "W21（Window）",
+      "W22（Window）",
+      "W23（Window）",
+      "カウンター（吹抜側）（Furniture）"
+     ]
+    }
+   },
+   "n": 142
+  },
+  {
+   "index": 2,
+   "commit": "c554640a",
+   "views": {
+    "kv01": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "InnerWall"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "InnerWall"
+     ]
+    },
+    "kv02": {
+     "day": [
+      "D1（Door）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W15（Window）",
+      "W16（Window）"
+     ],
+     "night": [
+      "D1（Door）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W15（Window）",
+      "W16（Window）"
+     ]
+    },
+    "kv03": {
+     "day": [
+      "D1（Door）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W12（Window）",
+      "W13（Window）"
+     ],
+     "night": [
+      "D1（Door）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W12（Window）",
+      "W13（Window）"
+     ]
+    },
+    "kv04": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D2（Door）",
+      "Floor",
+      "Furniture",
+      "Room",
+      "W10（Window）"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D2（Door）",
+      "Floor",
+      "Furniture",
+      "Room",
+      "W10（Window）"
+     ]
+    },
+    "kv05": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D3（Door）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W21（Window）"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D3（Door）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W21（Window）"
+     ]
+    },
+    "kv06": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "D3（Door）",
+      "Floor",
+      "Furniture"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "D3（Door）",
+      "Floor",
+      "Furniture"
+     ]
+    },
+    "kv07": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "InnerWall",
+      "Room"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "InnerWall",
+      "Room"
+     ]
+    },
+    "kv08": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W14（Window）",
+      "WD12（Fitting）"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "Floor",
+      "InnerWall",
+      "Room",
+      "W14（Window）",
+      "WD12（Fitting）"
+     ]
+    },
+    "kv09": {
+     "day": [
+      "Floor",
+      "W13（Window）",
+      "W14（Window）",
+      "ペンダント（Toldbod 170 型）キッチンカウンターのシンクの真上（Lighting）",
+      "ペンダント（Toldbod 170 型）キッチンカウンターの作業台の真上（Lighting）",
+      "ペンダント（調光なし・DL と同じ回路 Toldbod 170 型）キッチンカウンターのシンクの真上（Lighting）"
+     ],
+     "night": [
+      "Floor",
+      "W13（Window）",
+      "W14（Window）",
+      "ペンダント（Toldbod 170 型）キッチンカウンターのシンクの真上（Lighting）",
+      "ペンダント（Toldbod 170 型）キッチンカウンターの作業台の真上（Lighting）",
+      "ペンダント（調光なし・DL と同じ回路 Toldbod 170 型）キッチンカウンターのシンクの真上（Lighting）"
+     ]
+    },
+    "kv10": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "Floor",
+      "Furniture",
+      "Room"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "Floor",
+      "Furniture",
+      "Room"
+     ]
+    },
+    "kv11": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "Floor",
+      "Furniture",
+      "W10（Window）"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "D2（Door）",
+      "Floor",
+      "Furniture",
+      "W10（Window）"
+     ]
+    },
+    "kv12": {
+     "day": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "Floor",
+      "Furniture",
+      "W10（Window）",
+      "W11（Window）",
+      "ライン照明（小さがりの窓の上枠の下面の溝 15×30 に埋め込み・壁の芯から 210）配光約 28° を 10° 内側へ・窓台を机として照らす・3700K 相当（Lighting）"
+     ],
+     "night": [
+      "AKARI 1A スタンド（小さがりの窓台・東の角）（Lighting）",
+      "Floor",
+      "Furniture",
+      "W10（Window）",
+      "W11（Window）",
+      "ライン照明（小さがりの窓の上枠の下面の溝 15×30 に埋め込み・壁の芯から 210）配光約 28° を 10° 内側へ・窓台を机として照らす・3700K 相当（Lighting）"
+     ]
+    },
+    "kv13": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "Room",
+      "W21（Window）"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "Room",
+      "W21（Window）"
+     ]
+    },
+    "kv14": {
+     "day": [
+      "W8（Window）",
+      "W9（Window）"
+     ],
+     "night": [
+      "W8（Window）",
+      "W9（Window）"
+     ]
+    },
+    "kv15": {
+     "day": [
+      "Floor",
+      "InnerWall",
+      "W26（Window）",
+      "人感センサー付ダウンライト 玄関（Lighting）",
+      "人感センサー付ダウンライト 玄関（壁のスイッチで元の入切）（Lighting）",
+      "北壁の棚（Catwalk）"
+     ],
+     "night": [
+      "Floor",
+      "InnerWall",
+      "W26（Window）",
+      "人感センサー付ダウンライト 玄関（Lighting）",
+      "人感センサー付ダウンライト 玄関（壁のスイッチで元の入切）（Lighting）",
+      "北壁の棚（Catwalk）"
+     ]
+    },
+    "kv16": {
+     "day": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D2（Door）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "Room"
+     ],
+     "night": [
+      "1人掛け（ジョージ・ナカシマ風）（Furniture）",
+      "D2（Door）",
+      "D3（Door）",
+      "Floor",
+      "Furniture",
+      "Room"
+     ]
+    },
+    "kv17": {
+     "day": [
+      "InnerWall",
+      "Room",
+      "W16（Window）",
+      "W17（Window）",
+      "W18（Window）",
+      "W27（Window）"
+     ],
+     "night": [
+      "InnerWall",
+      "Room",
+      "W16（Window）",
+      "W17（Window）",
+      "W18（Window）",
+      "W27（Window）"
+     ]
+    },
+    "kv18": {
+     "day": [
+      "D3（Door）",
+      "Furniture",
+      "Room",
+      "W20（Window）",
+      "W21（Window）",
+      "W22（Window）"
+     ],
+     "night": [
+      "D3（Door）",
+      "Furniture",
+      "Room",
+      "W20（Window）",
+      "W21（Window）",
+      "W22（Window）"
+     ]
+    }
+   },
+   "n": 131
+  },
+  {
+   "index": 3,
+   "commit": "b03af06c",
+   "views": {
+    "kv01": {
+     "day": [
+      "D3（Door）",
+      "W14（Window）",
+      "W20（Window）",
+      "W7（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "W14（Window）",
+      "W20（Window）",
+      "W7（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）"
+     ]
+    },
+    "kv02": {
+     "day": [
+      "W17（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）"
+     ],
+     "night": [
+      "W17（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）"
+     ]
+    },
+    "kv03": {
+     "day": [
+      "W14（Window）",
+      "W17（Window）",
+      "W18（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "合板＋片筋かい（Bracing）"
+     ],
+     "night": [
+      "W14（Window）",
+      "W17（Window）",
+      "W18（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "合板＋片筋かい（Bracing）"
+     ]
+    },
+    "kv04": {
+     "day": [
+      "W14（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "腰壁（アイランド南）側板の立ち上がり 天板＋100（Furniture）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）"
+     ],
+     "night": [
+      "W14（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "腰壁（アイランド南）側板の立ち上がり 天板＋100（Furniture）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）"
+     ]
+    },
+    "kv05": {
+     "day": [
+      "D3（Door）",
+      "W6（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "W6（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ]
+    },
+    "kv06": {
+     "day": [
+      "D3（Door）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ]
+    },
+    "kv07": {
+     "day": [
+      "D3（Door）",
+      "W20（Window）",
+      "W6（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "合板＋片筋かい（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "W20（Window）",
+      "W6（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "合板＋片筋かい（Bracing）"
+     ]
+    },
+    "kv08": {
+     "day": [
+      "W14（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "腰壁（アイランド南）側板の立ち上がり 天板＋100（Furniture）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "W14（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "腰壁（アイランド南）側板の立ち上がり 天板＋100（Furniture）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）",
+      "鋼製ブレース（Bracing）"
+     ]
+    },
+    "kv09": {
+     "day": [
+      "W14（Window）",
+      "合板（Bracing）",
+      "腰壁（アイランド南）側板の立ち上がり 天板＋100（Furniture）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）"
+     ],
+     "night": [
+      "W14（Window）",
+      "合板（Bracing）",
+      "腰壁（アイランド南）側板の立ち上がり 天板＋100（Furniture）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）"
+     ]
+    },
+    "kv10": {
+     "day": [
+      "合板（Bracing）"
+     ],
+     "night": [
+      "合板（Bracing）"
+     ]
+    },
+    "kv11": {
+     "day": [
+      "合板（Bracing）"
+     ],
+     "night": [
+      "合板（Bracing）"
+     ]
+    },
+    "kv12": {
+     "day": [
+      "合板（Bracing）"
+     ],
+     "night": [
+      "合板（Bracing）"
+     ]
+    },
+    "kv13": {
+     "day": [
+      "D3（Door）",
+      "W6（Window）",
+      "たすき筋かい（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "W6（Window）",
+      "たすき筋かい（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ]
+    },
+    "kv14": {
+     "day": [
+      "合板（Bracing）"
+     ],
+     "night": [
+      "合板（Bracing）"
+     ]
+    },
+    "kv15": {
+     "day": [
+      "たすき筋かい（Bracing）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）"
+     ],
+     "night": [
+      "たすき筋かい（Bracing）",
+      "腰壁（アイランド東）側板の立ち上がり 天板＋100（Furniture）"
+     ]
+    },
+    "kv16": {
+     "day": [
+      "D3（Door）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ]
+    },
+    "kv17": {
+     "day": [
+      "W17（Window）",
+      "W18（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "合板＋片筋かい（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "W17（Window）",
+      "W18（Window）",
+      "たすき筋かい（Bracing）",
+      "合板（Bracing）",
+      "合板＋片筋かい（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ]
+    },
+    "kv18": {
+     "day": [
+      "D3（Door）",
+      "W20（Window）",
+      "たすき筋かい（Bracing）",
+      "合板＋片筋かい（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ],
+     "night": [
+      "D3（Door）",
+      "W20（Window）",
+      "たすき筋かい（Bracing）",
+      "合板＋片筋かい（Bracing）",
+      "鋼製ブレース（Bracing）"
+     ]
+    }
+   },
+   "n": 62
+  },
+  {
+   "index": 4,
+   "commit": "a021f479",
+   "views": {
+    "kv01": {
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv02": {
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R"
+     ]
+    },
+    "kv03": {
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R"
+     ]
+    },
+    "kv04": {
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KW",
+      "照明 DR-R"
+     ]
+    },
+    "kv05": {
+     "day": [
+      "照明 DR+SP",
+      "照明 DR-R",
+      "照明 DR-S"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv06": {
+     "day": [
+      "照明 DR+SP",
+      "照明 DR-R"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv07": {
+     "day": [
+      "照明 DR-R"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv08": {
+     "day": [
+      "照明 DR+SP"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R",
+      "照明 DR-S"
+     ]
+    },
+    "kv13": {
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv16": {
+     "day": [
+      "照明 DR+SP",
+      "照明 DR-R"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv17": {
+     "day": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R",
+      "照明 DR-S"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-KE",
+      "照明 DR-KW",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    },
+    "kv18": {
+     "day": [
+      "照明 DR+SP",
+      "照明 IL-cv-E"
+     ],
+     "night": [
+      "照明 DR+SP",
+      "照明 DR-R",
+      "照明 DR-S",
+      "照明 IL-cv-E"
+     ]
+    }
+   },
+   "n": 8
+  }
+ ]
 }
