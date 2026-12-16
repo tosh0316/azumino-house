@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-17T00:11",
+ "updated": "2026-12-17T00:14",
  "cats": [
   "外観",
   "内観（昼）",
@@ -6219,11 +6219,10 @@
      "date": "2026-12-16",
      "note": "最初の比較: 1F A（下がり壁→東）・B（北の壁→南）× 2F C2（子ども部屋の西の壁→東）・C5（Y6 の壁の北面→北）の 4 ケース。図と比較表",
      "source": "",
-     "orig": "冷房CFD_最初の比較_v26.pdf",
+     "orig": "冷房CFD_最初の比較_v26_縦.pdf",
      "file": "img/cfd_cooling/2026-12-16_v1_p.png",
      "pages": [
-      "img/cfd_cooling/2026-12-16_v1_p.png",
-      "img/cfd_cooling/2026-12-16_v1_p2.png"
+      "img/cfd_cooling/2026-12-16_v1_p.png"
      ],
      "pdf": "img/cfd_cooling/2026-12-16_v1.pdf",
      "thumb": "img/cfd_cooling/2026-12-16_v1_t.jpg",
@@ -6241,7 +6240,9 @@
       "img/cfd_cooling/2026-12-16_v2_p.png",
       "img/cfd_cooling/2026-12-16_v2_p2.png",
       "img/cfd_cooling/2026-12-16_v2_p3.png",
-      "img/cfd_cooling/2026-12-16_v2_p4.png"
+      "img/cfd_cooling/2026-12-16_v2_p4.png",
+      "img/cfd_cooling/2026-12-16_v2_p5.png",
+      "img/cfd_cooling/2026-12-16_v2_p6.png"
      ],
      "pdf": "img/cfd_cooling/2026-12-16_v2.pdf",
      "thumb": "img/cfd_cooling/2026-12-16_v2_t.jpg",
@@ -6264,7 +6265,7 @@
      "date": "2026-12-12",
      "note": "v24（もみ殻断熱・版築の蓄熱壁・エアコン③）。冬 6時・8時・18時（朝晩 2 回焚きなど）・夏 14時（冷房）・中間期 14時（窓開け）の平面と断面",
      "source": "",
-     "orig": "体感温度CFD_v24_まとめ.pdf",
+     "orig": "体感温度CFD_v24_まとめ_縦.pdf",
      "file": "img/cfd_comfort/2026-12-12_v1_p.png",
      "pages": [
       "img/cfd_comfort/2026-12-12_v1_p.png",
@@ -6272,12 +6273,7 @@
       "img/cfd_comfort/2026-12-12_v1_p3.png",
       "img/cfd_comfort/2026-12-12_v1_p4.png",
       "img/cfd_comfort/2026-12-12_v1_p5.png",
-      "img/cfd_comfort/2026-12-12_v1_p6.png",
-      "img/cfd_comfort/2026-12-12_v1_p7.png",
-      "img/cfd_comfort/2026-12-12_v1_p8.png",
-      "img/cfd_comfort/2026-12-12_v1_p9.png",
-      "img/cfd_comfort/2026-12-12_v1_p10.png",
-      "img/cfd_comfort/2026-12-12_v1_p11.png"
+      "img/cfd_comfort/2026-12-12_v1_p6.png"
      ],
      "pdf": "img/cfd_comfort/2026-12-12_v1.pdf",
      "thumb": "img/cfd_comfort/2026-12-12_v1_t.jpg",
