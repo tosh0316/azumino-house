@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-17T00:49",
+ "updated": "2026-12-17T00:50",
  "cats": [
   "外観",
   "内観（昼）",
@@ -6270,10 +6270,7 @@
      "pages": [
       "img/cfd_cooling/2026-12-16_v2_p.png",
       "img/cfd_cooling/2026-12-16_v2_p2.png",
-      "img/cfd_cooling/2026-12-16_v2_p3.png",
-      "img/cfd_cooling/2026-12-16_v2_p4.png",
-      "img/cfd_cooling/2026-12-16_v2_p5.png",
-      "img/cfd_cooling/2026-12-16_v2_p6.png"
+      "img/cfd_cooling/2026-12-16_v2_p3.png"
      ],
      "pdf": "img/cfd_cooling/2026-12-16_v2.pdf",
      "thumb": "img/cfd_cooling/2026-12-16_v2_t.jpg",
