@@ -147,7 +147,7 @@ function wire(el) {
   const setVer = (s, v) => {
     const latest = s.versions[s.versions.length - 1];
     $('.m', el).innerHTML = media(s, v);
-    $('.meta', el).innerHTML = `v${v.v} · ${v.date}${v === latest ? (s.versions.length > 1 ? ' · <span class="latest">最新</span>' : '') : ' · 以前の版'} ${dvHtml(v)}`;
+    $('.meta', el).innerHTML = `v${v.v} · ${v.date}${v === latest ? (s.versions.length > 1 ? ' · <span class="latest">最新</span>' : '') : ' · 以前の版'} ${dvHtml(v)}${v.when ? ' · ' + esc(v.when) : ''}`;
     $('.note', el).textContent = v.note || '';
     $('.links', el).innerHTML = v.pdf ? `<a class="mono" href="${esc(v.pdf)}" target="_blank" rel="noopener">PDF ↗</a>` : '';
     $$('.hist figure', el).forEach(f => f.classList.toggle('on', +f.dataset.v === v.v));
@@ -437,7 +437,7 @@ function kvWire(el, cmp) {
     $$('.vars button', el).forEach(b => b.classList.toggle('on', b.dataset.var === vk));
     const show_ = r.stv || r.base;
     $('.m', el).innerHTML = cmp && r.stv ? `<div class="cmp">${img(r.base, '本線')}${img(r.stv, 'スタディ')}</div>` : img(show_);
-    $('.kvst', el).innerHTML = kvStatus(r, SEL);
+    $('.kvst', el).innerHTML = kvStatus(r, SEL) + (show_?.when ? `<br><span class="kwhen">${esc(show_.when)}</span>` : '');
     $('.note', el).textContent = show_?.note || '';
     el.classList.toggle('need', !r.stv && r.why?.length > 0);
     el.classList.toggle('isstu', !!r.stv);

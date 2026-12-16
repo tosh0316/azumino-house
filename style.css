@@ -227,3 +227,4 @@ body.hide-stale .view.stale { display: none; }
 .allimgs { margin: 34px 0 10px; border-top: 1px solid #ddd; padding-top: 10px; }
 .allimgs > summary { cursor: pointer; font-size: 14px; color: #444; }
 .allimgs > summary .mono { font-size: 11px; color: #999; margin-left: 6px; }
+.kv .kwhen { font-size: 11px; color: #5a6b80; }

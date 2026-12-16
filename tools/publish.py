@@ -1,6 +1,6 @@
 """安曇野の家 検討ボード（GitHub Pages）への公開とコメントの読み書き。
 使い方（どのチャットからでも同じ）:
-  uv run --no-project --with pillow --with pymupdf python publish.py add <slot> <file> [--tab パース|図面|解析|資料 --group 部屋など --view 画角 --variant 昼|夜|季節] [--title T] [--note N] [--date YYYY-MM-DD]
+  uv run --no-project --with pillow --with pymupdf python publish.py add <slot> <file> [--tab パース|図面|解析|資料 --group 部屋など --view 画角 --variant 昼|夜|季節] [--title T] [--note N] [--date YYYY-MM-DD] [--when "10月15日 14:00"（昼のパースの季節・時刻）]
   uv run --no-project --with pillow --with pymupdf python publish.py push "<コミットメッセージ>"
   uv run --no-project python publish.py list                  # 枠（slot）と最新の版
   uv run --no-project python publish.py comments [--all]      # 奥さんのコメント（未対応のみ／全部）
@@ -125,6 +125,8 @@ def add(a):
     d = os.path.join(ROOT, 'img', a.slot); os.makedirs(d, exist_ok=True)
     base = f'{date}_v{v}'
     ver = dict(v=v, date=date, note=a.note or '', source=a.source or '', orig=os.path.basename(a.file))
+    if a.when:                                   # 昼のパースの季節・時刻（例: 10月15日 14:00）
+        ver['when'] = a.when
     if ext in IMG:
         big(a.file, os.path.join(d, base + ext)); thumb(a.file, os.path.join(d, base + '_t.jpg'))
         ver.update(file=f'img/{a.slot}/{base}{ext}', thumb=f'img/{a.slot}/{base}_t.jpg', type='image')
@@ -190,7 +192,7 @@ def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest='cmd')
     p = sp.add_parser('add'); p.add_argument('slot'); p.add_argument('file'); p.add_argument('--title'); p.add_argument('--cat'); p.add_argument('--note')
     p.add_argument('--date'); p.add_argument('--source'); p.add_argument('--order', type=int); p.add_argument('--poster')
-    p.add_argument('--tab'); p.add_argument('--group'); p.add_argument('--view'); p.add_argument('--variant'); p.add_argument('--design', default='auto')
+    p.add_argument('--tab'); p.add_argument('--group'); p.add_argument('--view'); p.add_argument('--variant'); p.add_argument('--design', default='auto'); p.add_argument('--when')
     p = sp.add_parser('mark'); p.add_argument('slot'); p.add_argument('v', type=int); p.add_argument('commit')
     p = sp.add_parser('push'); p.add_argument('msg', nargs='?', default='検討ボードを更新')
     sp.add_parser('list')

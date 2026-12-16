@@ -46,12 +46,15 @@ def main():
             m['slots'].append(s); have[sid] = s; made += 1
     json.dump(m, open(MAN, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     print('新しい定点の枠', made)
+    wj = os.path.join(a.dir, '_when.json')
+    when = json.load(open(wj, encoding='utf-8')) if os.path.exists(wj) else None   # render_kv が書く（昼の季節・時刻）
     for v in VIEWS:
         for var in ('day', 'night'):
             f = os.path.join(a.dir, f"{v['id']}_{var}.png")
             if os.path.exists(f):
+                extra = ['--when', when['label']] if (var == 'day' and when) else []
                 r = subprocess.run(['uv', 'run', '--no-project', '--with', 'pillow', '--with', 'pymupdf', 'python', os.path.join(ROOT, 'tools', 'publish.py'), 'add',
-                                    f"{v['id']}_{var}", f, '--note', a.note, '--design', a.design], capture_output=True, text=True, encoding='utf-8',
+                                    f"{v['id']}_{var}", f, '--note', a.note, '--design', a.design] + extra, capture_output=True, text=True, encoding='utf-8',
                                    env=dict(os.environ, PYTHONIOENCODING='utf-8'))
                 print((r.stdout.strip().splitlines() or [''])[-1], r.stderr.strip()[-200:] if r.returncode else '')
 
