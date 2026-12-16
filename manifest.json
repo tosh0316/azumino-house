@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-16T01:36",
+ "updated": "2026-12-16T10:23",
  "cats": [
   "外観",
   "内観（昼）",
@@ -4594,6 +4594,16 @@
      "file": "img/kobo_open_w/2026-12-16_v1.png",
      "thumb": "img/kobo_open_w/2026-12-16_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U1_外観_西から（西面は壁なし）.png",
+     "file": "img/kobo_open_w/2026-12-16_v2.png",
+     "thumb": "img/kobo_open_w/2026-12-16_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -4614,6 +4624,16 @@
      "orig": "O2_外観_西の近景.png",
      "file": "img/kobo_open_w_near/2026-12-16_v1.png",
      "thumb": "img/kobo_open_w_near/2026-12-16_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U2_外観_西の近景.png",
+     "file": "img/kobo_open_w_near/2026-12-16_v2.png",
+     "thumb": "img/kobo_open_w_near/2026-12-16_v2_t.jpg",
      "type": "image"
     }
    ],
@@ -4636,6 +4656,16 @@
      "file": "img/kobo_open_sw/2026-12-16_v1.png",
      "thumb": "img/kobo_open_sw/2026-12-16_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U3_外観_南西から.png",
+     "file": "img/kobo_open_sw/2026-12-16_v2.png",
+     "thumb": "img/kobo_open_sw/2026-12-16_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -4656,6 +4686,16 @@
      "orig": "O4_外観_南から（母屋側から妻面）.png",
      "file": "img/kobo_open_s/2026-12-16_v1.png",
      "thumb": "img/kobo_open_s/2026-12-16_v1_t.jpg",
+     "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U4_外観_南から（母屋側から妻面）.png",
+     "file": "img/kobo_open_s/2026-12-16_v2.png",
+     "thumb": "img/kobo_open_s/2026-12-16_v2_t.jpg",
      "type": "image"
     }
    ],
@@ -4678,6 +4718,16 @@
      "file": "img/kobo_open_int_ns/2026-12-16_v1.png",
      "thumb": "img/kobo_open_int_ns/2026-12-16_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U5_内観_北から南を見る.png",
+     "file": "img/kobo_open_int_ns/2026-12-16_v2.png",
+     "thumb": "img/kobo_open_int_ns/2026-12-16_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
@@ -4699,11 +4749,63 @@
      "file": "img/kobo_open_int_e2w/2026-12-16_v1.png",
      "thumb": "img/kobo_open_int_e2w/2026-12-16_v1_t.jpg",
      "type": "image"
+    },
+    {
+     "v": 2,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U6_内観_東から西を見る.png",
+     "file": "img/kobo_open_int_e2w/2026-12-16_v2.png",
+     "thumb": "img/kobo_open_int_e2w/2026-12-16_v2_t.jpg",
+     "type": "image"
     }
    ],
    "tab": "パース",
    "group": "工房",
    "view": "西面開放・内観 東から西"
+  },
+  {
+   "id": "kobo_open_int_wcol",
+   "title": "西面開放・内観 西の柱ぞい",
+   "cat": "工房",
+   "order": 36,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間 FL+1,500 にそろえた（西面は壁なし）",
+     "source": "",
+     "orig": "U7_内観_西の柱ぞいを南へ見る（方杖の下）.png",
+     "file": "img/kobo_open_int_wcol/2026-12-16_v1.png",
+     "thumb": "img/kobo_open_int_wcol/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "パース",
+   "group": "工房",
+   "view": "西面開放・内観 西の柱ぞい"
+  },
+  {
+   "id": "kobo_vb_uni",
+   "title": "斜め方杖・西の方杖をそろえる",
+   "cat": "工房の断面スタディ",
+   "order": 14,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-16",
+     "note": "西の方杖の柱側を全柱間でそろえる（径 230 のまま FL+1,500 が上限）",
+     "source": "",
+     "orig": "斜め方杖_v3_西の方杖をそろえる.png",
+     "file": "img/kobo_vb_uni/2026-12-16_v1.png",
+     "thumb": "img/kobo_vb_uni/2026-12-16_v1_t.jpg",
+     "type": "image"
+    }
+   ],
+   "tab": "資料",
+   "group": "工房の断面スタディ",
+   "view": "斜め方杖・西の方杖をそろえる"
   }
  ],
  "tabs": [
