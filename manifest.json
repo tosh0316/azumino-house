@@ -1,6 +1,6 @@
 {
  "title": "安曇野の家 検討ボード",
- "updated": "2026-12-17T00:14",
+ "updated": "2026-12-17T00:17",
  "cats": [
   "外観",
   "内観（昼）",
@@ -6209,6 +6209,37 @@
    "variant": "夜"
   },
   {
+   "id": "cfd_comfort",
+   "title": "体感温度 CFD（冬・夏・中間期）",
+   "cat": "体感温度（CFD）",
+   "order": 65,
+   "versions": [
+    {
+     "v": 1,
+     "date": "2026-12-12",
+     "note": "v24（もみ殻断熱・版築の蓄熱壁・エアコン③）。冬 6時・8時・18時（朝晩 2 回焚きなど）・夏 14時（冷房）・中間期 14時（窓開け）の平面と断面",
+     "source": "",
+     "orig": "体感温度CFD_v24_まとめ_縦.pdf",
+     "file": "img/cfd_comfort/2026-12-12_v1_p.png",
+     "pages": [
+      "img/cfd_comfort/2026-12-12_v1_p.png",
+      "img/cfd_comfort/2026-12-12_v1_p2.png",
+      "img/cfd_comfort/2026-12-12_v1_p3.png",
+      "img/cfd_comfort/2026-12-12_v1_p4.png",
+      "img/cfd_comfort/2026-12-12_v1_p5.png",
+      "img/cfd_comfort/2026-12-12_v1_p6.png"
+     ],
+     "pdf": "img/cfd_comfort/2026-12-12_v1.pdf",
+     "thumb": "img/cfd_comfort/2026-12-12_v1_t.jpg",
+     "type": "image",
+     "design": "1bf6e4cc"
+    }
+   ],
+   "tab": "解析",
+   "group": "体感温度（CFD）",
+   "view": "体感温度 CFD（冬・夏・中間期）"
+  },
+  {
    "id": "cfd_cooling",
    "title": "冷房 CFD（エアコンの位置）",
    "cat": "冷房（エアコンの位置）",
@@ -6253,37 +6284,6 @@
    "tab": "解析",
    "group": "冷房（エアコンの位置）",
    "view": "冷房 CFD（エアコンの位置）"
-  },
-  {
-   "id": "cfd_comfort",
-   "title": "体感温度 CFD（冬・夏・中間期）",
-   "cat": "体感温度（CFD）",
-   "order": 65,
-   "versions": [
-    {
-     "v": 1,
-     "date": "2026-12-12",
-     "note": "v24（もみ殻断熱・版築の蓄熱壁・エアコン③）。冬 6時・8時・18時（朝晩 2 回焚きなど）・夏 14時（冷房）・中間期 14時（窓開け）の平面と断面",
-     "source": "",
-     "orig": "体感温度CFD_v24_まとめ_縦.pdf",
-     "file": "img/cfd_comfort/2026-12-12_v1_p.png",
-     "pages": [
-      "img/cfd_comfort/2026-12-12_v1_p.png",
-      "img/cfd_comfort/2026-12-12_v1_p2.png",
-      "img/cfd_comfort/2026-12-12_v1_p3.png",
-      "img/cfd_comfort/2026-12-12_v1_p4.png",
-      "img/cfd_comfort/2026-12-12_v1_p5.png",
-      "img/cfd_comfort/2026-12-12_v1_p6.png"
-     ],
-     "pdf": "img/cfd_comfort/2026-12-12_v1.pdf",
-     "thumb": "img/cfd_comfort/2026-12-12_v1_t.jpg",
-     "type": "image",
-     "design": "1bf6e4cc"
-    }
-   ],
-   "tab": "解析",
-   "group": "体感温度（CFD）",
-   "view": "体感温度 CFD（冬・夏・中間期）"
   }
  ],
  "tabs": [
