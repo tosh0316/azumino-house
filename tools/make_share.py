@@ -8,6 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 s = s.replace('<body>', '<body class="share">', 1)
 s = s.replace('<script src="config.js"></script>', '<script>window.SHARE = true;</script>\n<script src="config.js"></script>', 1)
+s = s.replace('href="viewer.html"', 'href="viewer.html?share=1"', 1)   # 3D から戻ると共有用へ
 s = s.replace('<title>安曇野の家 — 検討ボード</title>', '<title>安曇野の家 — 図面・パース</title>', 1)
 open(os.path.join(ROOT, 'share.html'), 'w', encoding='utf-8', newline='\n').write(s)
 print('share.html')

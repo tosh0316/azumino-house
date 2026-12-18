@@ -39,7 +39,8 @@
 <canvas id="c"></canvas>
 <div id="load">loading…</div>
 <div class="bar">
-  <a class="back" href="./">← 検討ボード</a>
+  <a class="back" id="backlink" href="./">← 検討ボード</a>
+  <script>if (new URLSearchParams(location.search).get("share")) document.getElementById("backlink").href = "share.html";</script>
   <h1>安曇野の家 3D</h1>
   <div class="modes">
     <button data-m="1F">1階</button><button data-m="12F">1・2階</button><button data-m="ALL" class="on">全体</button>
