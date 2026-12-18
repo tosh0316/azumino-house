@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>安曇野の家 — 図面・パース</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+JP:wght@300;400;500&family=IBM+Plex+Mono&family=Zen+Old+Mincho&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="share">
+<header class="hd">
+  <div class="brand"><span class="mark">cotomos</span></div>
+  <div class="ttl">
+    <h1>安曇野の家<span class="sub">検討ボード</span></h1>
+    <p class="voice">気になったところに、ひとことください。</p>
+  </div>
+  <div class="side"><button class="inboxbtn" id="inboxbtn" type="button">最近のコメント<span class="n mono" id="inboxn"></span></button><a class="v3d" href="viewer.html">3D で見る ↗</a><p class="dhead" id="dhead"></p><p class="upd mono" id="upd"></p></div>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<nav class="groups" id="groups"></nav>
+<main id="main"></main>
+<section class="general" id="general">
+  <h2>全体へのひとこと</h2>
+  <div class="thread" data-slot="general"></div>
+  <form class="cform" data-slot="general" data-v="">
+    <input name="name" placeholder="名前" required>
+    <textarea name="text" placeholder="全体について気づいたこと" rows="2" required></textarea>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off">
+    <button>送る</button>
+  </form>
+</section>
+<aside class="inbox" id="inbox" hidden>
+  <div class="ibhead"><h2>最近のコメント</h2><button id="ibclose" aria-label="閉じる">×</button></div>
+  <div class="ibf" id="ibf"></div>
+  <ul class="iblist" id="iblist"></ul>
+</aside>
+<footer class="ft mono">cotomos · azumino house</footer>
+<div id="lb" class="lb" hidden>
+  <img id="lbimg" alt="">
+  <div class="lbbar"><span id="lbcap"></span><a id="lbopen" class="mono" target="_blank" rel="noopener">原寸 ↗</a><button id="lbclose" aria-label="閉じる">×</button></div>
+</div>
+<script>window.SHARE = true;</script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

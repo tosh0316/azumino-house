@@ -156,6 +156,7 @@ def add(a):
 
 
 def push(msg):
+    subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'make_share.py')], cwd=ROOT)   # 共有用ページも作り直す
     if design('export', os.path.join(ROOT, 'design.json')) is None and os.path.exists(DESIGN):
         print('design.json を書き出せなかった（台帳を確認）')
     for c in (['git', 'add', '-A'], ['git', 'commit', '-m', msg], ['git', 'push']):

@@ -230,3 +230,5 @@ body.hide-stale .view.stale { display: none; }
 .kv .kwhen { font-size: 11px; color: #5a6b80; }
 .view .pgs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .view .pgs img.pg { width: 92px; height: 65px; object-fit: cover; object-position: top; border: 1px solid #ddd; cursor: zoom-in; }
+/* 共有用ページ（share.html）: コメントまわりを出さない */
+body.share .talk, body.share .general, body.share #inboxbtn, body.share .inbox, body.share .voice, body.share .stsel { display: none !important; }

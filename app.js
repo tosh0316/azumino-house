@@ -178,6 +178,7 @@ $('#lb').addEventListener('click', e => { if (e.target.id === 'lb') $('#lb').hid
 document.addEventListener('keydown', e => { if (e.key === 'Escape') $('#lb').hidden = true; });
 
 async function loadComments() {
+  if (window.SHARE) return;                         // 共有用（share.html）はコメントを読まない
   if (!ENDPOINT) {
     $$('.cform').forEach(f => { f.classList.add('off'); const t = $('textarea', f); if (t) t.placeholder = 'ひとこと欄は準備中です'; });
     return;
